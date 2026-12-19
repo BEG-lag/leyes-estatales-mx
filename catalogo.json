@@ -45158,11 +45158,11 @@
 "titulo": "Ley de Hacienda del Estado de Tabasco",
 "estado": "Tabasco",
 "tipo": "ley",
-"ultima_reforma": "2026-04-11",
-"articulos": 181,
-"vigencia": "atrasado",
-"nota": "Esa reforma entra en vigor el 01-01-2027. Hasta el 31-12-2026 rige este texto.",
-"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=110872&tPub=1"
+"ultima_reforma": "2026-12-12",
+"articulos": 188,
+"vigencia": "coincide",
+"nota": "La reforma del 12-12-2026 entra en vigor el 01-01-2027. Antes de esa fecha aplica el texto anterior. No incluye las tarifas de los anexos Primero y Segundo. Al archivo del congreso le falta la fracción IX del artículo 113 Ter, y ocho tarifas sin reforma reciente no coinciden con el texto de la Suprema Corte (artículos 85, 86, 91-A, 98-C, 103, 113 y 113 Bis): confírmalas en el Periódico Oficial.",
+"fuente": "https://congresotabasco.gob.mx/wp-content/uploads/2026/12/Ley-de-Hacienda-del-Estado-de-Tabasco-Enero-2023.pdf"
 },
 {
 "archivo": "estados/tabasco/tabasco_ley_de_hacienda_municipal.md",
@@ -58597,5 +58597,15 @@
 "articulos": 232,
 "vigencia": "anterior",
 "fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=7781&tPub=1"
+},
+{
+"archivo": "historial/tabasco/tabasco_ley_de_hacienda@2026-04-11.md",
+"titulo": "Ley de Hacienda del Estado de Tabasco",
+"estado": "Tabasco",
+"tipo": "ley",
+"ultima_reforma": "2026-04-11",
+"articulos": 181,
+"vigencia": "anterior",
+"fuente": "https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=110872&tPub=1"
 }
 ]

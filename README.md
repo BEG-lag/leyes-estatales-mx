@@ -1,6 +1,6 @@
 # leyes-estatales-mx
 
-**5,787 ordenamientos de las 32 entidades de México, en Markdown:** constituciones, códigos, leyes, algunos reglamentos y las leyes de ingresos vigentes. Son 659,315 artículos, uno por encabezado.
+**5,787 ordenamientos de las 32 entidades de México, en Markdown:** constituciones, códigos, leyes, algunos reglamentos y las leyes de ingresos vigentes. Son 659,322 artículos, uno por encabezado.
 
 > [!IMPORTANT]
 > No oficial. No constituye opinión legal. Sólo el periódico oficial de cada entidad es fuente auténtica: antes de citar un artículo, confirma ahí que no haya reformas posteriores.
@@ -33,13 +33,13 @@
 | [San Luis Potosí](estados/san-luis-potosi/README.md) | 133 | 0 | 133 | 0 | 0 | 9 |
 | [Sinaloa](estados/sinaloa/README.md) | 147 | 6 | 143 | 4 | 0 | 17 |
 | [Sonora](estados/sonora/README.md) | 219 | 1 | 162 | 57 | 0 | 20 |
-| [Tabasco](estados/tabasco/README.md) | 126 | 0 | 96 | 29 | 1 | 6 |
+| [Tabasco](estados/tabasco/README.md) | 126 | 0 | 97 | 29 | 0 | 6 |
 | [Tamaulipas](estados/tamaulipas/README.md) | 288 | 0 | 287 | 1 | 0 | 10 |
 | [Tlaxcala](estados/tlaxcala/README.md) | 137 | 57 | 133 | 4 | 0 | 4 |
 | [Veracruz](estados/veracruz/README.md) | 195 | 0 | 171 | 24 | 0 | 8 |
 | [Yucatán](estados/yucatan/README.md) | 264 | 105 | 246 | 18 | 0 | 10 |
 | [Zacatecas](estados/zacatecas/README.md) | 144 | 1 | 11 | 133 | 0 | 1 |
-| **Total** | **5,448** | **339** | **3,872** | **1,527** | **44** | **200** |
+| **Total** | **5,448** | **339** | **3,873** | **1,527** | **43** | **200** |
 
 ## De dónde salen
 
@@ -55,11 +55,11 @@ Todos los textos se revisaron el 19-12-2026. El resultado va en `audit`, en el e
 
 | `audit` | Textos | Qué significa |
 |:--|--:|:--|
-| `coincide` | 3,840 | La fecha de última reforma del texto corresponde con la que publica el congreso |
+| `coincide` | 3,841 | La fecha de última reforma del texto corresponde con la que publica el congreso |
 | `mas_reciente` | 32 | El texto ya incluye una reforma posterior a la que muestra el congreso |
 | `publicado` | 1,527 | Está en la lista del congreso, pero no hay dos fechas que comparar |
 | `anual` | 339 | Ley de ingresos del ejercicio 2026 o 2027 |
-| `atrasado` | 44 | El archivo no incluye una reforma que el propio congreso anuncia |
+| `atrasado` | 43 | El archivo no incluye una reforma que el propio congreso anuncia |
 | `sin_confirmar` | 4 | No se encontró en la lista del congreso |
 | `abrogado` | 63 | Ya no rige. Se conserva en [`historial/abrogadas`](historial/abrogadas) porque puede aplicar a asuntos anteriores |
 
@@ -67,7 +67,7 @@ Que esté en la lista de un congreso no prueba que siga vigente: 62 leyes listad
 
 **Los códigos de procedimientos civiles están por salir.** El Código Nacional de Procedimientos Civiles y Familiares los sustituye en cada entidad cuando su congreso lo declara y, a más tardar, el 1 de abril de 2027 (DOF 07-06-2023, artículo Segundo transitorio). Antes de citar uno, confirma cuál rige.
 
-**Tres reformas fiscales rigen a partir del 1 de enero de 2027:** las de los códigos fiscales de Quintana Roo y Tabasco, y la de la Ley de Hacienda de Tabasco. De los dos códigos ya está el texto nuevo, y el que rige hasta el 31 de diciembre de 2026 se conserva en [`historial/`](historial). La Ley de Hacienda de Tabasco todavía tiene el texto anterior.
+**Tres reformas fiscales rigen a partir del 1 de enero de 2027:** las de los códigos fiscales de Quintana Roo y Tabasco, y la de la Ley de Hacienda de Tabasco. De las tres ya está el texto nuevo, y el que rige hasta el 31 de diciembre de 2026 se conserva en [`historial/`](historial).
 
 ## Qué no es
 

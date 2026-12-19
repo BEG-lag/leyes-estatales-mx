@@ -5,30 +5,32 @@ slug: tabasco_ley_de_hacienda
 kind: ley
 jurisdiction: Tabasco
 published: '2015-12-30'
-last_reform: '2026-04-11'
-articles: 181
-source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=110872&tPub=1
-publisher: Suprema Corte de Justicia de la Nación
-captured: '2026-12-09'
-audit: atrasado
+last_reform: '2026-12-12'
+articles: 188
+source: https://congresotabasco.gob.mx/wp-content/uploads/2026/12/Ley-de-Hacienda-del-Estado-de-Tabasco-Enero-2023.pdf
+publisher: Congreso del Estado de Tabasco
+captured: '2026-12-19'
+audit: coincide
 audit_date: '2026-12-19'
-audit_note: Esa reforma entra en vigor el 01-01-2027. Hasta el 31-12-2026 rige este texto.
-congress_last_reform: '2026-12-12'
+audit_note: 'La reforma del 12-12-2026 entra en vigor el 01-01-2027. Antes de esa fecha aplica el texto anterior. No incluye las tarifas de los anexos Primero y Segundo. Al archivo del congreso le falta la fracción IX del artículo 113 Ter, y ocho tarifas sin reforma reciente no coinciden con el texto de la Suprema Corte (artículos 85, 86, 91-A, 98-C, 103, 113 y 113 Bis): confírmalas en el Periódico Oficial.'
+in_force: '2027-01-01'
 ---
 
 # Ley de Hacienda del Estado de Tabasco
 
-### Título PRIMERO · DISPOSICIONES GENERALES
+### TÍTULO PRIMERO · DISPOSICIONES GENERALES
 
-#### Capítulo ÚNICO · DE LA PRESTACIÓN DE SERVICIOS
+#### CAPÍTULO ÚNICO · DE LA PRESTACIÓN DE SERVICIOS
 
 ###### Artículo 1.
 
 La presente Ley es de orden público y de interés social. Tiene por objeto regular los impuestos, derechos, productos, aprovechamientos, participaciones y demás ingresos tributarios y no tributarios que corresponden al Estado, que estén previstos en esta Ley y en las disposiciones fiscales aplicables, para cubrir el gasto público.
 
-###### Artículo 2.
+*Reformada P.O. 8586 “L” de fecha 18-Dic-2024*
 
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2024*
+*Reformada P.O. 8065 “C” de fecha 21-Dic-2019*
+
+###### Artículo 2.
 
 La presente Ley será aplicada por el Ejecutivo del Estado a través de la Secretaría de Administración y Finanzas y demás autoridades fiscales. Asimismo, se complementa con los reglamentos, circulares, acuerdos, concesiones, convenios, contratos y demás actos jurídicos de carácter fiscal que se expidan, otorguen o celebren por las autoridades competentes.
 
@@ -38,15 +40,17 @@ Para los efectos de esta Ley se considera:
 
 I. Autoridades Fiscales: Las señaladas en el artículo 8 del Código Fiscal del Estado de Tabasco, así como aquellas que conforme a las disposiciones locales o municipales se les dé ese carácter, de igual forma las que conforme a la legislación vigente cuenten con facultades para vigilar, verificar y comprobar el cumplimiento de las disposiciones fiscales en el Estado;
 
-*REFORMADA, P.O. 18 DE DICIEMBRE DE 2024*
+*Reformada P.O. 8586 “L” de fecha 18-Dic-2024*
+
+*Reformada P.O. 8065 “C” de fecha 21-Dic-2019*
 
 II. Secretaría: La Secretaría de Administración y Finanzas;
 
-*REFORMADA, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 III. Vivienda de interés social: Aquélla cuyo valor al término de su edificación no exceda del monto que resulte de multiplicar por trescientos, el valor diario de la Unidad de Medida y Actualización, elevado a treinta días; y
 
-*REFORMADA, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 IV. Vivienda popular: Aquélla cuyo valor al término de su edificación no exceda del monto que resulte de multiplicar por trescientos cincuenta, el valor diario de la Unidad de Medida y Actualización, elevado a treinta días.
 
@@ -58,11 +62,11 @@ Las contribuciones, aprovechamientos y productos, establecidos en esta Ley, en a
 
 Sólo se podrán otorgar las exenciones o descuentos establecidos en leyes, reglamentos, disposiciones generales; así como, en resoluciones de carácter general emitidas de conformidad con el Código Fiscal del Estado. Quien otorgue indebidamente las exenciones o descuentos será responsable solidario de quien debió enterarlas.
 
-*REFORMADO, P.O. 24 DE DICIEMBRE DE 2016*
+*Reformado P.O. 7753 Spto. C 24-Dic-2016*
 
 Las exenciones o descuentos que las dependencias y entidades pretendan otorgar al amparo de leyes, reglamentos o disposiciones de carácter general, de acuerdo a lo dispuesto por el párrafo anterior, deberán ser solicitadas por sus titulares a la Secretaría, acompañadas por el documento en el que fundamenten su solicitud.
 
-*ADICIONADO, P.O. 24 DE DICIEMBRE DE 2016*
+*Adicionado P.O. 7753 Spto. C 24-Dic-2016*
 
 En el caso de las entidades, deberán contar, previamente a la solicitud que realicen ante la Secretaría, con la aprobación de su órgano de gobierno.
 
@@ -70,11 +74,11 @@ En el caso de las entidades, deberán contar, previamente a la solicitud que rea
 
 Toda contribución deberá pagarse en términos del artículo 21 del Código Fiscal del Estado de Tabasco, salvo disposición en contrario prevista en la presente Ley.
 
+*Reformado P.O. 7753 Spto. C 24-Dic-2016*
+
 ###### Artículo 7.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 24 DE DICIEMBRE DE 2016*
-
-Los montos establecidos se causan equivalentemente en el valor diario de la Unidad de Medida y Actualización y se referirán en esta Ley con las siglas "UMA", salvo las establecidas en moneda nacional.
+Los montos establecidos se causan equivalentemente en en valor diario de la Unidad de Medida y Actualizacion y se referirán en esta Ley con las siglas "UMA", salvo las establecidas en moneda nacional.
 
 Los montos de las contribuciones, aprovechamientos y productos señalados en esta Ley, se pagarán en moneda nacional de conformidad con las reglas que establece para tal efecto el artículo 21 del Código Fiscal del Estado.
 
@@ -98,19 +102,23 @@ La Secretaría podrá ordenar el ejercicio de sus facultades de comprobación pa
 
 Las infracciones y omisiones a la presente Ley, serán sancionadas de conformidad con lo previsto en el Código Fiscal del Estado y demás disposiciones aplicables.
 
-### Título SEGUNDO · IMPUESTOS
+### TÍTULO SEGUNDO · IMPUESTOS
 
-#### Capítulo PRIMERO · DEL IMPUESTO SOBRE TRASLADO DE DOMINIO DE BIENES MUEBLES USADOS
+#### CAPÍTULO PRIMERO · DEL IMPUESTO SOBRE TRASLADO DE DOMINIO DE BIENES MUEBLES USADOS
 
-##### Sección PRIMERA · SUJETO, OBJETO, BASE Y TASA
+##### SECCIÓN PRIMERA · SUJETO, OBJETO, BASE Y TASA
+
+*Reformada en su totalidad P.O. 8065 “C” de fecha 21-Dic-2019*
 
 ###### Artículo 12.
 
-*REFORMADO, P.O. 21 DE DICIEMBRE DE 2019*
-
 Están obligados al pago del impuesto sobre traslado de dominio de bienes muebles usados, cualquiera que sea el uso, las personas físicas que transmitan bajo cualquier título la propiedad de los mismos.
 
+*Reformada P.O. 8065 “C” de fecha 21-Dic-2019*
+
 Se entiende por bien mueble usado para efectos de este impuesto, muebles y vehículos automotores que se hayan utilizado, disfrutado o servido a partir de su adquisición.
+
+*Reformada P.O. 8065 “C” de fecha 21-Dic-2019*
 
 Se entiende por traslación de dominio, toda transmisión de propiedad bajo cualquier título entre particulares, aun en la que el enajenante se haya reservado el dominio del bien, y además de manera enunciativa y no limitativa los siguientes casos:
 
@@ -124,13 +132,21 @@ IV. La cesión de derecho;
 
 V. La dación en pago;
 
+*Reformada P.O. 8065 “C” de fecha 21-Dic-2019*
+
 VI. Las que se generan en virtud de mandato o resolución judicial;
+
+*Reformada P.O. 8065 “C” de fecha 21-Dic-2019*
 
 VII. La permuta; y
 
+*Adicionada P.O. 8065 “C” de fecha 21-Dic-2019*
+
 VIII. La donación.
 
-Para el caso de la fracción VII del presente artículo, se considerará que existe doble enajenación.
+*Reformada P.O. 8065 “C” de fecha 21-Dic-2019*
+
+Para el caso de la fraccion VIII del presente artículo, se considerará que existe doble enajenación.
 
 Se considerará, salvo prueba en contrario, que la enajenación se efectuó en el Estado de Tabasco cuando al realizar trámites vehiculares de circulación, se dé al menos alguno de los siguientes supuestos:
 
@@ -148,23 +164,23 @@ La base del impuesto será la que resulte de aplicar al valor total del automoto
 
 Años de antigüedad Factor
 
-1 0.850
+0.850
 
-2 0.725
+0.725
 
-3 0.600
+0.600
 
-4 0.500
+0.500
 
-5 0.400
+0.400
 
-6 0.300
+0.300
 
-7 0.225
+0.225
 
-8 0.150
+0.150
 
-9 0.075
+0.075
 
 En ningún caso el impuesto será menor a 7 veces el valor de la UMA vigente.
 
@@ -172,13 +188,21 @@ Las autoridades fiscales tienen, en todo tiempo, la facultad de requerir informa
 
 Para la recaudación de este impuesto se observarán las siguientes reglas:
 
-I. Las personas que lleven a cabo las operaciones traslativas a que este impuesto se refiere, deberán presentar, al efectuarse el acto, la factura original o comprobante que ampare la propiedad del bien mueble usado ante la Receptoría de Rentas correspondiente y ésta procederá a efectuar el cobro del impuesto, expidiendo el recibo oficial respectivo y sellando la factura o comprobante; para hacer constar que el impuesto ha sido cubierto; y
+I. Las personas que lleven a cabo las operaciones traslativas a que este impuesto se refiere, deberán presentar, al efectuarse el acto, la factura original o comprobante que ampare la propiedad del bien mueble usado ante la Receptoría de Rentas correspondiente y ésta procederá a efectuar el cobro del impuesto, expidiendo el recibo oficial respectivo y sellando la factura o comprobante, para hacer constar que el impuesto ha sido cubierto; y
 
-II. Tratándose de vehículos, las autoridades de tránsito en el Estado, no darán trámite a ninguna solicitud de alta o baja si no se hubiere cubierto previamente el impuesto a que se refiere este capítulo, así como lo referente al pago sobre refrendo anual de placa de circulación, tarjeta de circulación y calcomanía.
+II. Tratándose de vehículos, las autoridades de tránsito en el Estado, no darán trámite a ninguna solicitud de alta o baja si no se hubiere cubierto previamente el impuesto a que se refiere este capítulo, así como lo referente al pago sobre refrenso anual de placa de circulación, tarjeta de circulación y calcomanía.
 
-III. (DEROGADA, P.O. 18 DE DICIEMBRE DE 2024)
+*Derogada P.O. 8586 “L” de fecha 18-Dic-2024*
 
-IV. (DEROGADA, P.O. 18 DE DICIEMBRE DE 2024)
+*Adicionado P.O. 8380 “H” de fecha 28-Dic-2022*
+
+III. Se deroga.
+
+*Derogada P.O. 8586 “L” de fecha 18-Dic-2024*
+
+*Adicionado P.O. 8380 “H” de fecha 28-Dic-2022*
+
+IV. Se deroga.
 
 ###### Artículo 13.
 
@@ -196,7 +220,7 @@ III. Los empleados o servidores públicos que autoricen cualquier trámite de lo
 
 El pago del impuesto deberá efectuarse dentro del mes siguiente a aquél en que se realice la enajenación.
 
-##### Sección SEGUNDA · NO SUJECIONES
+##### SECCIÓN SEGUNDA · NO SUJECIONES
 
 ###### Artículo 15.
 
@@ -210,17 +234,17 @@ c) La Federación.
 
 d) Los organismos descentralizados y órganos desconcentrados de la Federación, Estado y sus municipios.
 
-#### Capítulo SEGUNDO · DEL IMPUESTO SOBRE ACTOS, CONTRATOS E INSTRUMENTOS NOTARIALES
+#### CAPÍTULO SEGUNDO · DEL IMPUESTO SOBRE ACTOS, CONTRATOS E INSTRUMENTOS NOTARIALES
 
-##### Sección PRIMERA · DISPOSICIONES GENERALES
+##### SECCIÓN PRIMERA · DISPOSICIONES GENERALES
 
 ###### Artículo 16.
 
 En el caso de que las obligaciones estipuladas estén sujetas a alguna condición, se pagará el impuesto como si fueren puras y simples.
 
-###### Artículo 17.
+*Reformado P.O. 7753 Spto. C 24-Dic-2016*
 
-*REFORMADO, P.O. 24 DE DICIEMBRE DE 2016*
+###### Artículo 17.
 
 Por lo que se refiere a la fracción VI del artículo 23 de esta ley, al celebrarse el contrato definitivo deberá pagarse el derecho de inscripción en la Secretaría.
 
@@ -228,9 +252,9 @@ Por lo que se refiere a la fracción VI del artículo 23 de esta ley, al celebra
 
 Tratándose de documentos privados u otorgados fuera del Estado, los notarios, particulares o funcionarios judiciales, cuando sea potestativa la protocolización de sus resoluciones, darán aviso a la Secretaría, de los actos gravados en que intervengan por los impuestos a que se refiere este capítulo.
 
-###### Artículo 19.
+*Reformado P.O. 7753 Spto. C 24-Dic-2016*
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 24 DE DICIEMBRE DE 2016*
+###### Artículo 19.
 
 Los notarios, la Secretaría y demás autoridades, no expedirán testimonios ni darán trámites a actos o contratos, hasta que se paguen las contribuciones que se causen.
 
@@ -238,11 +262,11 @@ En todo caso, al margen de los testimonios y en los documentos privados, deberá
 
 No se dará trámite, ni se registrará documento alguno, si no obra en él dicha constancia.
 
-##### Sección SEGUNDA · DEL OBJETO Y DEL SUJETO
+##### SECCIÓN SEGUNDA · DEL OBJETO Y DEL SUJETO
+
+*Reformada P.O. 8065 “C” de fecha 21-Dic-2019*
 
 ###### Artículo 20.
-
-*REFORMADO PRIMER PÁRRAFO, P.O. 21 DE DICIEMBRE DE 2019*
 
 Son objeto de este impuesto la celebración, realización o ejecución en el Estado de los actos o contratos descritos en el presente artículo, que consten en instrumentos públicos o privados, ya sea que representen o no interés pecuniario para los contratantes, y además de manera enunciativa y no limitativa los siguientes casos:
 
@@ -258,7 +282,7 @@ b) Que se designe algún lugar del territorio de la entidad, para el cumplimient
 
 c) Que los contratos se hayan sometido a la jurisdicción de tribunales de la entidad.
 
-*ADICIONADA, P.O. 21 DE DICIEMBRE DE 2019*
+*Adicionada P.O. 8065 “C” de fecha 21-Dic-2019*
 
 IV. Celebración de instrumentos privados.
 
@@ -270,7 +294,7 @@ I. Con responsabilidad directa:
 
 a) En los contratos, las partes contratantes.
 
-*REFORMADO, P.O. 21 DE DICIEMBRE DE 2019*
+*Reformada P.O. 8065 “C” de fecha 21-Dic-2019*
 
 b) En los actos e instrumentos notariales o privados no contractuales, los otorgantes o promoventes.
 
@@ -280,7 +304,7 @@ a) Los representantes legales, voluntarios o gestores oficiosos de las personas 
 
 b) Los empleados y servidores públicos, notarios o corredores que expidan testimonios o den trámite a algún documento en que se consignen actos, convenios u operaciones objeto de este impuesto, sin que se hubiere cubierto, en su caso.
 
-##### Sección TERCERA · DE LA BASE DEL IMPUESTO
+##### SECCIÓN TERCERA · DE LA BASE DEL IMPUESTO
 
 ###### Artículo 22.
 
@@ -306,7 +330,7 @@ IV. En los demás contratos, actos, instrumentos notariales de índole no contra
 
 Cuando no sea posible lograr la concurrencia de alguno de los valores señalados, o éstos se aparten notoriamente de su valor comercial, la Secretaría, con los elementos que disponga, determinará el valor que sirva de base y que será lo más cercano al que le correspondería en una libre transacción mercantil del bien o derecho del que se trate.
 
-##### Sección CUARTA · DE LAS TASAS, CUOTAS Y PAGO DEL IMPUESTO
+##### SECCIÓN CUARTA · DE LAS TASAS, CUOTAS Y PAGO DEL IMPUESTO
 
 ###### Artículo 23.
 
@@ -334,21 +358,21 @@ V. Cuando su objeto sea la declaración de obra nueva, reconstrucción, reparaci
 
 VI. En los contratos preparatorios, cuyos hechos se hacen constar en escritura pública o documento privado. 0.5%
 
-*REFORMADA, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 VII. Cuando se trate de poder o mandato hecho constar en escritura pública o en escrito privado, exprese o no cantidad, sea especial o general. 1.0 UMA
 
 VIII. Los demás contratos, actos, instrumentos notariales de índole contractual, sin valor pecuniario, los protestos, protocolizaciones, expedición de testimonio o compulsas de documentos, libros y cualquier otra certificación, cuando no se transmitan derechos, acciones y obligaciones:
 
-*REFORMADO, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 a) Por las primeras tres hojas. 1.5 UMA
 
-*REFORMADO, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
-b) Por cada hoja subsecuente. 0.2 UMA
+b) Por cada hoja subsecuente. 0.2 UMA.
 
-*ADICIONADO, P.O. 21 DE DICIEMBRE DE 2019*
+*Adicionada P.O. 8065 “C” de fecha 21-Dic-2019*
 
 En el mes de septiembre, no se cobrará por la expedición de testimonio para el otorgamiento de testamento.
 
@@ -360,7 +384,7 @@ I. En los contratos y actos jurídicos en instrumentos notariales de índole con
 
 II. En los demás casos, a partir del día siguiente al de su otorgamiento o celebración.
 
-##### Sección QUINTA · DE LAS EXENCIONES
+##### SECCIÓN QUINTA · DE LAS EXENCIONES
 
 ###### Artículo 25.
 
@@ -376,9 +400,9 @@ IV. Los contratos de arrendamiento de bienes inmuebles.
 
 V. Los conceptos afectos al pago del impuesto al valor agregado, así como aquellos relacionados con el traslado de dominio de bienes inmuebles.
 
-#### Capítulo TERCERO · DEL IMPUESTO SOBRE NÓMINAS
+#### CAPÍTULO TERCERO · DEL IMPUESTO SOBRE NÓMINAS
 
-##### Sección PRIMERA · DEL OBJETO Y DEL SUJETO
+##### SECCIÓN PRIMERA · DEL OBJETO Y DEL SUJETO
 
 ###### Artículo 26.
 
@@ -394,7 +418,7 @@ IV. Los pagos o erogaciones realizadas por cualquiera de las formas que se seña
 
 V. La realización de pagos por cualquiera de las formas a que se refiere la fracción I de este artículo, llevado a cabo dentro o fuera del territorio del Estado, por un patrón, contratista, intermediario o tercero, por concepto de erogaciones o remuneraciones al trabajo personal realizado dentro del territorio del Estado, y prestado bajo la subordinación de un patrón distinto al que realiza el pago, tenga o no su domicilio fiscal dentro del territorio del Estado.
 
-*REFORMADO, P.O. 21 DE DICIEMBRE DE 2021*
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
 
 Para los efectos de este gravamen, se consideran erogaciones o remuneraciones al trabajo personal todas las contraprestaciones, cualquiera que sea el nombre con el que se les designe, ya sean ordinarias o extraordinarias, incluyendo viáticos cuando estos representen ingresos acumulables, gastos de representación, comisiones, premios, gratificaciones, primas y cualquier otra prestación que se entregue al trabajador, o a las personas que se mencionan en la fracción IV de este artículo y que no se encuentren exentas o no sean sujetas de este impuesto; de conformidad con lo dispuesto en los artículos 34 y 35 de esta Ley.
 
@@ -402,9 +426,9 @@ Para los efectos de este gravamen, se consideran erogaciones o remuneraciones al
 
 Son sujetos del impuesto sobre nómina, las personas físicas o jurídicas colectivas que realicen los pagos a que se refiere el artículo 26 de esta Ley, incluidas las personas físicas, jurídicas colectivas o las unidades económicas que bajo la dirección o dependencia de un patrón, contratista, intermediario o terceros, realicen dichos pagos.
 
-###### Artículo 27-A.
+*Adicionada P.O. 8065 “C” de fecha 21-Dic-2019*
 
-*ADICIONADO, P.O. 21 DE DICIEMBRE DE 2019*
+###### Artículo 27-A.
 
 En caso de que los sujetos de este impuesto realicen pagos a trabajadores por concepto de construcciones, edificaciones de obra, acabados, modificaciones y/o remodelaciones, e incumplan con la obligación puntual de pago, deberán de proporcionar a las autoridades fiscales que corresponda al domicilio donde se realizaron las obras, la base para determinar la cantidad y los accesorios legales generados. Si después de requerido el contribuyente por las autoridades fiscales competentes, no aporta dentro del término de 10 días hábiles los datos y/o documentos necesarios para la determinación del impuesto, o cuando no sea posible establecer la base, se calculará considerando el número de metros cuadrados de construcción que declare el propio contribuyente o determinen las autoridades fiscales. La base sobre la cual se aplicará la tasa será el importe del resultado de multiplicar el número de metros cuadrados de construcción por el costo de mano de obra por metro cuadrado vigente al momento de la determinación de las autoridades fiscales.
 
@@ -412,9 +436,11 @@ Los propietarios que realicen la edificación de una sola vivienda de interés s
 
 Para los efectos de este impuesto la prestación del servicio personal debe realizarse en territorio del Estado, con independencia de la forma y lugar de pago.
 
-###### Artículo 27-B.
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
 
-*REFORMADO, P.O. 21 DE DICIEMBRE DE 2021*
+*Adicionada P.O. 8065 “C” de fecha 21-Dic-2019*
+
+###### Artículo 27-B.
 
 Están obligadas a retener y enterar este impuesto las personas físicas y jurídicas colectivas que contraten la prestación de servicios de personal con un tercero, intermediario laboral o cualquiera que sea su denominación y deberán presentar aviso, mediante las formas aprobadas por la Secretaría, donde informe:
 
@@ -436,9 +462,9 @@ Lo anterior con independencia de que el proveedor, preste o no, los servicios es
 
 Las personas físicas y jurídicas colectivas que contraten la prestación de servicios de personal con un tercero, intermediario laboral o cualquiera que sea su denominación que incumpla con el pago del Impuesto Sobre Nóminas que les corresponda de conformidad con el artículo 26 de esta Ley, serán responsables solidarios del impuesto omitido, de conformidad con el artículo 18, fracción XIV del Código Fiscal del Estado de Tabasco.
 
-###### Artículo 27-C.
+*Adicionada P.O. Extraordinario 232 de fecha 21-Dic-2021*
 
-*ADICIONADO, P.O. 21 DE DICIEMBRE DE 2021*
+###### Artículo 27-C.
 
 Las personas físicas o jurídicas colectivas que obtengan la adjudicación de una obra pública Federal, Estatal o Municipal que se desarrolle en el territorio del Estado de Tabasco, deberán cumplir con las obligaciones de retener y enterar el Impuesto Sobre Nóminas que corresponda a las personas físicas o jurídicas colectivas, a las que le delegue mediante cualquier figura jurídica, la ejecución de esa obra pública, salvo que esta última figura entere el Impuesto Sobre Nómina.
 
@@ -456,63 +482,77 @@ El contribuyente recaudador, será responsable solidario en términos del artíc
 
 Lo que los municipios del Estado enteren por concepto de impuesto sobre nómina les será retribuido de conformidad con la Ley de Coordinación Fiscal y Financiera del Estado y demás disposiciones aplicables.
 
-##### Sección SEGUNDA · DE LA BASE, TASA Y PAGO DEL IMPUESTO
+*Adicionada P.O. 8793 de fecha 12-Dic-2026*
+
+No serán objeto de retribución aquellos montos que corresponden a periodos enterados extemporáneamente, con una antigüedad mayor de 12 meses; así como, tampoco los enteros que se realicen como resultado de facultades de comprobación.
+
+##### SECCIÓN SEGUNDA · DE LA BASE, TASA Y PAGO DEL IMPUESTO
 
 ###### Artículo 29.
 
 Es base de este impuesto, el monto total de los pagos a que se refiere el artículo 26 de esta Ley.
 
-###### Artículo 30.
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 5 DE JULIO DE 2017*
+###### Artículo 30.
 
 Este impuesto se causará, liquidará y pagará en razón de las siguientes tasas, sobre el monto total de los pagos a que se refiere el artículo anterior, aun cuando no excedan del valor diario de la Unidad de Medida y Actualización:
 
-*REFORMADA, P.O. 18 DE DICIEMBRE DE 2024*
+*Reformada P.O. 8586 “L” de fecha 18-Dic-2024*
 
-I. Cuando se trate de los Poderes de la Federación y del Estado, sus dependencias, órganos administrativos desconcentrados, entidades y empresas productivas, Órganos Autónomos de la Federación y del Estado, así como los Municipios y sus dependencias y entidades. 3.0 %
+*Reformada P.O. 7853 “E” de fecha 09-Diciembre-2017*
 
-*REFORMADA, P.O. 18 DE DICIEMBRE DE 2024*
+I. Cuando se trate de los Poderes de la Federación y del Estado, sus dependencias, órganos administrativos desconcentrados, entidades y empresas productivas, así como los Órganos Autónomos de la Federación y del Estado, así como los Municipios y sus dependencias y entidades. 3.0%
 
-II. Cuando se trate de los demás sujetos pasivos de la relación jurídico tributaria. 3.5 %
+*Reformada P.O. 8586 “L” de fecha 18-Dic-2024*
+
+II. Cuando se trate de los demás sujetos pasivos de la relación jurídico tributaria. 3.5%
+
+*Reformada P.O. 8793 de fecha 12-Dic-2026*
 
 ###### Artículo 31.
 
-El pago de este impuesto deberá efectuarse a más tardar el día 20 de cada uno de los meses del ejercicio, mediante declaración que contenga los datos relativos al establecimiento.
+El pago de este impuesto deberá efectuarse a más tardar el día 20 del mes siguiente a aquel en que efectuó los pagos o remuneraciones a que hace referencia el artículo 26 de esta Ley, mediante declaración que contenga los datos relativos al establecimiento.
 
 ###### Artículo 32.
 
 Los contribuyentes presentarán sus declaraciones y efectuarán el pago del impuesto al que hace referencia el presente capítulo en los lugares y a través de los mecanismos que para tal efecto disponga la Secretaría mediante disposiciones de carácter general.
 
-##### Sección TERCERA · DE LAS OBLIGACIONES DE LOS CONTRIBUYENTES
+##### SECCIÓN TERCERA · DE LAS OBLIGACIONES DE LOS CONTRIBUYENTES
 
 ###### Artículo 33.
 
 Son obligaciones de los contribuyentes de este impuesto:
 
-*REFORMADA, P.O. 9 DE DICIEMBRE DE 2017*
+*Reformada P.O. 7853 “E” de fecha 09-Diciembre-2017*
 
 I. Inscribirse dentro de los treinta días siguientes a aquel en que se inicien sus actividades, utilizando al efecto, las formas aprobadas por la Secretaría, con los datos que las mismas exijan, en los términos y condiciones establecidos en el artículo 29 del Código Fiscal del Estado de Tabasco.
 
-*REFORMADA, P.O. 21 DE DICIEMBRE DE 2021*
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
 
-II. Presentar en los términos y condiciones establecidos en el artículo 29 del Código Fiscal del Estado de Tabasco, dentro del plazo señalado en la fracción anterior, los avisos de cambio de nombre o razón social, domicilio, actividad, suspensión de actividades o cierre de establecimiento y en general, cualquier aviso relacionado con su Registro Estatal de Contribuyentes
+*Reformada P.O. 7853 “E” de fecha 09-Diciembre-2017*
 
-III. Presentar los avisos, datos, documentos e informes que le soliciten las autoridades fiscales en relación con este impuesto, dentro de los plazos y en los lugares señalados al respecto.
+II. Presentar en los términos y condiciones establecidos en el artículo 29 del Código Fiscal del Estado de Tabasco, dentro del plazo señalado en la fracción anterior, los avisos de cambio de nombre o razón social, domicilio, actividad, suspensión de actividades o cierre de establecimiento y en general, cualquier aviso relacionado con su Registro Estatal de Contribuyentes.
 
-*REFORMADA, P.O. 21 DE DICIEMBRE DE 2021*
+*Reformada P.O. 8793 de fecha 12-Dic-2026*
+
+III. Llevar la contabilidad de conformidad con el artículo 28, fracción I, del Código Fiscal del Estado de Tabasco y presentarla conjuntamente con los datos, documentos e informes que le requieran las autoridades fiscales, en relación con este impuesto, dentro de los plazos y en los lugares señalados al respecto.
+
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
 
 IV. Presentar una sola declaración, cuando tengan varios establecimientos dentro del Estado, detallando la información por cada una de las sucursales.
 
-*REFORMADA, P.O. 21 DE DICIEMBRE DE 2021*
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
 
 V. Presentar los avisos previstos en los artículos 27-B y 27-C de esta Ley.
 
-VI. (DEROGADA, P.O. 21 DE DICIEMBRE DE 2021)
+*Derogada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+VI. Se deroga.
 
 VII. Cuando las personas físicas o jurídicas colectivas, que contraten a su vez con otras personas físicas o jurídicas colectivas, la prestación de servicios que deban realizarse con trabajadores de estos últimos y cuyos domicilios estén ubicados fuera del territorio del Estado, deberán retener y enterar el impuesto que corresponda pagar a sus contratados, siempre que el servicio personal se preste en el territorio del Estado, debiendo entregar por la retención constancia respectiva.
 
-##### Sección CUARTA · DE LOS BENEFICIOS FISCALES, EXENCIONES Y NO SUJECIONES
+##### SECCIÓN CUARTA · DE LOS BENEFICIOS FISCALES, EXENCIONES Y NO SUJECIONES
 
 ###### Artículo 34.
 
@@ -526,7 +566,9 @@ III. Jubilaciones y pensiones, en caso de invalidez, cesantía, vejez y muerte.
 
 IV. Gastos funerarios.
 
-*ADICIONADA [N. DE E. REFORMADA], P.O. 21 DE DICIEMBRE DE 2021*
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Adicionada P.O. 8065 “C” de fecha 21-Dic-2019*
 
 V. Viáticos cuando se presenten los comprobantes fiscales y estos no rebasen el margen de comprobación de acuerdo al artículo 152 del Reglamento de la Ley de Impuesto sobre la Renta.
 
@@ -540,7 +582,7 @@ II. Clubes y asociaciones de servicios sociales, partidos políticos e instituci
 
 ###### Artículo 36.
 
-Los contribuyentes que tengan contratados, generen espacios laborales o adicionen trabajadores con discapacidad motriz, y que para superarla requieran usar permanentemente prótesis, muletas o sillas de ruedas; mental; auditiva o de lenguaje, en un ochenta por ciento o más de la capacidad normal o tratándose de invidentes; tendrán derecho a un subsidio fiscal consistente en el 100 por ciento del pago de impuesto sobre nómina enterado por las remuneraciones percibidas por cada trabajador que se encuentre en los supuesto (sic) previstos en el presente artículo, de conformidad con lo siguiente:
+Los contribuyentes que tengan contratados, generen espacios laborales o adicionen trabajadores con discapacidad motriz, y que para superarla requieran usar permanentemente prótesis, muletas o sillas de ruedas; mental; auditiva o de lenguaje, en un ochenta por ciento o más de la capacidad normal o tratándose de invidentes; tendrán derecho a un subsidio fiscal consistente en el 100 por ciento del pago de impuesto sobre nómina enterado por las remuneraciones percibidas por cada trabajador que se encuentre en los supuesto previstos en el presente artículo, de conformidad con lo siguiente:
 
 I. El subsidio se considerará tomando en cuenta cada persona con discapacidad que se encuentre en la plantilla de trabajadores de los centros de trabajo ubicados dentro del territorio del Estado.
 
@@ -548,9 +590,15 @@ II. Los contribuyentes que deseen aplicar el subsidio fiscal deberán anexar cop
 
 El subsidio fiscal que se otorga en el presente artículo no podrá ser acumulable con ningún otro beneficio, estímulo, o incentivo fiscal.
 
-#### Capítulo CUARTO · DEL IMPUESTO SOBRE HONORARIOS POR ACTIVIDADES PROFESIONALES Y EJERCICIOS LUCRATIVOS NO GRAVADOS POR LA LEY DEL IMPUESTO AL VALOR AGREGADO
+*Adicionada P.O. 8793 de fecha 12-Dic-2026*
 
-##### Sección PRIMERA · DE LAS DISPOSICIONES GENERALES
+###### Artículo 36 Bis.
+
+Se podrán otorgar descuentos o, en su caso, reducir el pago del impuesto establecido en el presente capítulo con motivo de programas sociales, gubernamentales o colectivos, así como específicos de beneficio social o de inversión para los contribuyentes que realicen actividades económicas productivas al interior de los Polos de Desarrollo Económico para el Bienestar que emprenda el Gobierno del Estado
+
+#### CAPÍTULO CUARTO · DEL IMPUESTO SOBRE HONORARIOS POR ACTIVIDADES PROFESIONALES Y EJERCICIOS LUCRATIVOS NO GRAVADOS POR LA LEY DEL IMPUESTO AL VALOR AGREGADO
+
+##### SECCIÓN PRIMERA · DE LAS DISPOSICIONES GENERALES
 
 ###### Artículo 37.
 
@@ -568,89 +616,99 @@ Respecto a las personas señaladas en el artículo 41 de esta Ley, los obligados
 
 Los obligados a retener el impuesto, al efectuar el entero de la retención, deberán presentar una copia del contrato donde se señale el monto de los honorarios devengados por el contribuyente, con la finalidad de que se proceda a la liquidación con base en dicho contrato.
 
-##### Sección SEGUNDA · DEL OBJETO, SUJETO Y BASE
+##### SECCIÓN SEGUNDA · DEL OBJETO, SUJETO Y BASE
+
+*Reformada P.O. 8482 “J” de fecha 20-Dic-2023*
+
+*Reformado P.O. 8380 “H” de fecha 28-Dic-2022*
 
 ###### Artículo 39.
 
-*REFORMADO, P.O. 20 DE DICIEMBRE DE 2023*
-
 Son objeto de este impuesto, los ingresos que se perciban únicamente por los servicios profesionales de medicina, cuando su prestación requiera título de médico conforme a las leyes, siempre y cuando sean prestados por personas físicas, ya sea individualmente o por conducto de sociedades civiles, de conformidad con lo establecido en la fracción XIV del artículo 15 de la Ley del Impuesto al Valor Agregado.
 
-###### Artículo 40.
+*Adicionado P.O. 8380 “H” de fecha 28-Dic-2022*
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 28 DE DICIEMBRE DE 2022*
+###### Artículo 40.
 
 Son sujetos de este impuesto, las personas físicas que perciban ingresos por los conceptos señalados en el artículo anterior, por actividades efectuadas dentro del Estado, mediante transferencia bancaria o tarjeta bancaria de débito o crédito, sin limitar a los usuarios que requieran sus servicios a recibir el pago exclusivamente en efectivo.
 
 Cuando las personas físicas operen organizadas en agrupaciones profesionales, asociaciones o sociedades de carácter civil, serán sujetas del impuesto, por la participación que les corresponda en los ingresos de la organización.
 
-*ADICIONADO, P.O. 21 DE DICIEMBRE DE 2021*
+*Adicionada P.O. Extraordinario 232 de fecha 21-Dic-2021*
 
-Cuando se trate de procedimientos quirúrgicos, incluyendo al responsable de aplicar la anestesia, las personas físicas y jurídico colectivas, que en sus instalaciones permitan la prestación de esos servicios lucrativos, estarán obligados (sic) presentar aviso que contenga 1) nombre del prestador de servicios, 2) RFC del prestador de servicios, 3) nombre del servicio prestado, 4) Lugar donde ejecutó el servicio, 5) Fecha en la que prestó el servicio, 6) Nombre del paciente al que se le realizó el procedimiento quirúrgico, 7) Honorarios cobrados por el prestador de servicios; información que deberá ser proporcionada por el prestador de servicios independientes a más tardar dentro de los 5 días hábiles siguientes a aquel en que preste el servicio.
+Cuando se trate de procedimientos quirúrgicos, incluyendo al responsable de aplicar la anestesia, las personas físicas y jurídico colectivas, que en sus instalaciones permitan la prestación de esos servicios lucrativos, estarán obligados presentar aviso que contenga 1) nombre del prestador de servicios, 2) RFC del prestador de servicios, 3) nombre del servicio prestado, 4) Lugar donde ejecutó el servicio, 5) Fecha en la que prestó el servicio, 6) Nombre del paciente al que se le realizó el procedimiento quirúrgico, 7) Honorarios cobrados por el prestador de servicios; información que deberá ser proporcionada por el prestador de servicios independientes a más tardar dentro de los 5 días hábiles siguientes a aquel en que preste el servicio.
 
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2024*
+*Reformada P.O. 8586 “L” de fecha 18-Dic-2024*
+
+*Adicionada P.O. Extraordinario 232 de fecha 21-Dic-2021*
 
 El aviso referido en el párrafo anterior, se presentará bimestralmente a más tardar el día 20 de los meses de: marzo, mayo, julio, septiembre, noviembre, así como, de enero del siguiente año, en la Dirección de Recaudación de la Subsecretaría de Ingresos de la Secretaría.
 
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2024*
+*Reformada P.O. 8586 “L” de fecha 18-Dic-2024*
+
+*Adicionada P.O. Extraordinario 232 de fecha 21-Dic-2021*
 
 Será obligación de las personas físicas y jurídicas colectivas, que en sus instalaciones permitan la prestación de procedimientos quirúrgicos, incluyendo al responsable de aplicar la anestesia, el recaudar y enterar a la Secretaría, el Impuesto Sobre Honorarios por actividades profesionales y ejercicios lucrativos no gravados por la Ley del Impuesto al Valor Agregado que por estos procedimientos le corresponda pagar a los prestadores de servicio.
 
-*ADICIONADO, P.O. 21 DE DICIEMBRE DE 2021*
+*Adicionada P.O. Extraordinario 232 de fecha 21-Dic-2021*
 
 Para efectos del párrafo anterior, los referidos prestadores de servicio podrán acreditar en la declaración bimestral del Impuesto Sobre Honorarios por actividades profesionales y ejercicios lucrativos no gravados por la ley del impuesto al valor agregado, el monto por concepto de este impuesto que hayan pagado a las personas físicas y jurídicas colectivas, que en sus instalaciones permitan la prestación de procedimientos quirúrgicos.
 
-*ADICIONADO, P.O. 28 DE DICIEMBRE DE 2022*
+*Adicionado P.O. 8380 “H” de fecha 28-Dic-2022*
 
 Las personas físicas o jurídicas colectivas que omitan presentar el aviso a que hace referencia el tercer párrafo de este artículo, serán solidariamente responsables del impuesto que se deje de pagar.
 
-*ADICIONADO, P.O. 28 DE DICIEMBRE DE 2022*
+*Adicionado P.O. 8380 “H” de fecha 28-Dic-2022*
 
 Para efectos de calcular el impuesto omitido causado por los prestadores de servicio a que se refiere el tercer párrafo del presente artículo, la Autoridad Fiscal en el ejercicio de sus facultades de comprobación, podrá determinar presuntivamente la contribución omitida, utilizando para tal efecto el procedimiento establecido en los artículos 48 y 48 ter del Código Fiscal del Estado de Tabasco.
 
-###### Artículo 41.
+*Reformado P.O. 8380 “H” de fecha 28-Dic-2022*
 
-*REFORMADO, P.O. 28 DE DICIEMBRE DE 2022*
+###### Artículo 41.
 
 Las personas físicas o jurídicas colectivas que en sus establecimientos permitan la prestación de las actividades profesionales y ejercicios lucrativos no gravados por la Ley del Impuesto al Valor Agregado y que a su vez realicen el pago de los honorarios respectivos a los profesionales de medicina, deberán retener y enterar bimestralmente este impuesto en la Receptoría de Rentas que corresponda en forma, a más tardar el día 20 de los meses de: marzo, mayo, julio, septiembre, noviembre, así como, de enero del siguiente año; en todos los casos, posterior a la acusación del impuesto, siendo en todo caso solidariamente responsables de este impuesto.
 
 ###### Artículo 42.
 
-Es base de este impuesto, el monto total de los ingresos a que se refiere el artículo 39 de esta Ley.
+Es base de este impuesto, el monto total de los ingresos a que se refiere el
 
-##### Sección TERCERA · DE LAS TASAS Y PAGO DEL IMPUESTO
+artículo 39 de esta Ley.
+
+##### SECCIÓN TERCERA · DE LAS TASAS Y PAGO DEL IMPUESTO
+
+*Reformado P.O. 8380 “H” de fecha 28-Dic-2022*
 
 ###### Artículo 43.
 
-*REFORMADO, P.O. 28 DE DICIEMBRE DE 2022*
-
 El impuesto se causará, liquidará y pagará conforme a la tasa del 3% sobre el importe total de los ingresos.
+
+*Reformado P.O. 8380 “H” de fecha 28-Dic-2022*
 
 ###### Artículo 44.
 
-*REFORMADO, P.O. 28 DE DICIEMBRE DE 2022*
-
 El pago del impuesto a que se refiere este capítulo, se efectuará bimestralmente, a más tardar el día 20 de los meses de: marzo, mayo, julio, septiembre, noviembre; así como, de enero del siguiente año.
 
-##### Sección CUARTA · DE LAS OBLIGACIONES DE LOS CONTRIBUYENTES Y DE TERCEROS
+##### SECCIÓN CUARTA · DE LAS OBLIGACIONES DE LOS CONTRIBUYENTES Y DE TERCEROS
 
 ###### Artículo 45.
 
 Los sujetos de este impuesto están obligados a:
 
-*REFORMADA, P.O. 9 DE DICIEMBRE DE 2017*
+*Reformada P.O. 7853 “E” de fecha 09-Diciembre-2017*
 
 I. Inscribirse dentro de los treinta días siguientes a aquél en que se inicien sus actividades, utilizando al efecto, las formas oficiales aprobadas por la Secretaría, con los datos que las mismas exijan, en los términos y condiciones establecidos en el artículo 29 del Código Fiscal del Estado de Tabasco.
 
-*REFORMADA, P.O. 9 DE DICIEMBRE DE 2017*
+*Reformada P.O. 7853 “E” de fecha 09-Diciembre-2017*
 
-II. Presentar en la Receptoría de Rentas que corresponda a su domicilio fiscal en los términos y condiciones establecidos en el artículo 29 del Código Fiscal del Estado de Tabasco, dentro del plazo señalado en el (sic) fracción anterior, los avisos de cambio de nombre o razón social, domicilio, actividad, suspensión de actividades o cierre de establecimiento y en general, cualquier aviso relacionado con su Registro Estatal de Contribuyentes.
+II. Presentar en la Receptoría de Rentas que corresponda a su domicilio fiscal en los términos y condiciones establecidos en el artículo 29 del Código Fiscal del Estado de Tabasco, dentro del plazo señalado en el fracción anterior, los avisos de cambio de nombre o razón social, domicilio, actividad, suspensión de actividades o cierre de establecimiento y en general, cualquier aviso relacionado con su Registro Estatal de Contribuyentes.
 
-III. Presentar los avisos, documentos, datos e información que le solicite la autoridad fiscal en relación con este impuesto, dentro de los plazos y lugares señalados al efecto.
+*Reformada P.O. 8793 de fecha 12-Dic-2026*
+
+III. Llevar la contabilidad de conformidad con el artículo 28, fracción I del Código Fiscal del Estado de Tabasco y presentarla conjuntamente con los datos, documentos e informes que le requieran las autoridades fiscales, en relación con este impuesto, dentro de los plazos y en los lugares señalados al respecto.
 
 IV. Llevar los libros o registros y expedir la documentación comprobatoria, tanto de sus ingresos como del pago del impuesto, que en forma general señala la Secretaría y que podrán ser los mismos que establezcan las disposiciones fiscales federales correspondientes.
 
-*ADICIONADA, P.O. 28 DE DICIEMBRE DE 2022*
+*Adicionado P.O. 8380 “H” de fecha 28-Dic-2022*
 
 V. Aceptar el pago de los honorarios que cobre por las actividades a que hace referencia este capítulo, mediante transferencia bancaria o tarjeta bancaria de débito o crédito, sin limitar a los usuarios que requieran sus servicios a recibir el pago exclusivamente en efectivo.
 
@@ -658,9 +716,9 @@ V. Aceptar el pago de los honorarios que cobre por las actividades a que hace re
 
 La obligación de proporcionar los datos y documentos que le sean solicitados por la Secretaría, existe también para los retenedores del impuesto y en general para quienes hagan los pagos a los contribuyentes a que se refiere este capítulo.
 
-#### Capítulo QUINTO · DEL IMPUESTO SOBRE LOTERÍAS, RIFAS, SORTEOS, JUEGOS CON APUESTAS Y CONCURSOS DE TODA CLASE
+#### CAPÍTULO QUINTO · DEL IMPUESTO SOBRE LOTERÍAS, RIFAS, SORTEOS Y CONCURSOS DE TODA CLASE
 
-##### Sección PRIMERA · DEL OBJETO Y DEL SUJETO
+##### SECCIÓN PRIMERA · DEL OBJETO Y DEL SUJETO
 
 ###### Artículo 47.
 
@@ -674,11 +732,11 @@ III. La obtención de ingresos o premios derivados de loterías, rifas, sorteos 
 
 IV. La obtención de ingresos o premios derivados de la celebración de juegos de azar, apuesta electrónica, en los que se incluyen, independientemente del nombre con el que se les designe, a aquellos en los que el ingreso o premio se obtenga por la destreza del participante en el uso de máquinas que en su desarrollo utilicen imágenes visuales electrónicas como números, cartas, símbolos, figuras u otras similares, independientemente de que en alguna etapa de su desarrollo intervenga directa o indirectamente el azar.
 
-*ADICIONADA, P.O. 25 DE MARZO DE 2020*
+*Adicionada P.O. 8092 “E” de fecha 20-Marzo-2020*
 
 V. La realización de juegos con apuestas, independientemente del nombre que se les designe, que requieran permiso de conformidad con lo dispuesto en la Ley Federal de Juegos y Sorteos, y su Reglamento.
 
-*[N. DE E. PERTENCE A LA FRACCIÓN V, P.O. 25 DE MARZO DE 2020]*
+*Adicionada P.O. 8092 “E” de fecha 20-Marzo-2020*
 
 Quedan comprendidos en los juegos con apuestas aquellos en los que solo se reciban, capten, crucen o exploten apuestas.
 
@@ -688,13 +746,13 @@ Son sujetos de este Impuesto:
 
 I. Las personas físicas y jurídicas colectivas que obtengan ingresos o premios derivados de loterías, rifas, sorteos y concursos de toda clase, que hayan sido cobrados en el territorio del Estado. Las personas o instituciones que organicen o celebren los eventos objeto del impuesto les deberán retener el correspondiente al momento de efectuar el pago.
 
-*REFORMADA, P.O. 25 DE MARZO DE 2020*
+*Reformada P.O. 8092 “E” de fecha 20-Marzo-2020*
 
 II. Las personas físicas, jurídicas colectivas o unidades económicas sin personalidad jurídica que organicen, celebren o realicen loterías, rifas, sorteos, juegos con apuestas y concursos de toda clase, incluidos aquellos que se organicen o celebren en base al uso de máquinas y aparatos tecnológicos que funcionen con dinero, fichas o tarjetas electrónicas que simulen monederos.
 
 III. Las personas físicas y jurídicas colectivas que obtengan ingresos o premios derivados de rifas o sorteos a que se refiere el punto que antecede, independientemente que el organizador y el evento mismo de cuyo resultado dependerá la obtención del ingreso o premio, se encuentren o se celebren fuera del territorio del Estado.
 
-##### Sección SEGUNDA · DE LA BASE, CAUSACIÓN, TASA, CUOTA Y PAGO DEL IMPUESTO
+##### SECCIÓN SEGUNDA · DE LA BASE, CAUSACIÓN, TASA, CUOTA Y PAGO DEL IMPUESTO
 
 ###### Artículo 49.
 
@@ -712,7 +770,7 @@ Cuando no se desglose y compruebe a satisfacción de la autoridad fiscal el valo
 
 No se considerará como premio el reintegro correspondiente al billete que permitió participar en loterías, rifas, sorteos y concursos de todas clases.
 
-*ADICIONADA (N. DE E. CON SUS PÁRRAFOS E INCISOS], P.O. 25 DE MARZO DE 2020*
+*Adicionada en su totalidad P.O. 8092 “E” de fecha 20-Marzo-2020*
 
 III. Para los sujetos que realicen juegos con apuestas, el valor de los actos o actividades realizados establecidos en la fracción V del artículo 47.
 
@@ -726,15 +784,13 @@ a) Los premios efectivamente pagados o entregados conforme a las disposiciones a
 
 b) Las cantidades efectivamente devueltas a los participantes, siempre que las devoluciones se efectúen previo a la realización del evento y estas se encuentren debidamente registradas en contabilidad y, tratándose de juegos en los que se apueste, también se registren en el sistema central de apuestas. Cuando el premio incluya la devolución de la cantidad efectivamente percibida del participante, dicho concepto se disminuirá únicamente como premio.
 
-*[N. DE E. PERTENCE A LA FRACCIÓN III, P.O. 25 DE MARZO DE 2020]*
-
 Cuando el monto de los conceptos mencionados en los incisos anteriores sea superior a los valores de las actividades a que se refiere la fracción V del artículo 47 de esta Ley, correspondientes al mes de que se trate, la diferencia se podrá disminuir en los meses siguientes hasta agotarse.
 
 ###### Artículo 50.
 
 Este impuesto se causa:
 
-*REFORMADA, P.O. 25 DE MARZO DE 2020*
+*Reformada P.O. 8092 “E” de fecha 20-Marzo-2020*
 
 I. Para los sujetos que organicen, celebren o realicen loterías, rifas, sorteos, juegos con apuestas o concursos de toda clase, en el momento en que se entregue a los participantes los boletos, billetes, contraseñas o cualquier otro tipo de comprobantes que permitan participar en cualquiera de los eventos señalados como objeto del impuesto.
 
@@ -746,7 +802,9 @@ Los sujetos que organicen o celebren el evento que dé origen al pago del impues
 
 Sobre la base gravable, se aplicarán las tasas y cuotas siguientes:
 
-*REFORMADA, P.O. 25 DE MARZO DE 2020*
+*Reformada P.O. 8092 “E” de fecha 20-Marzo-2020*
+
+*Reformada P.O. 8065 “C” de fecha 21-Dic-2019*
 
 I. Del 6.0 por ciento, para quienes organicen, celebren o realicen loterías, rifas, sorteos, juegos con apuestas o concursos de toda clase en el Estado.
 
@@ -754,7 +812,9 @@ II. Del 6.0 por ciento, para quienes obtengan premios derivados de loterías, ri
 
 Quienes entreguen los premios a que se refiere este capítulo, tendrán obligación de efectuar las retenciones de este impuesto, así como de proporcionar, cuando así lo solicite el interesado, constancia de retención de dicho impuesto.
 
-*REFORMADA, P.O. 25 DE MARZO DE 2020*
+*Reformada P.O. 8092 “E” de fecha 20-Marzo-2020*
+
+*Reformada P.O. 8065 “C” de fecha 21-Dic-2019*
 
 III. Una cuota mensual de 17.26 UMA por cada máquina o aparato tecnológico que tengan los sujetos del impuesto, cuando la realización de juegos, sorteos y concursos que se organicen o celebren en base al uso de dichas máquinas y aparatos tecnológicos que funcionen con dinero, fichas o tarjetas electrónicas que simulen monederos, en los que el premio se obtenga por la destreza del participante en el uso de dichas máquinas o aparatos tecnológicos, o bien, que en el uso de las mismas intervenga directa o indirectamente el azar.
 
@@ -764,13 +824,13 @@ Cuando se haya enterado la cuota a la que se refiere la presente fracción, no s
 
 Los sujetos obligados al pago del impuesto con responsabilidad directa o solidaria por retención, realizarán el pago a más tardar el día 20 del mes siguiente a aquel al que corresponda el pago. Dicho pago se entenderá definitivo.
 
-##### Sección TERCERA · DE LAS OBLIGACIONES DE LOS CONTRIBUYENTES
+##### SECCIÓN TERCERA · DE LAS OBLIGACIONES DE LOS CONTRIBUYENTES
 
 ###### Artículo 53.
 
 Los sujetos de este impuesto tendrán las siguientes obligaciones:
 
-*REFORMADA, P.O. 25 DE MARZO DE 2020*
+*Reformada P.O. 8092 “E” de fecha 20-Marzo-2020*
 
 I. Tratándose de personas que habitualmente organicen o realicen loterías, rifas, sorteos, juegos con apuestas y concursos de toda clase, deberán solicitar la inscripción en el registro de contribuyentes del Estado, utilizando para tales efectos las formas aprobadas por la Secretaría. Las personas jurídicas colectivas estarán obligadas a entregar una copia del acta o documento constitutivo.
 
@@ -782,11 +842,11 @@ IV. Conservar a disposición de las autoridades fiscales y exhibir cuando se les
 
 V. Cuando los sujetos realicen eventos en varios establecimientos, acumularán la información de todos ellos en la declaración que corresponda a su domicilio fiscal en el Estado.
 
-##### Sección CUARTA · DE LAS EXENCIONES
+##### SECCIÓN CUARTA · DE LAS EXENCIONES
+
+*Reformada P.O. 8092 “E” de fecha 20-Marzo-2020*
 
 ###### Artículo 54.
-
-*REFORMADO PRIMER PÁRRAFO, P.O. 25 DE MARZO DE 2020*
 
 Estarán exentos de este impuesto, y únicamente por la organización, celebración o realización de loterías, rifas, sorteos, juegos con apuestas y concursos de toda clase:
 
@@ -794,7 +854,7 @@ I. La Federación en forma directa;
 
 II. Los Estados de la República Mexicana y sus Municipios, ambos en forma directa;
 
-*REFORMADA, P.O. 21 DE DICIEMBRE DE 2019*
+*Reformada P.O. 8065 “C” de fecha 21-Dic-2019*
 
 III. La Ciudad de México y sus Alcaldías, ambos en forma directa;
 
@@ -806,13 +866,15 @@ Todos los sujetos exentos que se mencionan en este artículo deberán cumplir co
 
 En ningún caso se entenderán exentos del pago del impuesto los ingresos o premios obtenidos.
 
-#### Capítulo QUINTO BIS · DEL IMPUESTO A LAS EROGACIONES EN JUEGOS CON APUESTAS
+*Adicionada P.O. 8092 “E” de fecha 20-Marzo-2020*
 
-##### Sección PRIMERA · DISPOSICIONES GENERALES
+#### CAPÍTULO QUINTO BIS · DEL IMPUESTO A LAS EROGACIONES EN JUEGOS CON APUESTAS
+
+##### SECCIÓN PRIMERA · DISPOSICIONES GENERALES
+
+*Adicionada P.O. 8092 “E” de fecha 20-Marzo-2020*
 
 ###### Artículo 54 Bis.
-
-*ADICIONADO, P.O. 25 DE MARZO DE 2020*
 
 Para los efectos de este capítulo se entenderá por:
 
@@ -832,31 +894,33 @@ f) Todos aquellos que requieran permiso de conformidad con lo dispuesto en la Le
 
 II. Apuesta: el monto susceptible de apreciarse en moneda nacional que se arriesga en un juego de los que requieran permiso de conformidad con lo dispuesto en la Ley Federal de Juegos y Sorteos, y su Reglamento, con la posibilidad de obtener o ganar un premio, cuyo monto, sumado a la cantidad arriesgada deberá ser superior a esta.
 
-###### Artículo 54 Ter.
+*Adicionada P.O. 8092 “E” de fecha 20-Marzo-2020*
 
-*ADICIONADO, P.O. 25 DE MARZO DE 2020*
+###### Artículo 54 Ter.
 
 El impuesto previsto en este capítulo se causará y pagará con independencia de los impuestos a que se refiere el capítulo anterior.
 
-##### Sección SEGUNDA · DEL OBJETO Y DEL SUJETO
+*Adicionada P.O. 8092 “E” de fecha 20-Marzo-2020*
+
+##### SECCIÓN SEGUNDA · DEL OBJETO Y DEL SUJETO
+
+*Adicionada P.O. 8092 “E” de fecha 20-Marzo-2020*
 
 ###### Artículo 54 Quater.
-
-*ADICIONADO, P.O. 25 DE MARZO DE 2020*
 
 Es objeto de este impuesto las erogaciones que realicen las personas dentro del territorio del estado de Tabasco para participar en juegos con apuestas.
 
 Se incluyen como erogaciones para participar en juegos con apuestas, las cantidades que entreguen a operadores de los establecimientos por concepto de acceso y utilización de máquinas o instalaciones relacionados con los juegos con apuestas, cualquiera que sea el nombre que se les designe.
 
-###### Artículo 54 Quinquies.
+*Adicionada P.O. 8092 “E” de fecha 20-Marzo-2020*
 
-*ADICIONADO, P.O. 25 DE MARZO DE 2020*
+###### Artículo 54 Quinquies.
 
 Son sujetos de este impuesto las personas que realicen erogaciones dentro del territorio del estado de Tabasco para participar en juegos con apuestas.
 
-###### Artículo 54 Sexies.
+*Adicionada P.O. 8092 “E” de fecha 20-Marzo-2020*
 
-*ADICIONADO, P.O. 25 DE MARZO DE 2020*
+###### Artículo 54 Sexies.
 
 Serán responsables solidarios del impuesto, en adición al operador del establecimiento en el que se realicen los juegos o en los que se instalen las máquinas de juegos, cualquiera de las siguientes personas físicas o jurídicas colectivas, cuando no sean ellas quienes reciban los pagos del contribuyente:
 
@@ -868,47 +932,55 @@ III. Las que reciban cantidades a fin de permitir a terceros la participación e
 
 IV. Los propietarios o legítimos poseedores de las máquinas de juegos a que se refiere este capítulo.
 
-##### Sección TERCERA · DE LA BASE, CAUSACIÓN, TASA Y PAGO DEL IMPUESTO
+*Adicionada P.O. 8092 “E” de fecha 20-Marzo-2020*
+
+##### SECCIÓN TERCERA · DE LA BASE, CAUSACIÓN, TASA Y PAGO DEL IMPUESTO
+
+*Adicionada P.O. 8092 “E” de fecha 20-Marzo-2020*
 
 ###### Artículo 54 Septies.
 
-*ADICIONADO, P.O. 25 DE MARZO DE 2020*
-
 El impuesto se causará en el momento en que el sujeto pague al operador del establecimiento los montos o contraprestaciones que le permitan participar en juegos con apuestas y hasta por el monto de cada pago que se realice de manera directa o a través de otro usuario.
+
+*Adicionada P.O. 8092 “E” de fecha 20-Marzo-2020*
 
 ###### Artículo 54 Octies.
 
-*ADICIONADO, P.O. 25 DE MARZO DE 2020*
-
 El impuesto se calculará aplicando la tasa del 10 por ciento al monto de las erogaciones efectuadas por la persona que participe en juegos con apuestas, ya sean pagos en efectivo, en especie o cualquier otro medio que permita participar en los mismos.
 
-Las erogaciones a que se refiere el párrafo anterior incluyen la carga y cualquier recarga adicional que se realice mediante tarjetas, bandas magnéticas, dispositivos electrónicos, fichas, contraseñas, comprobantes o cualquier otro medio que permita participar en los juegos con apuestas o el uso o acceso a las maquinas a los que se refiere el artículo 54 bis, ya sea de dichos medios o dispositivos se usen en la fecha en que se efectue el pago o en una posterior.
+Las erogaciones a que se refiere el párrafo anterior incluyen la carga y cualquier recarga
+
+*adicional que se realice mediante tarjetas, bandas magnéticas, dispositivos electrónicos,*
+
+fichas, contraseñas, comprobantes o cualquier otro medio que permita participar en los juegos con apuestas o el uso o acceso a las maquinas a los que se refiere el artículo 54 bis, ya sea de dichos medios o dispositivos se usen en la fecha en que se efectue el pago o en una posterior.
+
+*Adicionada P.O. 8092 “E” de fecha 20-Marzo-2020*
 
 ###### Artículo 54 Nonies.
-
-*ADICIONADO, P.O. 25 DE MARZO DE 2020*
 
 El operador del establecimiento en el que se realicen los juegos o en el que se encuentren instaladas las máquinas de juegos recaudará el impuesto para participar en juegos con apuestas al momento de recibir el pago o contraprestación correspondiente, y deberá enterarlo ante las oficinas autorizadas a más tardar el día 20 del mes calendario siguiente a la fecha de su recaudación o el día hábil siguiente si aquel no lo fuere.
 
 Cuando el pago o contraprestación a favor del operador del establecimiento se realice en especie, el contribuyente deberá proveer de recursos en efectivo al operador del establecimiento para que este pueda recaudar el impuesto. La omisión por parte del contribuyente, no libera al operador de la responsabilidad solidaria prevista en el artículo 54 Sexies.
 
-##### Sección CUARTA · DE LAS OBLIGACIONES DE LOS OPERADORES DE LOS ESTABLECIMIENTOS
+*Adicionada P.O. 8092 “E” de fecha 20-Marzo-2020*
+
+##### SECCIÓN CUARTA · DE LAS OBLIGACIONES DE LOS OPERADORES DE LOS ESTABLECIMIENTOS
+
+*Adicionada P.O. 8092 “E” de fecha 20-Marzo-2020*
 
 ###### Artículo 54 Decies.
 
-*ADICIONADO, P.O. 25 DE MARZO DE 2020*
-
 Los operadores de los establecimientos en los que se realicen los juegos con apuestas o en los que se instalen las máquinas de juegos, en adición a la obligación de recaudar y enterar el impuesto a que se refiere el artículo anterior, están obligados a expedir comprobantes por cada contraprestación que cobren, incluyendo la carga y recarga que otorguen a quienes utilicen las máquinas de juegos, en los que conste expresamente y por separado el importe recaudado.
 
-#### Capítulo SEXTO · DEL IMPUESTO POR LA PRESTACIÓN DE SERVICIOS DE HOSPEDAJE
+#### CAPÍTULO SEXTO · DEL IMPUESTO POR LA PRESTACIÓN DE SERVICIOS DE HOSPEDAJE
 
-##### Sección PRIMERA · DEL OBJETO, SUJETO Y BASE
+##### SECCIÓN PRIMERA · DEL OBJETO, SUJETO Y BASE
 
 ###### Artículo 55.
 
 El objeto de este impuesto, lo constituyen los ingresos por la prestación de servicios de hospedaje.
 
-*REFORMADO, P.O. 21 DE DICIEMBRE DE 2021*
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
 
 Se considera servicio de hospedaje la prestación de alojamiento o albergue temporal de personas, a cambio de una contraprestación dentro de los que quedan comprendidos los servicios prestados por hoteles, moteles, albergues, posadas, hosterías, mesones, haciendas, campamentos, bungalows, casas de huéspedes, paraderos de casas rodantes, incluyendo los que presten estos servicios bajo la modalidad de tiempo compartido y aquellos que brinden servicios de hospedaje temporal a través de internet, mediante plataformas tecnológicas, aplicaciones informáticas y similares.
 
@@ -922,9 +994,33 @@ El contribuyente trasladará dicho impuesto en forma expresa y por separado a la
 
 Se entenderá por traslado del impuesto el cobro o cargo que el contribuyente debe hacer a dicha persona de un monto equivalente al impuesto establecido en este capítulo.
 
-*ADICIONADO, P.O. 21 DE DICIEMBRE DE 2021*
+*Adicionada P.O. Extraordinario 232 de fecha 21-Dic-2021*
 
 También son sujetos de este impuesto las personas físicas, jurídicas colectivas o una entidad o figura jurídica extranjera con carácter de intermediario que a través de internet, mediante plataformas tecnológicas, aplicaciones informáticas y similares contraten la prestación de los servicios objeto de este gravamen en el territorio del Estado Tabasco, de manera permanente o temporal, con los prestadores de los servicios de hospedaje aun cuando éstos tengan su domicilio fiscal en lugar distinto de la prestación del servicio e independientemente de la duración del mismo.
+
+*Adicionada P.O. 8793 de fecha 12-Dic-2026*
+
+Tratándose de servicios de hospedaje contratados, ofertados o cuyo cobro se realice a través de internet, mediante plataformas tecnológicas, aplicaciones informáticas o intermediarios digitales, dichas personas físicas o jurídicas colectivas, nacionales o extranjeras, tendrán el carácter de retenedoras del impuesto y serán responsables solidarias de su entero, en los términos del artículo 56 Bis de esta Ley.
+
+*Adicionada P.O. 8793 de fecha 12-Dic-2026*
+
+Los propietarios o poseedores de los inmuebles en los que se preste el servicio de hospedaje, así como los anfitriones que oferten dichos servicios a través de las plataformas, serán considerados obligados solidarios en el entero del impuesto.
+
+*Adicionada P.O. 8793 de fecha 12-Dic-2026*
+
+###### Artículo 56 Bis.
+
+Son sujetos obligados a retener y enterar este impuesto las personas físicas o jurídicas colectivas que, en su carácter de intermediarios, promotores, facilitadores o plataformas tecnológicas, aplicaciones informáticas o similares, intervengan en el cobro de las contraprestaciones por los servicios de hospedaje regulados en este Capítulo, cuando dicho cobro se realice por su conducto.
+
+Para los efectos de este artículo, las plataformas tecnológicas asumirán el carácter de retenedoras y responsables solidarias del entero del impuesto, y deberán inscribirse en el Registro Estatal de Contribuyentes que al efecto lleve la Secretaría de Administración y Finanzas, con independencia de que su domicilio fiscal se ubique fuera del territorio del Estado o del país.
+
+La retención se efectuará al momento en que se perciba la contraprestación, aplicando la tasa prevista en el artículo 58 de esta Ley sobre el monto total de las contraprestaciones percibidas, excluido el Impuesto al Valor Agregado, y deberá trasladarse en forma expresa y por separado a la persona que reciba el servicio.
+
+Para efectos de este Capítulo se entenderá por:
+
+I. Plataforma tecnológica: la persona física o jurídica colectiva, nacional o extranjera, que mediante aplicaciones informáticas, páginas de internet o cualquier medio digital, ponga en contacto a prestadores y usuarios del servicio de hospedaje e intervenga en el cobro de la contraprestación; y
+
+II. Anfitrión: la persona que oferta el inmueble o espacio para hospedaje a través de la plataforma.
 
 ###### Artículo 57.
 
@@ -932,13 +1028,17 @@ Es base de este impuesto el monto total de los ingresos que perciban las persona
 
 Se consideran ingresos gravados los pagos totales a que se refiere el artículo 55 de esta Ley, incluyendo las cantidades que se carguen o cobren por intereses normales, penas convencionales, mantenimiento por la modalidad de tiempo compartido y cualquier otro concepto que se adicione relacionado con los servicios de hospedaje, incluyendo las devoluciones, descuentos, reducciones y bonificaciones recibidas. El Impuesto al Valor Agregado no se incluirá para el cálculo de este gravamen.
 
-##### Sección SEGUNDA · TASA Y PAGO DEL IMPUESTO
+##### SECCIÓN SEGUNDA · TASA Y PAGO DEL IMPUESTO
+
+*Reformada P.O. 8586 “L” de fecha 18-Dic-2024*
 
 ###### Artículo 58.
 
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2024*
-
 El impuesto se causará, liquidará y pagará a la tasa del 3.0 por ciento, sobre los ingresos a que se refiera el artículo anterior.
+
+*Reformada P.O. 8586 “L” de fecha 18-Dic-2024*
+
+*Adicionada P.O. Extraordinario 232 de fecha 21-Dic-2021*
 
 En el caso de los prestadores de servicios de hospedaje ofertados a través de internet, mediante plataformas tecnológicas, aplicaciones informáticas y similares contemplados por esta Ley, la tasa será del 3.0 por ciento.
 
@@ -946,57 +1046,81 @@ En el caso de los prestadores de servicios de hospedaje ofertados a través de i
 
 El pago del impuesto se efectuará mensualmente, a más tardar el día 20 del mes siguiente a aquél en que se haya percibido el ingreso.
 
+*Adicionada P.O. 8793 de fecha 12-Dic-2026*
+
+Tratándose de las plataformas tecnológicas y demás retenedores a que se refiere el artículo 56 Bis, el impuesto retenido se enterará mediante declaración mensual, a más tardar el día 20 del mes inmediato siguiente a aquél en que se hubieren percibido las contraprestaciones, mediante una sola declaración por el total de las operaciones realizadas en territorio del Estado, en las formas y medios que establezca la Secretaría de Administración y Finanzas.
+
+*Adicionada P.O. 8793 de fecha 12-Dic-2026*
+
+###### Artículo 59 Bis.
+
+Las plataformas tecnológicas y demás retenedores a que se refiere el artículo 56 Bis estarán obligados a:
+
+I. Expedir a la persona que contrate el servicio el comprobante fiscal o la constancia de retención correspondiente, en la que se desglose el Impuesto por la Prestación de Servicios de Hospedaje trasladado;
+
+II. Presentar, junto con el entero mensual, una declaración informativa que contenga, por cada operación realizada en el territorio del Estado: el número de noches reservadas, el domicilio del inmueble, la identificación y, en su caso, el Registro Federal de Contribuyentes del anfitrión, el monto de la contraprestación y el importe del impuesto retenido y enterado;
+
+III. Conservar, durante el plazo previsto en el Código Fiscal del Estado de Tabasco, la información y documentación que soporte las retenciones efectuadas, y proporcionarla a la autoridad fiscal cuando ésta lo requiera; y
+
+IV. Cumplir las demás obligaciones que establezcan esta Ley y las reglas de carácter general que emita la Secretaría de Administración y Finanzas.
+
+El incumplimiento de las obligaciones previstas en este artículo y en el artículo 56 Bis se sancionará en términos del Código Fiscal del Estado de Tabasco, sin perjuicio de la responsabilidad solidaria en el entero del impuesto.
+
 ###### Artículo 60.
 
 Los contribuyentes presentarán sus declaraciones y pagos en la Receptoría de Rentas correspondiente a su domicilio fiscal, en las formas aprobadas para tal efecto por la Secretaría.
 
-##### Sección TERCERA · DE LAS OBLIGACIONES DE LOS CONTRIBUYENTES
+##### SECCIÓN TERCERA · DE LAS OBLIGACIONES DE LOS CONTRIBUYENTES
 
 ###### Artículo 61.
 
 Son obligaciones de los contribuyentes de este impuesto:
 
-*REFORMADA, P.O. 9 DE DICIEMBRE DE 2017*
+*Reformada P.O. 7853 “E” de fecha 09-Diciembre-2017*
 
 I. Inscribirse dentro de los treinta días siguientes a aquél en que se inicien sus actividades, utilizando al efecto, las formas oficiales aprobadas por la Secretaría con los datos que las mismas exijan, en los términos y condiciones establecidos en el artículo 29 del Código Fiscal del Estado de Tabasco;
 
-*[N. DE E. EL CONTENIDO DEL PRESENTE PÁRRAFO ES SIMILAR AL SEGUNDO PÁRRAFO DEL PRESENTE ARTÍCULO.]*
+*Reformada P.O. 8793 de fecha 12-Dic-2026*
 
-*ADICIONADO, P.O. 21 DE DICIEMBRE DE 2019*
+*Reformada P.O. 7853 “E” de fecha 09-Diciembre-2017*
 
-Las personas físicas o jurídicas colectivas que en su carácter de intermediarias, promotoras o facilitadoras intervengan en el cobro de las contraprestaciones por servicios de hospedaje y en caso de que se cubra a través de ellas lo correspondiente al Impuesto por la Prestación de Servicios de Hospedaje, deberán inscribirse al padrón del impuesto correspondiente en su carácter de intermediario, promotor o facilitador.
+II. Presentar a través de los medios electrónicos que establezca la Secretaría de Administración y Finanzas, dentro del plazo señalado en la fracción anterior, los avisos de cambio de nombre o razón social, domicilio, actividad, suspensión de actividades o cierre de establecimiento y en general, cualquier aviso relacionado con su Registro Estatal de Contribuyentes.
 
-*REFORMADA, P.O. 9 DE DICIEMBRE DE 2017*
+*Reformada P.O. 8793 de fecha 12-Dic-2026*
 
-II. Presentar en la Receptoría de Rentas que corresponda a su domicilio fiscal en los términos y condiciones establecidos en el artículo 29 del Código Fiscal del Estado de Tabasco, dentro del plazo señalado en la fracción anterior, los avisos de cambio de nombre o razón social, domicilio, actividad, suspensión de actividades o cierre de establecimiento y en general, cualquier aviso relacionado con su Registro Estatal de Contribuyentes.
-
-III. Presentar los avisos, datos, documentos e informes que le soliciten las autoridades fiscales en relación con este impuesto, dentro de los plazos y en los lugares señalados al respecto.
+III. Llevar la contabilidad de conformidad con el artículo 28, fracción I del Código Fiscal del Estado de Tabasco y presentarla conjuntamente con los datos, documentos e informes que le requieran las autoridades fiscales, en relación con este impuesto, dentro de los plazos y en los lugares señalados al respecto.
 
 IV. Presentar una sola declaración cuando tengan varios establecimientos dentro del Estado.
 
-*[N. DE E. EL CONTENIDO DEL PRESENTE PÁRRAFO ES SIMILAR AL SEGUNDO PÁRRAFO DE LA FRACCIÓN PRIMERA.]*
+*Reformada P.O. 8793 de fecha 12-Dic-2026*
 
-*REFORMADO [N. DE E. ADICIONADO], P.O. 21 DE DICIEMBRE DE 2021*
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
 
-Las personas físicas o jurídicas colectivas que en su carácter de intermediarias, promotoras o facilitadoras intervengan a través de internet, mediante plataformas tecnológicas, aplicaciones informáticas y similares en el cobro de las contraprestaciones por servicios de hospedaje y en caso de que se cubra a través de ellas lo correspondiente al Impuesto por la prestación de servicios de hospedaje, deberán inscribirse al padrón del impuesto correspondiente en su carácter de intermediario, promotor o facilitador.
+*Adicionada P.O. 8065 “C” de fecha 21-Dic-2019*
 
-*ADICIONADO, P.O. 21 DE DICIEMBRE DE 2021*
+Las personas físicas o jurídicas colectivas, nacionales o extranjeras, que en su carácter de intermediarias, promotoras, facilitadoras o plataformas tecnológicas intervengan, a través de internet, aplicaciones informáticas o similares, en el cobro de las contraprestaciones por servicios de hospedaje, deberán inscribirse en el padrón del impuesto y cumplir las obligaciones de retención, entero e información previstas en los artículos 56 Bis y 59 Bis de esta Ley.
+
+*Adicionada P.O. Extraordinario 232 de fecha 21-Dic-2021*
 
 Cuando el servicio de hospedaje se preste a través de una persona física o jurídica colectiva o una entidad o figura jurídica extranjera con carácter de intermediario, promotor o facilitador en el cobro de contraprestaciones por el servicio de hospedaje a través de internet, mediante plataformas tecnológicas, aplicaciones informáticas y similares y en caso de que se cobre por estos medios la contraprestación, está obligada a retener y enterar el impuesto de las personas que reciban el servicio de hospedaje.
 
-##### Sección CUARTA · NO SUJECIONES
+##### SECCIÓN CUARTA · NO SUJECIONES
 
 ###### Artículo 62.
 
 No son sujetos de este impuesto, cuando se presten, los servicios de hospedaje proporcionados por los hospitales, clínicas, asilos, conventos, seminarios, internados, orfanatos y casas de beneficencia o asistencia social.
 
-#### Capítulo SÉPTIMO · DEL IMPUESTO A LA VENTA FINAL DE BEBIDAS ALCOHÓLICAS
+*Adicionada P.O. 8092 “E” de fecha 20-Marzo-2020*
 
-##### Sección PRIMERA · DISPOSICIONES GENERALES
+#### CAPÍTULO SÉPTIMO · DEL IMPUESTO A LA VENTA FINAL DE BEBIDAS ALCOHÓLICAS
+
+*Adicionada P.O. 8092 “E” de fecha 20-Marzo-2020*
+
+##### SECCIÓN PRIMERA · DISPOSICIONES GENERALES
+
+*Adicionada P.O. 8092 “E” de fecha 20-Marzo-2020*
 
 ###### Artículo 62 Bis.
-
-*ADICIONADO, P.O. 25 DE MARZO DE 2020*
 
 Para efectos de este capítulo se entenderá por:
 
@@ -1004,53 +1128,61 @@ I. Bebidas alcohólicas: las que a la temperatura de 15° centígrados tengan un
 
 II. Venta final:
 
-a) La que se efectúa en el territorio del estado de Tabasco cuando en este se realice la entrega material de los bienes objeto de este capítulo, por parte del importador, productor, envasador o distribuidor, según sea el caso, para su posterior venta al público en general o consumo; y
+*Reformada P.O. 8793 de fecha 12-Dic-2026*
+
+a) La que se efectúa en el territorio del estado de Tabasco cuando en este se realice la entrega material de los bienes objeto de este capítulo, para su posterior venta al público en general o consumo; y
 
 b) El faltante de inventario o el consumo propio de las bebidas descritas en el presente capítulo.
 
-###### Artículo 62 Ter.
+*Adicionada P.O. 8092 “E” de fecha 20-Marzo-2020*
 
-*ADICIONADO, P.O. 25 DE MARZO DE 2020*
+###### Artículo 62 Ter.
 
 No se causará este impuesto por las ventas de bebidas alcohólicas cuando se realicen al público en general, en botellas abiertas o por copeo, para su consumo en el mismo lugar o establecimiento en el que se enajenen.
 
-##### Sección SEGUNDA · DEL SUJETO Y DEL OBJETO
+*Adicionada P.O. 8092 “E” de fecha 20-Marzo-2020*
+
+##### SECCIÓN SEGUNDA · DEL SUJETO Y DEL OBJETO
+
+*Adicionada P.O. 8092 “E” de fecha 20-Marzo-2020*
 
 ###### Artículo 62 Quater.
 
-*ADICIONADO, P.O. 25 DE MARZO DE 2020*
-
 Son sujetos de este impuesto y se encuentran obligados al pago, las personas físicas y jurídicas colectivas que realicen en el territorio del estado de Tabasco la venta final de bebidas alcohólicas, con excepción de la cerveza, el aguamiel y productos derivados de su fermentación por encontrarse expresamente reservados a la Federación, así como los productos medicinales con graduación alcohólica que estén reconocidos por la autoridad competente y de conformidad con las disposiciones legales y administrativas aplicables.
 
-##### Sección TERCERA · DE LA BASE, CAUSACIÓN, TASA Y PAGO DEL IMPUESTO
+*Adicionada P.O. 8092 “E” de fecha 20-Marzo-2020*
+
+##### SECCIÓN TERCERA · DE LA BASE, CAUSACIÓN, TASA Y PAGO DEL IMPUESTO
+
+*Adicionada P.O. 8092 “E” de fecha 20-Marzo-2020*
 
 ###### Artículo 62 Quinquies.
 
-*ADICIONADO, P.O. 25 DE MARZO DE 2020*
-
 El impuesto se determinará aplicando la tasa del 4.5 por ciento sobre el precio de la venta final de las bebidas alcohólicas, sin incluir los impuestos al valor agregado, ni especial sobre producción y servicios.
 
-###### Artículo 62 Sexies.
+*Adicionada P.O. 8092 “E” de fecha 20-Marzo-2020*
 
-*ADICIONADO, P.O. 25 DE MARZO DE 2020*
+###### Artículo 62 Sexies.
 
 El impuesto se causará en el momento en que el enajenante perciba efectivamente el importe correspondiente al precio de venta final de las bebidas alcohólicas objeto del presente capítulo y cuando las contraprestaciones se paguen parcialmente el impuesto se calculará aplicando la tasa respectiva a la parte de la contraprestación pagada.
 
 Cuando la contraprestación percibida no sea en dinero, sino total o parcialmente en especie, se considerará como valor de estos el de mercado o, en su defecto, el de avalúo. Los mismos se tomarán en cuenta en caso de donación, cuando por ello deba pagar el impuesto establecido en este capítulo.
 
-###### Artículo 62 Septies.
+*Adicionada P.O. 8092 “E” de fecha 20-Marzo-2020*
 
-*ADICIONADO, P.O. 25 DE MARZO DE 2020*
+###### Artículo 62 Septies.
 
 El impuesto materia del presente capítulo será enterado por el enajenante mediante declaración en la forma oficial aprobada por la Secretaría, a más tardar el día 20 del mes siguiente a aquel en que se cause.
 
 Este impuesto no será acreditable contra otros impuestos locales o federales.
 
-##### Sección CUARTA · DE LAS OBLIGACIONES DE LOS CONTRIBUYENTES
+*Adicionada P.O. 8092 “E” de fecha 20-Marzo-2020*
+
+##### SECCIÓN CUARTA · DE LAS OBLIGACIONES DE LOS CONTRIBUYENTES
+
+*Adicionada P.O. 8092 “E” de fecha 20-Marzo-2020*
 
 ###### Artículo 62 Octies.
-
-*ADICIONADO, P.O. 25 DE MARZO DE 2020*
 
 Los contribuyentes de este impuesto, además de las obligaciones establecidas en esta ley y en las demás disposiciones fiscales aplicables, tendrán las siguientes:
 
@@ -1062,69 +1194,77 @@ III. Expedir comprobante por cada una de las operaciones, sin que el impuesto es
 
 Los ayuntamientos tendrán la obligación de proporcionar a la Secretaría, de forma trimestral la información con la que cuenten sobre los establecimientos que realicen actividades relacionadas con este impuesto, a fin de mantener actualizado el padrón correspondiente y ejercer las facultades con que cuenta la autoridad fiscal.
 
-#### Capítulo OCTAVO · DE LOS IMPUESTOS AMBIENTALES
+*Adicionada P.O. 8723 “N” 11-Abril-2026*
 
-##### Sección PRIMERA · DEL IMPUESTO POR EXTRACCIÓN DE MATERIALES PÉTREOS
+#### CAPÍTULO OCTAVO · DE LOS IMPUESTOS AMBIENTALES
+
+##### SECCIÓN PRIMERA · DEL IMPUESTO POR EXTRACCIÓN DE MATERIALES PÉTREOS
+
+*Adicionada P.O. 8723 “N” 11-Abril-2026*
 
 ###### Artículo 62 Nonies.
-
-*ADICIONADO, P.O. 11 DE ABRIL DE 2026*
 
 Para efectos de este capítulo, se entenderá por materiales pétreos aquellos de naturaleza no metálica, resultado de la desintegración, compactación o cementación de rocas sedimentarias y depósitos fluviales o lacustres, susceptibles de aprovechamiento para construcción, relleno, ornamento o usos afines, no reservados a la Federación.
 
 Para la interpretación y aplicación del presente capítulo, serán aplicables de manera supletoria la Ley de Protección Ambiental del Estado de Tabasco, la Ley de Cambio Climático y Sustentabilidad del Estado de Tabasco y demás disposiciones aplicables.
 
-##### Sección SEGUNDA · DEL OBJETO Y DE LOS SUJETOS
+*Adicionada P.O. 8723 “N” 11-Abril-2026*
+
+##### SECCIÓN SEGUNDA · DEL OBJETO Y DE LOS SUJETOS
+
+*Adicionada P.O. 8723 “N” 11-Abril-2026*
 
 ###### Artículo 62 Decies.
-
-*ADICIONADO, P.O. 11 DE ABRIL DE 2026*
 
 Es objeto de este impuesto la extracción del suelo y subsuelo de materiales pétreos de competencia estatal, de igual naturaleza a los componentes del terreno, incluyendo arena, grava, arcilla, caliza y otros agregados pétreos de origen sedimentario o aluvial en el territorio del Estado de Tabasco.
 
 No serán objeto de este impuesto los minerales o sustancias comprendidos en los párrafos cuarto y quinto del artículo 27 de la Constitución Política de los Estados Unidos Mexicanos, ni aquellos a que se refiere el artículo 4 de la Ley de Minería.
 
-###### Artículo 62 Undecies.
+*Adicionada P.O. 8723 “N” 11-Abril-2026*
 
-*ADICIONADO, P.O. 11 DE ABRIL DE 2026*
+###### Artículo 62 Undecies.
 
 Son sujetos de este impuesto las personas físicas o jurídicas colectivas que, en el territorio del Estado de Tabasco e independientemente de su domicilio fiscal, realicen extracción de materiales pétreos del suelo y subsuelo, de competencia estatal, sin importar si el destino del material es para uso propio o para su comercialización.
 
-##### Sección TERCERA · DE LA BASE, CUOTAS Y PAGO
+*Adicionada P.O. 8723 “N” 11-Abril-2026*
+
+##### SECCIÓN TERCERA · DE LA BASE, CUOTAS Y PAGO
+
+*Adicionada P.O. 8723 “N” 11-Abril-2026*
 
 ###### Artículo 62 Duodecies.
 
-*ADICIONADO, P.O. 11 DE ABRIL DE 2026*
+La base del impuesto se calculará considerando el número de metros cúbicos (m³) extraídos que declara el propio contribuyente en bitácoras, reportes, pesajes convertidos a volumen o controles topográficos, o que determinen las autoridades fiscales.
 
-La base del impuesto se calculará considerando el número de metros cúbicos (m3) extraídos que declara el propio contribuyente en bitácoras, reportes, pesajes convertidos a volumen o controles topográficos, o que determinen las autoridades fiscales.
+*Adicionada P.O. 8723 “N” 11-Abril-2026*
 
 ###### Artículo 62 Terdecies.
 
-*ADICIONADO, P.O. 11 DE ABRIL DE 2026*
+El impuesto se causará por cada metro cúbico (m³) de material extraído, aplicando cuotas en UMA por tipo de material, conforme a lo siguiente:
 
-El impuesto se causará por cada metro cúbico (m3) de material extraído, aplicando cuotas en UMA por tipo de material, conforme a lo siguiente:
+I. Arena: 0.15 UMA/m³
 
-I. Arena: 0.15 UMA/m3
+II. Grava: 0.20 UMA/m³
 
-II. Grava: 0.20 UMA/m3
+III. Arcillas: 0.12 UMA/m³
 
-III. Arcillas: 0.12 UMA/m3
+IV. Caliza: 0.20 UMA/m³
 
-IV. Caliza: 0.20 UMA/m3
+V. Otros: 0.16 UMA/m³
 
-V. Otros: 0.16 UMA/m3
+*Adicionada P.O. 8723 “N” 11-Abril-2026*
 
 ###### Artículo 62 Quaterdecies.
 
-*ADICIONADO, P.O. 11 DE ABRIL DE 2026*
-
 El pago de este impuesto deberá efectuarse mediante declaración mensual, que los contribuyentes presentarán ante la Secretaría, a más tardar el día 20 del mes inmediato siguiente a aquel en que se haya realizado la extracción de materiales pétreos del suelo o subsuelo, considerándose dicho pago como definitivo por el periodo correspondiente.
 
-##### Sección CUARTA · DE LAS OBLIGACIONES
+*Adicionada P.O. 8723 “N” 11-Abril-2026*
+
+##### SECCIÓN CUARTA · DE LAS OBLIGACIONES
+
+*Adicionada P.O. 8723 “N” 11-Abril-2026*
 
 ###### Artículo 62 Quindecies.
-
-*ADICIONADO, P.O. 11 DE ABRIL DE 2026*
 
 Además de las obligaciones previstas en el Código Fiscal del Estado, los contribuyentes deberán:
 
@@ -1134,7 +1274,7 @@ II. Presentar en la Receptoría de Rentas que corresponda a su domicilio fiscal,
 
 III. Presentar los avisos, declaraciones, documentos, datos e información que le soliciten las autoridades fiscales y ambientales en relación a este impuesto, dentro de los plazos señalados al efecto;
 
-IV. Llevar los libros o registros de extracción diarios con volumen en m3, tipo de material pétreo y destino, así como expedir la documentación comprobatoria de sus ingresos, que en forma general señala la Secretaría y que podrán ser las mismas que establezcan las disposiciones fiscales federales correspondientes;
+IV. Llevar los libros o registros de extracción diarios con volumen en m³, tipo de material pétreo y destino, así como expedir la documentación comprobatoria de sus ingresos, que en forma general señala la Secretaría y que podrán ser las mismas que establezcan las disposiciones fiscales federales correspondientes;
 
 V. Facilitar verificaciones y aportar información que permita comprobar el volumen de extracción reportado;
 
@@ -1142,11 +1282,11 @@ VI. Registrar el domicilio fiscal del lugar de origen de las actividades de extr
 
 VII. Las demás que establezcan esta Ley y demás ordenamientos aplicables.
 
-### Título TERCERO · DERECHOS
+### TÍTULO TERCERO · DERECHOS
 
-#### Capítulo PRIMERO · DE LAS DISPOSICIONES GENERALES
+#### CAPÍTULO PRIMERO · DE LAS DISPOSICIONES GENERALES
 
-##### Sección PRIMERA · PRESTACIÓN DE SERVICIOS
+##### SECCIÓN PRIMERA · PRESTACIÓN DE SERVICIOS
 
 ###### Artículo 63.
 
@@ -1166,17 +1306,17 @@ Los Poderes del Estado, sus Dependencias, Órganos Administrativos Desconcentrad
 
 El recibo oficial de pago para efectuar los diversos trámites que contempla la presente Ley, tendrá una vigencia de un año a partir de su expedición.
 
-##### Sección SEGUNDA · CERTIFICADOS, CONSTANCIAS Y COPIAS CERTIFICADAS; LEGALIZACIÓN DE FIRMAS Y BUSQUEDA DE DOCUMENTOS
+##### SECCIÓN SEGUNDA · CERTIFICADOS, CONSTANCIAS Y COPIAS CERTIFICADAS; LEGALIZACIÓN DE FIRMAS Y BUSQUEDA DE DOCUMENTOS
 
 ###### Artículo 67.
 
 Por búsqueda en los archivos del Gobierno del Estado, se causarán y pagarán los derechos siguientes:
 
-*REFORMADA, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 I. Documentos de fecha fija. 2.0 UMA
 
-*REFORMADA, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 II. Documentos de fecha indeterminada. 5.0 UMA
 
@@ -1184,37 +1324,31 @@ II. Documentos de fecha indeterminada. 5.0 UMA
 
 Por los certificados, constancias o copias certificadas que expidan las oficinas del Gobierno del Estado, no incluidas en el presente título, se causarán y pagarán los derechos siguientes:
 
-*REFORMADA, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 I. Constancia de pagos efectuados por concepto de impuestos, derechos y aprovechamientos. 6.0 UMA
 
-*REFORMADA, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 II. Por cada certificación o constancia que expidan los servidores públicos, jefes o empleados que estén autorizados para ello, distintos de los contemplados en la fracción II del artículo 70 de la presente Ley. 3.0 UMA
 
 III. Copia certificada de los documentos, actuaciones o datos que obren en Los Poderes del Estado, sus Dependencias, Órganos Administrativos Desconcentrados y Entidades, así como los Órganos Autónomos, distintas a las contempladas en la fracción II del artículo 70 de la presente Ley:
 
-*REFORMADO, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 a) Primera hoja. 2.0 UMA
 
-*REFORMADO, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 b) Por cada hoja subsecuente. 0.1 UMA
 
-*REFORMADA, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
-IV. Por la ratificación de firmas ante cualquier
+IV. Por la ratificación de firmas ante cualquier Autoridad administrativa o judicial. 3.0 UMA
 
-Autoridad administrativa o judicial. 3.0 UMA
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
-*REFORMADA, P.O. 5 DE JULIO DE 2017*
-
-V. Por los trámites de nueva expedición de certificación de medio de identificación electrónica para la presentación de declaraciones de situación patrimonial vía
-
-Internet a cargo de servidores públicos del
-
-Poder Ejecutivo del Estado, a partir de la segunda ocasión que se solicite. 5.0 UMA
+V. Por los trámites de nueva expedición de certificación de medio de identificación electrónica para la presentación de declaraciones de situación patrimonial vía Internet a cargo de servidores públicos del Poder Ejecutivo del Estado, a partir de la segunda ocasión que se solicite. 5.0 UMA
 
 Cuando se trate de viviendas de interés social o popular, se cobrará en el primer caso el 25 por ciento; y en el segundo, el 50 por ciento del monto total de las contribuciones señaladas en este artículo.
 
@@ -1226,53 +1360,57 @@ I. La legalización de firmas y la expedición de certificaciones en los proceso
 
 II. Los derechos de registros, la legalización de firmas, expedición de certificados y certificaciones solicitadas por las dependencias de la Federación, el Estado y los municipios, para asuntos oficiales de su competencia debidamente justificados y acreditados para determinar que la solicitud no implique relevo de la obligación a cargo de un particular para exhibir el documento respectivo.
 
-*REFORMADA, P.O. 21 DE DICIEMBRE DE 2019*
+*Reformada P.O. 8065 “C” de fecha 21-Dic-2019*
+
+*Reformado P.O. 7753 Spto. C 24-Dic-2016*
 
 III. Las certificaciones o copias certificadas que expida la Dirección General del Registro Público de la Propiedad y del Comercio, a solicitud de las autoridades judiciales para que obren en causas penales o para acreditar la solvencia de fiadores que propongan los procesados o sentenciados, pero en el segundo caso sólo se expedirán gratuitamente cuando los interesados, de manera notoria, carezcan de recursos económicos.
 
-*ADICIONADA, P.O. 21 DE DICIEMBRE DE 2021*
+*Reformada P.O. 8793 de fecha 12-Dic-2026*
 
-IV. Los derechos a que se refieren los artículos 91-A, fracción I, incisos c), d), e), f) y g), y 110 fracción VII, de esta Ley que las dependencias, órganos desconcentrados y organismos descentralizados de la Administración Pública Estatal, que deban tramitar y obtener, previo a la realización de cualquier obra pública o servicio relacionado con la misma, para asuntos oficiales de su competencia, siempre que estén debidamente justificados y acreditados para determinar que la solicitud no implique relevo de la obligación a cargo de un particular para exhibir el documento respectivo.
+*Adicionada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+IV. Los derechos a que se refieren los artículos 91-A, fracción I, incisos c), d), e), f), g) y h), y 110 fracción VII, de esta Ley que las dependencias, órganos desconcentrados y organismos descentralizados de la Administración Pública Estatal, que deban tramitar y obtener, previo a la realización de cualquier obra pública o servicio relacionado con la misma, para asuntos oficiales de su competencia, siempre que estén debidamente justificados y acreditados para determinar que la solicitud no implique relevo de la obligación a cargo de un particular para exhibir el documento respectivo.
 
 ###### Artículo 70.
 
 Por los servicios que prestan las Dependencias, órganos desconcentrados y organismos descentralizados de la Administración Pública Estatal cuando les sean solicitados documentos físicos o en medios magnéticos u ópticos, tratándose de obtención de información pública en términos de la legislación y reglamentación aplicable, las personas interesadas pagarán las cantidades siguientes:
 
-*REFORMADA, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 I. Por la expedición de copia simple. 0.01 UMA
 
 II. Por la expedición de copias certificadas por las que no se tenga que pagar otra contribución de conformidad con lo que se establece en la presente Ley:
 
-*REFORMADO, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 a) Por la primera hoja. 0.3 UMA
 
-*REFORMADO, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 b) Por cada hoja subsecuente. 0.01 UMA
 
-*REFORMADA, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 III. Por cada disco compacto para almacenar y entregar la información requerida. 0.2 UMA
 
 IV. Por cada disco compacto en formato DVD para almacenar y entregar la información requerida en ese medio, bajo la siguiente característica:
 
-*REFORMADO, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 a) DVD. 0.3 UMA
 
-*REFORMADO, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 b) DVD regrabable. 0.6 UMA
 
 V. Por cada hoja impresa:
 
-*REFORMADO, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 a) Tamaño carta. 0.02 UMA
 
-*REFORMADO, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 b) Tamaño oficio. 0.03 UMA
 
@@ -1280,23 +1418,29 @@ El establecimiento de estos costos no contraviene las facultades que la Ley de T
 
 Las mismas cuotas y tarifas serán aplicables por la expedición de los documentos físicos o que en medio magnético u óptico realicen los poderes Legislativo y Judicial, así como los órganos autónomos y que le sean solicitados en materia de acceso a la información pública. La entrega de la información pública bajo las modalidades de correo electrónico, consulta física o verbal, en ningún caso generará pago alguno.
 
-#### Capítulo SEGUNDO · DE LOS SERVICIOS PRESTADOS POR LA SECRETARÍA DE GOBIERNO Y SUS ÓRGANOS DESCONCENTRADOS
+#### CAPÍTULO SEGUNDO · DE LOS SERVICIOS PRESTADOS POR LA SECRETARÍA DE GOBIERNO Y SUS ÓRGANOS DESCONCENTRADOS
 
-##### Sección PRIMERA · SERVICIOS LEGALES
+##### SECCIÓN PRIMERA · ASUNTOS JURÍDICOS
+
+*Reformada P.O. 8692 “D” de fecha 24-Dic-2025*
+
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
 
 ###### Artículo 71.
 
-*REFORMADO, P.O. 24 DE DICIEMBRE DE 2025*
-
 Por los servicios legales prestados por la Secretaría de Gobierno, se causarán y pagarán los derechos siguientes:
 
-I. Por la legalización de exhortos provenientes de autoridad administrativa o judicial. 3.0 UMA
+I. Por la legalización de exhortos provenientes de autoridad administrativa o judicial. 3.0 UMA
 
-II. La legalización de firmas autógrafas en la documentación de cada alumno de estudios de bachillerato o equivalentes y profesionales. 2.0 UMA
+II. La legalización de firmas autógrafas en la documentación de cada alumno de estudios de bachillerato o equivalentes y profesionales. 2.0 UMA
 
-III. Por adhesión de apostilla, por cada documento. 4.0 UMA
+*Reformada P.O. 8793 de fecha 12-Dic-2026*
 
-IV. Por publicaciones en el Periódico Oficial del Estado:
+III. Por adhesión de apostilla, por cada documento. 7.0 UMA
+
+IV. Por publicaciones en el Periódico Oficial del
+
+Estado:
 
 a) Por publicar 3 veces los Edictos. 6.0 UMA
 
@@ -1304,103 +1448,255 @@ b) Por cualquier otra publicación innominada. 3.0 UMA
 
 V. Certificación de registro de firma autógrafa de autoridad educativa. 4.0 UMA
 
-La Secretaría podrá exentar o en su caso reducir el pago del derecho establecido en la fracción II del presente artículo, a solicitud de la dependencia o entidad que preste el servicio de que se trate con motivo de programas colectivos y específicos de beneficio social que emprenda el Gobierno del Estado.
+La Secretaría podrá exentar o en su caso reducir el pago del derecho establecido en la fracción II del presente artículo, a solicitud de la dependencia o entidad que preste el servicio de que se trate con motivo de programas colectivos y específicos de beneficio social que emprenda el Gobierno del Estado.
 
-##### Sección SEGUNDA · REGISTRO CIVIL
+##### SECCIÓN SEGUNDA · REGISTRO CIVIL
 
 ###### Artículo 72.
 
 Por los servicios relacionados con el Registro Civil y sus Oficialías, se causarán y pagarán los derechos siguientes:
 
-*REFORMADA, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 I. Búsqueda de cualquier registro en el Archivo Central. 2.0 UMA
 
-*REFORMADA, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 II. Por las anotaciones de resoluciones judiciales y administrativas. 3.0 UMA
 
-*ADICIONADA, P.O. 21 DE DICIEMBRE DE 2021*
+*Adicionada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Derogado P.O. 7753 Spto. C 24-Dic-2016*
 
 III. Por certificación de actas de adopción. 5.0 UMA
 
-*ADICIONADA, P.O. 21 DE DICIEMBRE DE 2021*
+*Adicionada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Derogado P.O. 7753 Spto. C 24-Dic-2016*
 
 IV. Por certificación de actas de reconocimiento. 2.0 UMA
 
-V. (DEROGADA, P.O. 24 DE DICIEMBRE DE 2025)
+*Reformada P.O. 8793 de fecha 12-Dic-2026*
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 5 DE JULIO DE 2017*
+*Derogado P.O. 8692 “D” de fecha 24-Dic-2025*
+
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
+
+V. Por la expedición de constancia de existencia o inexistencia de registro de nacimiento. 1.0 UMA
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 VI. Por certificación de actas de nacimiento. 1.0 UMA
 
 No obstante, cuando se trate del registro del nacimiento y de la expedición de la primera copia certificada del acta de nacimiento, no se cobrará este derecho.
 
-*REFORMADA, P.O. 28 DE DICIEMBRE DE 2022*
+*Reformado P.O. 8380 “H” de fecha 28-Dic-2022*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 VII. Por certificación de acta de defunción y matrimonio; 2.0 UMA
 
-*REFORMADA, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 VIII. Por certificación de acta de divorcio. 5.0 UMA
 
-IX. (DEROGADA, P.O. 24 DE DICIEMBRE DE 2025)
+*Reformada P.O. 8793 de fecha 12-Dic-2026*
 
-*ADICIONADA, P.O. 21 DE DICIEMBRE DE 2021*
+*Derogado P.O. 8692 “D” de fecha 24-Dic-2025*
+
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Reformado P.O. 7753 Spto. C 24-Dic-2016*
+
+IX. Por expedición de constancia de existencia o inexistencia de matrimonio. 1.0 UMA
+
+*Adicionada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Derogado P.O. 7753 Spto. C 24-Dic-2016*
 
 X. Por la expedición de constancia de existencia o inexistencia de registro de defunción. 1.0 UMA
 
-*ADICIONADA, P.O. 21 DE DICIEMBRE DE 2021*
+*Adicionada P.O. Extraordinario 232 de fecha 21-Dic-2021*
 
-XI. Por la expedición de copia fiel certificada de los registros emitidos por el Registro Civil (nacimiento, matrimonio, defunción, divorcio, reconocimiento, adopción, inscripción de extranjería y sentencias judiciales). 2.0 UMA
-
-*[N. DE E. PERTENECE A LA FRACCIÓN XI, P.O. 21 DE DICIEMBRE DE 2021.]*
+XI. Por la expedición de copia fiel certificada de los registros emitidos por el Registaro Civil (nacimiento, matrimonio, defunción, divorcio, reconocimiento, adopción, inscripción de extranjería y sentencias judiciales). 2.0 UMA
 
 No obstante, cuando se trate de expedición de copia fiel (simple o certificada) de los registros emitidos por el Registro Civil, relacionada con alguna solicitud o requerimiento realizado por la federación, estados o municipios, a través de sus diversas dependencias o instituciones; se exentará del presente pago atendiendo a la colaboración institucional entre autoridades.
 
-*DEROGADO SEGUNDO, TERCER Y CUARTO PÁRRAFO, P.O. 24 DE DICIEMBRE DE 2016*
+*Reformado P.O. 8692 “D” de fecha 24-Dic-2025*
 
-*REFORMADO, P.O. 24 DE DICIEMBRE DE 2025*
+*Reformado P.O. 7753 Spto. C 24-Dic-2016*
 
 La Secretaría podrá exentar o en su caso reducir el pago del derecho establecido en la fracción VI del presente artículo, a solicitud de la dependencia que preste el servicio de que se trate con motivo de programas colectivos y específicos de beneficio social que emprenda el Gobierno del Estado.
 
-##### Sección TERCERA · SERVICIOS NOTARIALES
+*Adicionado P.O. 8692 “D” de fecha 24-Dic-2025*
+
+*Adicionada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+##### SECCIÓN TERCERA · SERVICIOS NOTARIALES
+
+*Reformada P.O. 8793 de fecha 12-Dic-2026*
+
+*Adicionado P.O. 8692 “D” de fecha 24-Dic-2025*
+
+*Derogada P.O. Extraordinario 232 de fecha 21-Dic-2021*
 
 ###### Artículo 73.
 
-*ADICIONADO, P.O. 24 DE DICIEMBRE DE 2025*
+Por los servicios notariales prestados por la Secretaría de Gobierno, por conducto de las unidades administrativas competentes, se causarán y pagarán los derechos siguientes:
 
-Por los servicios notariales prestados por la Secretaría de Gobierno, se causarán y pagarán los derechos siguientes:
+I. Por la expedición de Fiat de notario de número, adscrito o sustituto. 90.0 UMA
 
-I. Por la expedición de Fiat de notario de número, adscrito o sustituto. 90.0 UMA
+II. Por la autorización de cada libro para escrituras y actas en el protocolo de los notarios. Asimismo, por cada libro para el registro de certificaciones. 10.0 UMA
 
-II. Por la autorización de cada libro para escrituras y actas en el protocolo de los notarios. Asimismo, por cada libro para el registro de certificaciones. 10.0 UMA
+III. Por la autorización de cada 150 folios o 300 números para la integración o uso de protocolo abierto. 10.0 UMA
 
-III. Por la autorización de cada 150 folios o 300 números para la integración o uso de protocolo abierto. 10.0 UMA
+IV. Por el registro de sello y firma que utiliza el notario público. 9.0 UMA
 
-IV. Por el registro de sello y firma que utiliza el notario público. 9.0 UMA
+V. Por la presentación de examen de suficiencia sobre el ejercicio notarial. 50.0 UMA
 
-V. Por la presentación de examen de suficiencia sobre el ejercicio notarial. 50.0 UMA
+*Adicionada P.O. 8793 de fecha 12-Dic-2026*
 
-##### Sección CUARTA · REGISTRO PÚBLICO DE LA PROPIEDAD Y EL COMERCIO
+VI. Por la expedición, a solicitud de su titular y por la autoridad competente, de duplicado de Fíat o nombramiento de Notario previamente otorgado. 90.0 UMA
+
+*Adicionada P.O. 8793 de fecha 12-Dic-2026*
+
+VII. Por el registro de la resolución que revoque el nombramiento de notario adscrito, emitida a petición del notario de número conforme a la Ley del Notariado para el 50.0 UMA Estado de Tabasco.
+
+*Adicionada P.O. 8793 de fecha 12-Dic-2026*
+
+VIII. Por la expedición, a solicitud de parte interesada, de constancia de inicio de prácticas notariales, con base en el expediente correspondiente. 5.0 UMA
+
+*Adicionada P.O. 8793 de fecha 12-Dic-2026*
+
+IX. Por la expedición, a solicitud de parte interesada, de constancia de terminación de prácticas notariales, con base en el expediente correspondiente 10.0 UMA
+
+*Adicionada P.O. 8793 de fecha 12-Dic-2026*
+
+X. Por el registro de convenio de suplencia notarial previsto en el artículo 31 de la Ley del Notariado para el Estado de Tabasco. 300.0 UMA
+
+*Adicionada P.O. 8793 de fecha 12-Dic-2026*
+
+XI. Por el registro de convenio de asociación notarial previsto en el artículo 32 de la Ley del Notariado para el Estado de Tabasco. 350.0 UMA
+
+*Adicionada P.O. 8793 de fecha 12-Dic-2026*
+
+XII. Por el registro del convenio de permuta de titularidad de notarías autorizado por el Ejecutivo, en su acuerdo respectivo, conforme a la Ley del Notariado para el Estado de Tabasco. 500.0 UMA
+
+*Adicionada P.O. 8793 de fecha 12-Dic-2026*
+
+XIII. Por la expedición, a solicitud de parte interesada, de constancia de situación registral de la función notarial, conforme a los datos del expediente personal y del registro notarial a la fecha de expedición 10.0 UMA
+
+*Adicionada P.O. 8793 de fecha 12-Dic-2026*
+
+XIV. Por la búsqueda de avisos o antecedentes testamentarios en los registros y sistemas a cargo de la Dirección General de Servicios Notariales, por conducto de la Unidad del Archivo General de Notarías, incluidos los que legalmente puedan consultar, y la emisión del informe de resultado, por persona causante y solicitud:
+
+a) Cuando se identifique fecha fija. 2.0 UMA
+
+b) Cuando la fecha sea indeterminada. 5.0 UMA
+
+*Adicionada P.O. 8793 de fecha 12-Dic-2026*
+
+XV. Por la búsqueda autónoma de escrituras públicas, instrumentos o antecedentes notariales en el acervo bajo custodia de la Dirección General de Servicios
+
+*Notariales, por conducto de la Unidad del Archivo General de Notarías, por*
+
+instrumento o antecedente solicitado:
+
+a) De fecha fija: 2.0 UMA
+
+b) De fecha indeterminada: 5.0 UMA
+
+*Adicionada P.O. 8793 de fecha 12-Dic-2026*
+
+XVI. Por la expedición de copia certificada de escrituras, instrumentos, apéndices o documentos que obren en el acervo del Archivo General de Notarías, por cada documento y juego solicitado:
+
+a) Primer hoja: 2.0 UMA
+
+b) Cada hoja subsecuente: 0.1 UMA
+
+*Adicionada P.O. 8793 de fecha 12-Dic-2026*
+
+Los derechos de este artículo estarán a cargo de quienes soliciten los servicios respectivos. La cuota de la fracción VII estará a cargo del notario de número que solicite la revocación del nombramiento de su adscrito. En las fracciones X, XI y XII se causará una sola cuota por cada convenio, con independencia del número de notarios intervinientes. El comprobante identificará a los solicitantes y al acto registrado. El pago no sustituye la autorización, resolución, ni los requisitos exigidos por la legislación notarial.
+
+*Adicionada P.O. 8793 de fecha 12-Dic-2026*
+
+Las cuotas de las fracciones VII, X, XI y XII comprenden la inscripción y su constancia inicial de registro; se pagarán previamente a la inscripción, una vez verificada su procedencia. En las fracciones VII y XII deberá haberse emitido la resolución o el acuerdo de autorización correspondiente. No se causan por la recepción de una solicitud que sea desechada, desistida o resuelta desfavorablemente. La publicación en el Periódico Oficial del Estado no está comprendida en estas cuotas y se sujetará, cuando proceda, a su derecho expresamente aplicable, sin duplicar una prestación incluida en el registro.
+
+*Adicionada P.O. 8793 de fecha 12-Dic-2026*
+
+No causarán el derecho de la fracción VII las revocaciones, cesaciones, cancelaciones o anotaciones ordenadas de oficio, las derivadas de procedimientos sancionadores ni el cese del
+
+*notario sustituto por reincorporación del titular. La recepción de avisos obligatorios de prácticas*
+
+y las actuaciones internas de control no constituyen la expedición de constancias tarifadas en las fracciones VIII y IX.
+
+*Adicionada P.O. 8793 de fecha 12-Dic-2026*
+
+El informe comprendido en la fracción XIV integra el resultado de una misma búsqueda por persona causante; no se multiplicará la cuota por el número de registros consultados ni se cobrará por separado su certificación inicial. La modalidad de fecha fija se refiere a la localización de un aviso o antecedente determinado, no a la fecha de fallecimiento; no restringirá las búsquedas integrales legalmente requeridas en asuntos sucesorios. El informe identificará su alcance temporal y los registros consultados. Las fracciones XIV y XV se aplicarán exclusivamente a búsquedas autónomas. La localización ordinaria de un documento suficientemente identificado que sea indispensable para expedir su copia certificada estará comprendida en la fracción XVI.
+
+*Adicionada P.O. 8793 de fecha 12-Dic-2026*
+
+A los servicios expresamente comprendidos en este artículo no se aplicarán simultáneamente, por la misma prestación, los derechos generales de los artículos 67 y 68. Las modificaciones, disoluciones y anotaciones posteriores de convenios no causarán las cuotas de las fracciones X a XII por analogía; se observará el régimen que expresamente resulte aplicable.
+
+*Adicionada P.O. 8793 de fecha 12-Dic-2026*
+
+Los supuestos de no causación previstos en el artículo 69 de esta Ley serán aplicables a los servicios regulados en este artículo cuando se cumplan las condiciones establecidas en aquél.
+
+*Adicionada P.O. 8793 de fecha 12-Dic-2026*
+
+Tampoco causarán derechos las búsquedas y los informes previstos en las fracciones XIV y XV, así como las copias certificadas de la fracción XVI, solicitados por las dependencias de la Federación, del Estado y de los municipios, las autoridades judiciales federales o locales y los órganos constitucionales autónomos federales o locales, para asuntos oficiales de su competencia debidamente justificados y acreditados, siempre que la solicitud no implique relevo de la obligación a cargo de un particular de obtener o exhibir el documento respectivo. La solicitud deberá identificar la atribución ejercida, el asunto o expediente y la finalidad oficial del servicio.
+
+*Adicionada P.O. 8793 de fecha 12-Dic-2026*
+
+Previo a la prestación del servicio, la persona o autoridad solicitante deberá acreditar el pago mediante el recibo oficial correspondiente o, cuando invoque un supuesto de no causación o de exención, tramitar y obtener ante la Secretaría, por conducto de la autoridad fiscal competente, la constancia que reconozca su procedencia e identifique el servicio y la disposición aplicable. La constancia podrá acreditarse mediante sello oficial asentado en la solicitud, documento físico o documento electrónico verificable. La unidad administrativa prestadora deberá cerciorarse de su autenticidad y correspondencia con la solicitud e incorporarla al expediente, para los efectos del artículo 64 de esta Ley.
+
+*Adicionada P.O. 8793 de fecha 12-Dic-2026*
+
+La expedición de dicha constancia no causará derechos y tendrá por objeto verificar y documentar el cumplimiento de los supuestos legales de no causación o de exención, sin sujetarlos a autorización discrecional ni añadir requisitos distintos de los necesarios para acreditarlos. La Secretaría establecerá los medios de solicitud, expedición y validación.
+
+*Adicionada P.O. 8793 de fecha 12-Dic-2026*
+
+Cuando las copias certificadas de la fracción XVI se refieran a viviendas de interés social o popular, se aplicarán, bajo los mismos supuestos de procedencia, los porcentajes de cobro previstos en el último párrafo del artículo 68. Se preservan los demás beneficios fiscales legalmente aplicables.
+
+*Adicionada P.O. 8793 de fecha 12-Dic-2026*
+
+Las búsquedas, informes y copias se sujetarán a la legislación notarial, a la protección de datos y a las reglas de acceso al acervo. Las solicitudes testamentarias se tramitarán ante la Dirección General de Servicios Notariales, por conducto de la Unidad del Archivo General de Notarías, mediante requerimiento de autoridad judicial competente o de notario público para el procedimiento sucesorio, sin perjuicio de otros supuestos legalmente autorizados. Para las copias se acreditarán el interés jurídico o legítimo y la personalidad exigibles; las autoridades acreditarán su competencia y finalidad oficial. Estos conceptos no comprenden testimonios
+
+*notariales, ni modifican el régimen de acceso a información pública. El pago o la no causación*
+
+no sustituyen los requisitos de acceso.
+
+*Adicionada P.O. 8793 de fecha 12-Dic-2026*
+
+Las cuotas se calculan con base en el valor diario de la Unidad de Medida y Actualización aplicable al momento de causación. La vigencia del recibo oficial, las reducciones y, en su caso, las devoluciones, se sujetarán al Código Fiscal del Estado de Tabasco y a las disposiciones generales de esta Ley. El control de pago y beneficios previsto en este artículo se refiere a las prestaciones tarifadas no convierte los avisos obligatorios, ni las actuaciones de oficio en servicios sujetos a cobro.
+
+*Adicionada P.O. 8065 “C” de fecha 21-Dic-2019*
+
+##### SECCIÓN PRIMERA · SERVICIOS LEGALES
+
+*Reformado P.O. 8692 “D” de fecha 24-Dic-2025*
+
+*Adicionada P.O. 8065 “C” de fecha 21-Dic-2019*
+
+##### SECCIÓN CUARTA · REGISTRO PÚBLICO DE LA PROPIEDAD Y EL COMERCIO
+
+*Reformado P.O. 8692 “D” de fecha 24-Dic-2025*
+
+*Adicionada P.O. 8065 “C” de fecha 21-Dic-2019*
 
 ###### Artículo 73-A.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 24 DE DICIEMBRE DE 2025*
-
 Por los servicios prestados por la Dirección General del Registro Público de la Propiedad y el Comercio, relacionados con la aplicación de la Ley Registral del Estado de Tabasco, se causarán y pagarán previamente a la prestación del servicio los derechos siguientes:
-
-*ADICIONADA [N. DE E. CON SUS INCISOS], P.O. 21 DE DICIEMBRE DE 2019*
 
 I. Por la inscripción de toda traslación de dominio de bienes muebles, inmuebles o derechos reales:
 
-*REFORMADO, P.O. 24 DE DICIEMBRE DE 2025*
+*Reformado P.O. 8692 “D” de fecha 24-Dic-2025*
 
-a) Tratándose de lotes o predios destinados a la edificación de vivienda, de conformidad con el artículo
+a) Tratándose de lotes o predios destinados a la edificación de vivienda, de conformidad con el artículo 3 de la presente Ley. 100.0 UMA
 
-3 de la presente Ley. 100.0 UMA
-
-*ADICIONADO [N. DE E. CON SUS SUBINCISOS], P.O. 24 DE DICIEMBRE DE 2025*
+*Adicionado P.O. 8692 “D” de fecha 24-Dic-2025*
 
 Para los efectos de este inciso se podrán otorgar los siguientes beneficios:
 
@@ -1410,7 +1706,7 @@ Para los efectos de este inciso se podrán otorgar los siguientes beneficios:
 
 b) Tratándose de bienes inmuebles no comprendidos en el inciso anterior. 180.0 UMA
 
-*ADICIONADO [N. DE E. CON SUS SUBINCISOS], P.O. 24 DE DICIEMBRE DE 2025*
+*Adicionado P.O. 8692 “D” de fecha 24-Dic-2025*
 
 Los derechos establecidos en el presente inciso, los contribuyentes que adquieran la propiedad de una vivienda o predio sin edificar, pudiendo pagar los derechos referidos, podrán utilizar de manera opcional, la tasa del 1 por ciento, calculada sobre la base gravable que resulte mayor de los siguientes valores:
 
@@ -1422,13 +1718,13 @@ Los derechos establecidos en el presente inciso, los contribuyentes que adquiera
 
 La misma cuota se pagará cuando provenga de resoluciones judiciales o administrativas.
 
-*ADICIONADO, P.O. 21 DE DICIEMBRE DE 2021*
+*Adicionada P.O. Extraordinario 232 de fecha 21-Dic-2021*
 
-Cuando se trate de permuta, se considera que existe doble traslado de dominio.
+Cuando se trate de permuta, se considera que existe doble traslado de domínio.
 
 c) Tratándose de bienes muebles en todos los casos. 20.0 UMA
 
-d) La s rectificaciones de actos o contratos ya inscritos, la ratificación y reinscripción, por cada acto. 4.0 UMA
+d) Las rectificaciones de actos o contratos ya inscritos, la ratificación y reinscripción, por cada acto. 4.0 UMA
 
 e) La inscripción de matrícula de la escritura de constitución, prórroga o cualquier otra modificación en las sociedades civiles, asociaciones civiles o fundaciones. 16.0 UMA
 
@@ -1438,11 +1734,9 @@ g) El registro de prescripción positiva. 11.0 UMA
 
 h) Las donaciones. 180.0 UMA
 
-*ADICIONADO, P.O. 24 DE DICIEMBRE DE 2025*
+*Adicionado P.O. 8692 “D” de fecha 24-Dic-2025*
 
 No se causarán los derechos a que se refiere el presente inciso cuando se trate de los actos a que se refiere el artículo 93 fracción XXIII incisos a) y b) de la Ley del Impuesto Sobre la Renta.
-
-*ADICIONADO [N. DE E. CON SUS SUBINCISOS], P.O. 24 DE DICIEMBRE DE 2025*
 
 Tratándose de los derechos establecidos en el presente inciso, los contribuyentes que adquieran la propiedad de una vivienda o predio sin edificar, pudiendo pagar los derechos referidos, podrán utilizar de manera opcional, la tasa del 1 por ciento, calculada sobre la base gravable que resulte mayor de los siguientes valores:
 
@@ -1460,17 +1754,19 @@ k) Cancelación de las inscripciones derivadas de los contratos de fideicomiso, 
 
 l) La inscripción de los contratos de venta y reserva de dominio de vehículos automotores. 24.0 UMA
 
-*REFORMADO, P.O. 24 DE DICIEMBRE DE 2025*
+*Reformado P.O. 8692 “D” de fecha 24-Dic-2025*
 
 m) Por cada convenio modificatorio de fideicomiso y/o aportación de bienes al fideicomiso, por cada uno. 12.0 UMA
 
-*REFORMADA [N. DE E. CON SUS INCISOS], P.O. 21 DE DICIEMBRE DE 2021*
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
 
 II. Inscripción de instrumentos hipotecarios:
 
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
 a) Por la inscripción de documentos hipotecarios entre particulares. 100.0 UMA
 
-*ADICIONADO [N. DE E. CON SUS SUBINCISOS], P.O. 24 DE DICIEMBRE DE 2025*
+*Adicionado P.O. 8692 “D” de fecha 24-Dic-2025*
 
 Para los efectos de este inciso se podrán otorgar los siguientes beneficios:
 
@@ -1478,15 +1774,21 @@ Para los efectos de este inciso se podrán otorgar los siguientes beneficios:
 
 (b) Cuando se trate de Vivienda popular, se cobrará el 50 por ciento de esta contribución.
 
-b) Las inscripciones de los créditos hipotecarios, refaccionarios y de habilitación o avío, que soliciten las instituciones y organizaciones auxiliares de crédito o los organismos públicos federales. 10.0 UMA
+*REFORMADO EN EL EXTRAORDINARIO 232 DE 21-DIC-2021.*
+
+b) Las inscripciones de los créditos hipotecarios, refaccionarios y de habilitación o avío, que soliciten las instituciones y organizaciones auxiliares de crédito o los organismos públicos federales 10.0 UMA
+
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
 
 c) Por la cancelación de hipoteca o crédito mencionados en el inciso a) y b), por cada uno. 6.0 UMA
 
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
 d) La prórroga de hipoteca, si no aumenta el capital. 3.0 UMA
 
-e) Ampliación de hipoteca, por su registro. 62.0 UMA
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
 
-*ADICIONADA [N. DE E. CON SUS INCISOS], P.O. 21 DE DICIEMBRE DE 2019*
+e) Ampliación de hipoteca, por su registro. 62.0 UMA
 
 III. Inscripción de embargo:
 
@@ -1494,77 +1796,61 @@ a) Inscripción de embargo: 100.0 UMA
 
 La persona sujeta a esta contribución, podrá solicitar a la Dirección de Recaudación de la Secretaría, mediante escrito que le deberá presentar, al momento de realizar el trámite de pago, que el cobro se calcule aplicando la tasa del 3% sobre el importe del embargo.
 
-*REFORMADO, P.O. 21 DE DICIEMBRE DE 2021*
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
 
 b) Inscripción de demanda y/o inscripción preventiva de demanda, así como los embargos precautorios y providencias precautorias. 12.0 UMA
 
 c) Inscripción de Fianza Judicial. 32.0 UMA
 
-*REFORMADO [N. DE E. ADICIONADO], P.O. 24 DE DICIEMBRE DE 2025*
+*Reformado P.O. 8692 “D” de fecha 24-Dic-2025*
 
 d) Reinscripción de Embargos por motivo de vigencia. 12.0 UMA
 
-*ADICIONADO [N. DE E. REFORMADO], P.O. 24 DE DICIEMBRE DE 2025*
+*Adicionado P.O. 8692 “D” de fecha 24-Dic-2025*
 
-e) Por la cancelación de los actos de los incisos a),
-
-b) , c) y d). 11.0 UMA
-
-*ADICIONADA, P.O. 21 DE DICIEMBRE DE 2019*
+e) Por la cancelación de los actos de los incisos a), b), c) y d) 11.0 UMA
 
 IV. Inscripción de prenda. 21.0 UMA
 
-*ADICIONADA, P.O. 21 DE DICIEMBRE DE 2019*
-
 V. Inscripción de testamentos y/o depósito de testamento ológrafo. 2.0 UMA
 
-*ADICIONADO, P.O. 24 DE DICIEMBRE DE 2025*
+*Adicionado P.O. 8692 “D” de fecha 24-Dic-2025*
 
 a) Por el retiro de testamento ológrafo. 1.0 UMA
 
-*ADICIONADO, P.O. 24 DE DICIEMBRE DE 2025*
-
-b) Por la búsqueda de testamento y/o testamento ológrafo en el Registro Público de la Propiedad por cada extinto. 5.0 UMA
-
-*ADICIONADA [N. DE E. CON SUS INCISOS], P.O. 21 DE DICIEMBRE DE 2019*
+b) Por la búsqueda de testamento y/o testamento ológrafo 5.0 UMA en el Registro Público de la Propiedad por cada extinto
 
 VI. Inscripción de declaración de herederos:
 
-*REFORMADO, P.O. 24 DE DICIEMBRE DE 2025*
+*Reformado P.O. 8692 “D” de fecha 24-Dic-2025*
 
 a) Junta de herederos y nombramiento de albacea testamentaria e intestamentaria por cada una. 6.0 UMA
 
 b) Cambio de albacea por cada acto. 6.0 UMA
 
-*REFORMADO, P.O. 24 DE DICIEMBRE DE 2025*
+*Reformado P.O. 8692 “D” de fecha 24-Dic-2025*
+
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
 
 c) Inscripción del Acta de Defunción por cada extinto. 6.0 UMA
 
-*ADICIONADO, P.O. 24 DE DICIEMBRE DE 2025*
+*Adicionado P.O. 8692 “D” de fecha 24-Dic-2025*
 
 d) Por la cancelación de los actos señalados en los incisos a), b) y c) por cada uno. 3.0 UMA
 
-*REFORMADA, P.O. 21 DE DICIEMBRE DE 2021*
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
 
 VII. Inscripción de los derechos de uso, usufructo y habitación vitalicios en cualquiera de sus modalidades, así como por su cancelación y/o extinción, por cada persona. 6.0 UMA
 
-*ADICIONADA, P.O. 21 DE DICIEMBRE DE 2019*
-
 VIII. Por la inscripción de escrituras o documentos que contengan contratos conyugales o su disolución. 62.0 UMA
-
-*ADICIONADA, P.O. 21 DE DICIEMBRE DE 2019*
 
 IX. Inscripción de transacciones o sentencias que afecten el dominio de los bienes inmuebles o derechos reales. 62.0 UMA
 
-*ADICIONADA, P.O. 21 DE DICIEMBRE DE 2019*
-
 X. Inscripción de resolución judicial de transacciones o sentencias que declaran el estado de ausencia, así como la presunción de muerte de una persona. 11.0 UMA
 
-*REFORMADA, P.O. 21 DE DICIEMBRE DE 2021*
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
 
 XI. Por el registro de escrituras o documentos que contengan la partición judicial y extrajudicial o bien la testamentaria e intestamentaria de bienes hereditarios o la protocolización de los mismos. 62.0 UMA
-
-*ADICIONADA [N. DE E. CON SUS INCISOS], P.O. 21 DE DICIEMBRE DE 2019*
 
 XII. Por el registro de:
 
@@ -1572,25 +1858,19 @@ a) Obra nueva. 32.0 UMA
 
 b) Ampliación de obra 16.0 UMA
 
-*ADICIONADO, P.O. 24 DE DICIEMBRE DE 2025*
+*Adicionado P.O. 8692 “D” de fecha 24-Dic-2025*
 
 c) Cancelación de obra. 5.0 UMA
 
-*ADICIONADO [N. DE E. CON SUS SUBINCISOS], P.O. 24 DE DICIEMBRE DE 2025*
+Para los efectos de esta fracción se podrán
 
-Para los efectos de esta fracción se podrán otorgar los siguientes beneficios:
+otorgar los siguientes beneficios:
 
 (a) Cuando se trate de Vivienda de interés social, se cobrará el 25 por ciento de esta contribución.
 
 (b) Cuando se trate de Vivienda popular, se cobrará el 50 por ciento de esta contribución.
 
-*ADICIONADA, P.O. 21 DE DICIEMBRE DE 2019*
-
 XIII. Por el registro de escrituras de protocolización de fraccionamiento por cada lote. 5.0 UMA
-
-*ADICIONADA [N. DE E. CON SUS INCISOS], P.O. 21 DE DICIEMBRE DE 2019*
-
-XIV. Inscripciones mercantiles:
 
 a) Por inscripciones de comerciantes que no pertenezcan a una sociedad mercantil y que estén obligados por disposición de ley. 6.0 UMA
 
@@ -1602,25 +1882,17 @@ d) Por el registro y renovación de poderes generales. 11.0 UMA
 
 e) Revocación o renuncia de poderes. 10.0 UMA
 
-f) El registro de protocolización de actas de sociedades mercantiles, contratos de corresponsalía y actas de asambleas y balances de sociedades mercantiles, por cada acto. 11.0 UMA
-
-*ADICIONADA, P.O. 21 DE DICIEMBRE DE 2019*
+f) El registro de protocolización de actas de sociedades mercantiles, contratos de corresponsalía y actas de asambleas y 11.0 UMA balances de sociedades mercantiles, por cada acto.
 
 XV. Inscripción de cédula hipotecaria. 12.0 UMA
 
-*ADICIONADA, P.O. 21 DE DICIEMBRE DE 2019*
-
 XVI. Certificado o constancia de no propiedad registrada. 3.0 UMA
-
-*ADICIONADA [N. DE E. CON SUS INCISOS], P.O. 21 DE DICIEMBRE DE 2019*
 
 XVII. Por la expedición de:
 
 a) Certificado de libertad o existencia de gravamen por predio. 6.0 UMA
 
 b) Certificado de libertad o existencia de gravamen, con efectos de aviso preventivo por predio. 6.0 UMA
-
-*ADICIONADA [N. DE E. CON SUS INCISOS], P.O. 21 DE DICIEMBRE DE 2019*
 
 XVIII. Certificado de Historia Registral o traslativa de dominio:
 
@@ -1630,89 +1902,61 @@ b) De 6 a 10 años. 10.0 UMA
 
 c) A partir de 11 años. 15.0 UMA
 
-*ADICIONADA, P.O. 21 DE DICIEMBRE DE 2019*
-
 XIX. Por la búsqueda de folio real por cada propiedad a nombre de persona física o moral. 1.0 UMA
-
-*ADICIONADA, P.O. 21 DE DICIEMBRE DE 2019*
 
 XX. Por la servidumbre. 12.0 UMA
 
-*ADICIONADA, P.O. 21 DE DICIEMBRE DE 2019*
-
 XXI. Por la ocupación superficial. 12.0 UMA
-
-*ADICIONADA, P.O. 21 DE DICIEMBRE DE 2019*
 
 XXII. Por la fusión de predios. 12.0 UMA
 
-*ADICIONADA, P.O. 21 DE DICIEMBRE DE 2019*
-
 XXIII. Por la inscripción de capitulaciones matrimoniales, patrimonio de familia y actas de matrimonio. 12.0 UMA
-
-*ADICIONADA, P.O. 21 DE DICIEMBRE DE 2019*
 
 XXIV. Por el contrato de arrendamiento. 12.0 UMA
 
-*ADICIONADA, P.O. 21 DE DICIEMBRE DE 2019*
-
 XXV. Por la cesión de derechos que no implique traslado de dominio. 12.0 UMA
-
-*ADICIONADA, P.O. 21 DE DICIEMBRE DE 2019*
 
 XXVI. División de hipoteca. 15.0 UMA
 
-*ADICIONADA, P.O. 21 DE DICIEMBRE DE 2019*
-
 XXVII. Contrato de comodato. 12.0 UMA
-
-*ADICIONADA, P.O. 21 DE DICIEMBRE DE 2019*
 
 XXVIII. Recisión de contrato. 12.0 UMA
 
-*ADICIONADA, P.O. 21 DE DICIEMBRE DE 2019*
-
 XXIX. Contrato de derecho de superficie. 12.0 UMA
-
-*ADICIONADA, P.O. 21 DE DICIEMBRE DE 2019*
 
 XXX. Cambio de propietario por modificación de denominación o régimen jurídico. 12.0 UMA
 
-*ADICIONADA, P.O. 21 DE DICIEMBRE DE 2019*
-
 XXXI. Por las cancelaciones de los derechos de superficie, servidumbres, ocupación superficial y contrato de arrendamiento. 12.0 UMA
 
-*ADICIONADA, P.O. 21 DE DICIEMBRE DE 2019*
-
 XXXII. Por la inscripción de convenios judiciales que no impliquen traslado de dominio. 12.0 UMA
-
-*ADICIONADA, P.O. 21 DE DICIEMBRE DE 2019*
 
 XXXIII. Por la inscripción de escrituras de protocolización de régimen de propiedad en condominio, por cada casa, vivienda o departamento. 10.0 UMA
 
 En el caso de que el régimen exceda de diez casas, viviendas o departamentos se pagará la mitad por cada uno.
 
-*ADICIONADA, P.O. 21 DE DICIEMBRE DE 2021*
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
 
 XXXIV. Por la reserva de dominio. 12.0 UMA
 
-*ADICIONADA, P.O. 21 DE DICIEMBRE DE 2021*
+*Adicionada P.O. Extraordinario 232 de fecha 21-Dic-2021*
 
 XXXV. Por el cambio de jurisdicción. 3.0 UMA
 
-*ADICIONADA, P.O. 21 DE DICIEMBRE DE 2021*
+*Adicionada P.O. Extraordinario 232 de fecha 21-Dic-2021*
 
-XXXVI. Por relotificación y/o modificación al régimen por cada lote y/o vivienda 5.0 UMA
+XXXVI. Por relotificación y/o modificación al régimen por cada lote y/o vivenda. 5.0 UMA
 
-*ADICIONADA, P.O. 21 DE DICIEMBRE DE 2021*
+*Adicionada P.O. Extraordinario 232 de fecha 21-Dic-2021*
 
-XXXVII. Por la búsqueda de trámites por volantes de usuarios extraviados por cada uno. 1.0 UMA
+XXXVII. Por la búsqueda de trámites por volantes de usuários extraviados por cada uno. 1.0 UMA
 
-*ADICIONADA, P.O. 21 DE DICIEMBRE DE 2021*
+*Adicionada P.O. Extraordinario 232 de fecha 21-Dic-2021*
 
 XXXVIII. Por la reimpresión de boletas de inscripción y/o certificados expedidos a través de la plataforma notarial por cada uno. 3.0 UMA
 
-*REFORMADA [N. DE E. ADICIONADA CON SUS INCISOS], P.O. 24 DE DICIEMBRE DE 2025*
+*Reformado P.O. 8692 “D” de fecha 24-Dic-2025*
+
+*Reformado P.O. 8692 “D” de fecha 24-Dic-2025*
 
 XXXIX. Por la alerta registral por cada predio:
 
@@ -1720,7 +1964,7 @@ a) Por seis meses. 6.0 UMA
 
 b) Por un año. 10.0 UMA
 
-*ADICIONADA [N. DE E. CON SUS INCISOS], P.O. 24 DE DICIEMBRE DE 2025*
+*Adicionado P.O. 8692 “D” de fecha 24-Dic-2025*
 
 XL. Por el uso de la aplicación denominada Plataforma Notarial:
 
@@ -1728,467 +1972,541 @@ a) Por seis meses. 30.0 UMA
 
 a) Por un año. 45.0 UMA
 
-*ADICIONADA [N. DE E. REFORMADA], P.O. 24 DE DICIEMBRE DE 2025*
+*Adicionado P.O. 8692 “D” de fecha 24-Dic-2025*
 
-XLI. Por cada uno de los documentos que deben inscribirse en la Dirección General de Registro
+XLI. Por cada uno de los documentos que deben inscribirse en la Dirección General de Registro Público de la Propiedad y el Comercio que no se encuentren comprendidos en este artículo. 12.0 UMA
 
-Público de la Propiedad y el Comercio que no se encuentren comprendidos en este artículo. 12.0 UMA
+*Adicionada P.O. 8793 de fecha 12-Dic-2026*
 
-*DEROGADO ANTEPENÚLTIMO PÁRRAFO, P.O. 24 DE DICIEMBRE DE 2025*
+*Derogado P.O. 8692 “D” de fecha 24-Dic-2025*
 
-*DEROGADO PENÚLTIMO PÁRRAFO, P.O. 24 DE DICIEMBRE DE 2025*
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
 
-*DEROGADO ÚLTIMO PÁRRAFO, P.O. 24 DE DICIEMBRE DE 2025*
+Se podrán otorgar descuentos en el pago de los derechos establecidos en el presente artículo con motivo de programas sociales, gubernamentales o colectivos, así como específicos de beneficio social o de inversión para los contribuyentes que realicen actividades económicas productivas al interior de los Polos de Desarrollo Económico para el Bienestar que emprenda el Gobierno del Estado.
+
+*Derogado P.O. 8692 “D” de fecha 24-Dic-2025*
+
+Se deroga.
+
+*Derogado P.O. 8692 “D” de fecha 24-Dic-2025*
+
+Se deroga.
+
+*Reformado P.O. 8692 “D” de fecha 24-Dic-2025*
+
+*Adicionada P.O. 8065 “C” de fecha 21-Dic-2019*
 
 ###### Artículo 73-B.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 24 DE DICIEMBRE DE 2025*
-
-Los servidores públicos encargados de las oficinas de la Dirección General del Registro Público de la Propiedad y el Comercio, expedirán previo las formalidades de la ley, las copias certificadas de los documentos que se encuentren en sus archivos, así como de los testimonios librados en relación a lo siguiente:
-
-*ADICIONADA, P.O. 21 DE DICIEMBRE DE 2019*
+Los servidores públicos encargados de las oficinas de la Dirección General del Registro Público de la Propiedad y el Comercio, expedirán previo las formalidades de la ley, las copias certificadas de los documentos que se encuentren en sus archivos, así como de los testimonios librados en relación a lo siguiente:
 
 I. Hasta 20 hojas. 5.0 UMA
 
-*ADICIONADA, P.O. 21 DE DICIEMBRE DE 2019*
-
 II. De 21 a 50 hojas. 8.0 UMA
-
-*ADICIONADA, P.O. 21 DE DICIEMBRE DE 2019*
 
 III. De 51 en adelante. 11.0 UMA
 
-*DEROGADO ÚLTIMO PÁRRAFO, P.O. 24 DE DICIEMBRE DE 2025*
+*Derogado P.O. 8692 “D” de fecha 24-Dic-2025*
+
+Se deroga.
+
+*Derogada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Adicionada P.O. 8065 “C” de fecha 21-Dic-2019*
 
 ###### Artículo 73-C.
 
-(DEROGADO, P.O. 21 DE DICIEMBRE DE 2021)
+Se deroga.
+
+*Reformado P.O. 8692 “D” de fecha 24-Dic-2025*
+
+*Adicionada P.O. 8065 “C” de fecha 21-Dic-2019*
 
 ###### Artículo 73-D.
 
-*REFORMADO, P.O. 24 DE DICIEMBRE DE 2025*
-
 Los magistrados, jueces, notarios o corredores y demás funcionarios que expidan testimonios o actos que deban ser registrados en la Dirección General del Registro Público de la Propiedad y el Comercio, deberán cerciorarse de que previo a la prestación del servicio existe constancia de exención o pago de los derechos correspondientes, de lo contrario serán responsables solidarios en términos del Código Fiscal del Estado, y por ende estarán sujetos a las sanciones que correspondan.
+
+*Reformado P.O. 8692 “D” de fecha 24-Dic-2025*
+
+*Adicionada P.O. 8065 “C” de fecha 21-Dic-2019*
 
 ###### Artículo 73-E.
 
-*REFORMADO, P.O. 24 DE DICIEMBRE DE 2025*
-
 La Dirección General del Registro Público de la Propiedad y el Comercio para efectos de acreditar los actos o trámites relacionados con viviendas de interés social o popular, podrá solicitar al interesado el avalúo correspondiente, cuando lo estime necesario.
+
+*Reformado P.O. 8692 “D” de fecha 24-Dic-2025*
+
+*Adicionada P.O. 8065 “C” de fecha 21-Dic-2019*
 
 ###### Artículo 73-F.
 
-*REFORMADO, P.O. 24 DE DICIEMBRE DE 2025*
-
 Por cada escritura o documento hecho o elaborado en otras Entidades Federativas y que por su naturaleza deba inscribirse en la Dirección General el Registro Público de la Propiedad y el Comercio se deberá pagar un 25 por ciento más sobre el importe de los derechos que genera la inscripción en dicha Dirección General.
 
-#### Capítulo TERCERO · DE LOS SERVICIOS PRESTADOS POR LA SECRETARÍA DE SEGURIDAD Y PROTECCIÓN CIUDADANA Y SUS ÓRGANOS DESCONCENTRADOS
+*Reformada P.O. 8065 “C” de fecha 21-Dic-2019*
 
-##### Sección PRIMERA · SEGURIDAD PRIVADA
+#### CAPÍTULO TERCERO · DE LOS SERVICIOS PRESTADOS POR LA SECRETARÍA DE SEGURIDAD Y PROTECCIÓN CIUDADANA Y SUS ÓRGANOS DESCONCENTRADOS
+
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
+
+*Reformado P.O. 8692 “D” de fecha 24-Dic-2025*
+
+##### SECCIÓN PRIMERA · DIRECCIÓN GENERAL DEL SISTEMA PENITENCIARIO
+
+*Reformado en su totalidad P.O. 8793 de fecha 12-Dic-2026*
+
+*Reformada P.O. 8065 “C” de fecha 21-Dic-2019*
 
 ###### Artículo 74.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 21 DE DICIEMBRE DE 2019*
+Por los servicios prestados por la Dirección General del Sistema Penitenciario se causarán y pagarán los derechos siguientes:
 
-Por los servicios prestados por la Secretaría de Seguridad y Protección Ciudadana, relacionados con la seguridad privada se causarán y pagarán los derechos siguientes:
+I. La consulta y/o expedición de la Constancia de Antecedentes no Penales. 3.0 UMA
 
-*REFORMADA, P.O. 5 DE JULIO DE 2017*
+*Reformado en su totalidad P.O. 8793 de fecha 12-Dic-2026*
 
-I. Por verificación de los requisitos establecidos en las disposiciones jurídicas y administrativas en la solicitud del permiso o autorización o su revalidación. 40.0 UMA
+##### SECCIÓN SEGUNDA · DIRECCIÓN GENERAL DE LA GUARDIA ESTATAL DE CAMINOS
 
-*REFORMADA, P.O. 5 DE JULIO DE 2017*
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
 
-II. Por la expedición de la autorización o permiso para la prestación del servicio en cualquiera de sus modalidades. 265.0 UMA
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
 
-*REFORMADA, P.O. 5 DE JULIO DE 2017*
+*REFORMADA P.O. EXTRAORDINARIO 196 DE FECHA 18-DIC-2020*
 
-III. Por cada consulta en el sistema de antecedentes de los aspirantes al personal operativo de los prestadores de servicio de seguridad privada. 1.0 UMA
-
-*REFORMADA, P.O. 5 DE JULIO DE 2017*
-
-IV. Por revalidación del permiso o autorización para la prestación del servicio en cualquiera de sus modalidades. 130.0 UMA
-
-*REFORMADA, P.O. 5 DE JULIO DE 2017*
-
-V. Por la inscripción de cada uno de los integrantes del personal directivo, administrativo y operativo en el
-
-Registro de los Servicios de Seguridad Privada y de Personal. 2.0 UMA
-
-*REFORMADA, P.O. 5 DE JULIO DE 2017*
-
-VI. Por expedición de la cédula de identificación que lo acredita como personal directivo, administrativo u operativo de los prestadores de servicio de seguridad privada inscrito en el registro. 1.0 UMA
-
-*REFORMADA, P.O. 5 DE JULIO DE 2017*
-
-VII. Por cada inscripción de registro de licencia para portación de armas de fuego expedida por las autoridades federales en el Registro de los Servicios de Seguridad
-
-Privada y de Personal. 2.0 UMA
-
-*REFORMADA, P.O. 5 DE JULIO DE 2017*
-
-VIII. Por cada cambio de representante o apoderado legal que se asiente en el Registro de los Servicios de Seguridad
-
-Privada y de Personal. 5.0 UMA
-
-*REFORMADA, P.O. 5 DE JULIO DE 2017*
-
-IX. Por cada cambio de accionistas o socios que se asiente en el Registro de los Servicios de Seguridad
-
-Privada y de Personal. 5.0 UMA
-
-*REFORMADO PRIMER PÁRRAFO, P.O. 5 DE JULIO DE 2017*
-
-X. Por cambio o aumento de modalidad de prestación del servicio de seguridad privada. 60.0 UMA
-
-*ADICIONADA, P.O. 24 DE DICIEMBRE DE 2025*
-
-XI. Por el registro e inspección de vehículo para la prestación de los servicios de seguridad privada. 1.0 UMA
-
-*ADICIONADA, P.O. 24 DE DICIEMBRE DE 2025*
-
-XII. Por el registro y verificación de perros de seguridad (Por cada canino). 2.0 UMA
-
-*REFORMADO, P.O. 24 DE DICIEMBRE DE 2025*
-
-Las inscripciones al Registro de los Servicios de Seguridad Privada y de Personal a que se refiere este artículo, se cobrarán sólo la primera vez que sean asentadas.
-
-##### Sección SEGUNDA · DIRECCIÓN GENERAL DE LA POLICÍA ESTATAL DE CAMINOS
+*Reformada P.O. 8065 “C” de fecha 21-Dic-2019*
 
 ###### Artículo 75.
 
-*REFORMADO, P.O. 21 DE DICIEMBRE DE 2021*
+Por los servicios relacionados con el tránsito vehicular, prestados por la Guardia Estatal de la Secretaría de Seguridad y Protección Ciudadana, a través de la Dirección General de la Guardia Estatal de Caminos, se causarán y pagarán los derechos siguientes:
 
-Por los servicios relacionados con el tránsito vehicular, prestados por la Policía Estatal de la Secretaría de Seguridad y Protección Ciudadana, a través de la Dirección General de la Policía Estatal de Caminos, se causarán y pagarán los derechos siguientes:
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Reformada P.O. 7961 Suplemento “G” de fecha 22-Dic-2018*
 
 I. Por la expedición, renovación o reposición de licencia de conducir de dos años:
 
-a) Chofer. 8 UMA
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
 
-b) Automovilista. 7.0 UMA
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
-c) Motociclista. 3.0 UMA
+a. Chofer. 8.0 UMA
+
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
+
+b. Automovilista. 7.0 UMA
+
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
+
+c. Motociclista. 3.0 UMA
+
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Reformada P.O. 7961 Suplemento “G” de fecha 22-Dic-2018*
 
 II. Por la expedición, renovación o reposición de licencia de conducir de cinco años:
 
-a) Chofer. 18.0 UMA
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
 
-b) Automovilista. 16.0 UMA
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
-c) Motociclista. 7.0 UMA
+a. Chofer. 18.0 UMA
+
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
+
+b. Automovilista. 16.0 UMA
+
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
+
+c. Motociclista. 7.0 UMA
+
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Reformada P.O. 7961 Suplemento “G” de fecha 22-Dic-2018*
 
 III. Por la expedición, renovación o reposición de licencia de conducir de diez años:
 
-a) Chofer. 34.0 UMA
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
 
-b) Automovilista. 30.0 UMA
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
-c) Motociclista. 13.0 UMA
+a. Chofer. 34.0 UMA
+
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
+
+b. Automovilista. 30.0 UMA
+
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
+
+c. Motociclista. 13.0 UMA
+
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
 
 IV. Por expedición, renovación o reposición de permisos de conducir:
 
-a) Para menores de edad en los términos del artículo
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
 
-26 de la Ley General de Tránsito y Vialidad del Estado de Tabasco. 5.0 UMA
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
-b) Para extranjeros en los términos del artículo 27 de la Ley General de Tránsito y Vialidad del Estado de
+a. Para menores de edad en los términos del artículo 26 de la Ley General de Tránsito y Vialidad del Estado de Tabasco. 5.0 UMA
 
-Tabasco con una vigencia de seis meses. 5.0 UMA
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
 
-c) Para extranjeros en los términos del artículo 27 de la Ley General de Tránsito y Vialidad del Estado de
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
-Tabasco con una vigencia de un año. 10.0 UMA
+b. Para extranjeros en los términos del artículo 27 de la Ley General de Tránsito y Vialidad del Estado de Tabasco con una vigencia de seis meses. 5.0 UMA
 
-V. Por el servicio de resguardo de vehículos retenidos, accidentados o descompuestos en la vía pública de jurisdicción estatal, por cada día pagarán los derechos siguientes:
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
 
-a) Motocicletas. 0.50 UMA
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
-b) Automóvil y camioneta. 1.0 UMA
+c. Para extranjeros en los términos del artículo 27 de la Ley General de Tránsito y Vialidad del Estado de Tabasco con una vigencia de un año. 10.0 UMA
 
-c) Camioneta de 3 toneladas, minibús y express van. 1.25 UMA
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
 
-d) Camión de coraza y/o volteo. 1.50 UMA
+V. Por el servicio de resguardo de vehículos retenidos, accidentados o descompuestos en la vía pública de juridicción estatal, por cada día pagarán los derechos siguientes:
 
-e) Camión de redilas de 2 ejes y plataforma. 1.50 UMA
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
 
-f) Tráiler y/o semirremolque. 2.0 UMA
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
+
+a. Motocicletas. 0.50 UMA
+
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
+
+b. Automóvil y camioneta. 1.0 UMA
+
+*Adicionada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+c. Camioneta de 3 toneladas, minibús y express van. 1.25 UMA
+
+*Adicionada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+d. Camión de coraza y/o volteo. 1.50 UMA
+
+*Adicionada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+e. Camión de redillas de 2 ejes y plataforma 1.50 UMA
+
+*Adicionada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+f. Tráiler y/o semirremolque 2.0 UMA
+
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 VI. Por expedición de permiso de circulación para vehículos nuevos, con vigencia de setenta y dos horas. 5.0 UMA
 
-VII. Permiso de traslado por setenta y dos horas. 5.0 UMA
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
+
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
+
+VII. Permiso excepcional de circulación y traslados sin placas para vehículos nuevos y seminuevos, con vigencia de setenta y dos horas. 5.0 UMA
+
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 VIII. Por la expedición de la constancia de no infracción. 3.0 UMA
 
-*REFORMADA, P.O. 28 DE DICIEMBRE DE 2022*
+*Reformado P.O. 8380 “H” de fecha 28-Dic-2022*
+
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 IX. Reimpresión de licencia de conducir, en caso de robo, extravío o deterioro, estando vigente ese documento. 3.0 UMA
 
-X. Por la expedición de constancia de educación vial 2.0 UMA
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
 
-XI. Validación de estudio de impacto vial. 50.0 UMA
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
-XII. Expedición de permiso anual para establecimientos o particulares que impartan enseñanzas sobre conducción de vehículos con fines de lucro. 50.0 UMA
+X. Por la expedición de constancia de educación vial. 2.0 UMA
+
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Adicionada P.O. 7961 Suplemento “G” de fecha 22-Dic-2018*
+
+XI. Validación de estúdio de impacto vial. 50.0 UMA
+
+*Adicionada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+XII. Expedición de permiso anual para establecimientos o particulares que impartan enseñañnzas sobre conducción de vehiculos com fines de lucro. 50.0 UMA
+
+*Adicionado P.O. 8793 de fecha 12-Dic-2026*
+
+XIII. Permiso de circulación para transporte de carga de paso, con vigencia de dos meses. 5.0 UMA
+
+*Adicionado P.O. 8793 de fecha 12-Dic-2026*
+
+XIV. Permiso de circulación para transporte de carga, con vigencia de dos meses. 5.0 UMA
+
+*Adicionado P.O. 8793 de fecha 12-Dic-2026*
+
+XV. Permiso para uso excepcional de polarizado por motivos de salud humana, con vigencia anual. 5.0 UMA
+
+*Adicionado P.O. 8793 de fecha 12-Dic-2026*
+
+XVI. Permiso para circulación de vehículos de micromovilidad motorizada, con vigencia anual. 5.0 UMA
+
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
 
 ###### Artículo 76.
 
-*REFORMADO, P.O. 21 DE DICIEMBRE DE 2021*
-
 Por el servicio de grúa que se preste como consecuencia de la comisión de infracciones, remoción de vehículo o movimiento de éste, el propietario del vehículo pagará el derecho de grúa conforme a lo siguiente:
 
-I. Motocicleta 4.0 UMA
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
 
-II. Automóvil, sedán, combi, panel, pickup, estaquita. 8.0 UMA
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
+
+I. Motocicleta. 4.0 UMA
+
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
+
+II. Automóvil, sedán, combi, panel, pick up, estaquita. 8.0 UMA
+
+*Adicionada P.O. Extraordinario 232 de fecha 21-Dic-2021*
 
 III. Camioneta de 3 toneladas, minibús y express van. 9.0 UMA
 
+*Adicionada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
 IV. Camión de coraza y/o volteo. 18.0 UMA
+
+*Adicionada P.O. Extraordinario 232 de fecha 21-Dic-2021*
 
 V. Camión de redilas de 2 ejes y plataforma. 23.0 UMA
 
+*Adicionada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
 VI. Tráiler. 23.0 UMA
+
+*Adicionada P.O. Extraordinario 232 de fecha 21-Dic-2021*
 
 VII. Semirremolque. 46.0 UMA
 
-##### Sección TERCERA · POLICIA AUXILIAR Y LA BANCARIA, INDUSTRIAL Y COMERCIAL
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
+
+##### SECCIÓN TERCERA · GUARDIA AUXILIAR Y LA BANCARIA, INDUSTRIAL Y COMERCIAL
+
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
+
+*REFORMADA P.O. EXTRAORDINARIO 196 DE FECHA 18-DIC-2020*
+
+*Reformada P.O. 8065 “C” de fecha 21-Dic-2019*
 
 ###### Artículo 77.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 18 DE DICIEMBRE DE 2020*
+Por los servicios prestados por la Guardia Estatal de la Secretaría de Seguridad y Protección Ciudadana, a través de la Guardia Auxiliar, Bancaria, Industrial y Comercial, se causarán y pagarán los derechos siguientes:
 
-Por los servicios prestados por la Policía Estatal de la Secretaría de Seguridad y Protección Ciudadana, a través de la Policía Auxiliar y la Bancaria, Industrial y Comercial, se causarán y pagarán los derechos siguientes:
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 24 DE DICIEMBRE DE 2016*
+*Reformado P.O. 7753 Spto. C 24-Dic-2016*
 
-I. Por servicio de 12 horas con elemento de la policía armado de lunes a sábado:
-
-*ADICIONADO, P.O. 24 DE DICIEMBRE DE 2016*
+I. Por servicio de 12 horas con elemento armado de lunes a sábado:
 
 a) Por mes. 174.0 UMA
 
-*ADICIONADO, P.O. 24 DE DICIEMBRE DE 2016*
-
 b) Por semestre. 1044.0 UMA
-
-*ADICIONADO, P.O. 24 DE DICIEMBRE DE 2016*
 
 c) Por año. 2088.0 UMA
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 24 DE DICIEMBRE DE 2016*
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
 
-II. Por servicio de 12 horas con elemento de la policía armado de lunes a domingo:
+*Reformado P.O. 7753 Spto. C 24-Dic-2016*
 
-*ADICIONADO, P.O. 24 DE DICIEMBRE DE 2016*
+II. Por servicio de 12 horas con elemento armado de lunes a domingo:
 
 a) Por mes. 180.0 UMA
 
-*ADICIONADO, P.O. 24 DE DICIEMBRE DE 2016*
-
 b) Por semestre. 1080.0 UMA
-
-*ADICIONADO, P.O. 24 DE DICIEMBRE DE 2016*
 
 c) Por año. 2160.0 UMA
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 24 DE DICIEMBRE DE 2016*
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
 
-III. Por servicio de 24 horas con elemento de la policía armado de lunes a sábado:
+*Reformado P.O. 7753 Spto. C 24-Dic-2016*
 
-*ADICIONADO, P.O. 24 DE DICIEMBRE DE 2016*
+III. Por servicio de 24 horas con elemento armado de lunes a sábado:
 
-a) Por mes. 348.0 UMA
+a) Por mes 348.0 UMA
 
-*ADICIONADO, P.O. 24 DE DICIEMBRE DE 2016*
-
-b) Por semestre. 2088.0 UMA
-
-*ADICIONADO, P.O. 24 DE DICIEMBRE DE 2016*
+b) Por Semestre. 2088.0 UMA
 
 c) Por año. 4176.0 UMA
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 24 DE DICIEMBRE DE 2016*
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
 
-IV. Por servicio de 24 horas con elemento de la policía armado de lunes a domingo:
+*Reformado P.O. 7753 Spto. C 24-Dic-2016*
 
-*ADICIONADO, P.O. 24 DE DICIEMBRE DE 2016*
+IV. Por servicio de 24 horas con elemento armado de lunes a domingo:
 
 a) Por mes. 360.0 UMA
 
-*ADICIONADO, P.O. 24 DE DICIEMBRE DE 2016*
-
 b) Por semestre. 2160.0 UMA
-
-*ADICIONADO, P.O. 24 DE DICIEMBRE DE 2016*
 
 c) Por año. 4320.0 UMA
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 24 DE DICIEMBRE DE 2016*
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
 
-V. Por servicio de 12 horas con elemento de la policía desarmado de lunes a sábado:
+*Reformado P.O. 7753 Spto. C 24-Dic-2016*
 
-*ADICIONADO, P.O. 24 DE DICIEMBRE DE 2016*
+V. Por servicio de 12 horas con elemento desarmado de lunes a sábado:
 
 a) Por mes. 150.0 UMA
 
-*ADICIONADO, P.O. 24 DE DICIEMBRE DE 2016*
-
 b) Por semestre. 900.0 UMA
-
-*ADICIONADO, P.O. 24 DE DICIEMBRE DE 2016*
 
 c) Por año. 1800.0 UMA
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 24 DE DICIEMBRE DE 2016*
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
 
-VI. Por servicio de 12 horas con elemento de la policía desarmado de lunes a domingo:
+*Reformado P.O. 7753 Spto. C 24-Dic-2016*
 
-*ADICIONADO, P.O. 24 DE DICIEMBRE DE 2016*
+VI. Por servicio de 12 horas con elemento desarmado de lunes a domingo:
 
 a) Por mes. 168.0 UMA
 
-*ADICIONADO, P.O. 24 DE DICIEMBRE DE 2016*
-
 b) Por semestre. 1008.0 UMA
-
-*ADICIONADO, P.O. 24 DE DICIEMBRE DE 2016*
 
 c) Por año. 2016.0 UMA
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 24 DE DICIEMBRE DE 2016*
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
 
-VII. Por servicio de 24 horas con elemento de la policía desarmado de lunes a sábado:
+*Reformado P.O. 7753 Spto. C 24-Dic-2016*
 
-*ADICIONADO, P.O. 24 DE DICIEMBRE DE 2016*
+VII. Por servicio de 24 horas con elemento desarmado de lunes a sábado:
 
 a) Por mes. 300.0 UMA
 
-*ADICIONADO, P.O. 24 DE DICIEMBRE DE 2016*
-
 b) Por semestre. 1800.0 UMA
-
-*ADICIONADO, P.O. 24 DE DICIEMBRE DE 2016*
 
 c) Por año. 3600.0 UMA
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 24 DE DICIEMBRE DE 2016*
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
 
-VIII. Por servicio de 24 horas con elemento de la policía desarmado de lunes a domingo:
+*Reformado P.O. 7753 Spto. C 24-Dic-2016*
 
-*ADICIONADO, P.O. 24 DE DICIEMBRE DE 2016*
+VIII. Por servicio de 24 horas con elemento desarmado de lunes a domingo:
 
 a) Por mes. 336.0 UMA
 
-*ADICIONADO, P.O. 24 DE DICIEMBRE DE 2016*
-
 b) Por semestre. 2016.0 UMA
-
-*ADICIONADO, P.O. 24 DE DICIEMBRE DE 2016*
 
 c) Por año. 4032.0 UMA
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 24 DE DICIEMBRE DE 2016*
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
 
-IX. Por servicio de 12 horas a instituciones de banca múltiple y similares con manejo de efectivo, con elemento de la policía armado de lunes a sábado:
+*Reformado P.O. 7753 Spto. C 24-Dic-2016*
 
-*ADICIONADO, P.O. 24 DE DICIEMBRE DE 2016*
+IX. Por servicio de 12 horas a instituciones de banca múltiple y similares con manejo de efectivo, con elemento armado de lunes a sábado:
 
 a) Por mes. 240.0 UMA
 
-*ADICIONADO, P.O. 24 DE DICIEMBRE DE 2016*
-
 b) Por semestre. 1440.0 UMA
-
-*ADICIONADO, P.O. 24 DE DICIEMBRE DE 2016*
 
 c) Por año. 2880.0 UMA
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 24 DE DICIEMBRE DE 2016*
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
 
-X. Por servicio de 24 horas a instituciones de banca múltiple y similares con manejo de efectivo, con elemento de la policía armado de lunes a sábado:
+*Reformado P.O. 7753 Spto. C 24-Dic-2016*
 
-*ADICIONADO, P.O. 24 DE DICIEMBRE DE 2016*
+X. Por servicio de 24 horas a instituciones de banca múltiple y similares con manejo de efectivo, con elemento armado de lunes a sábado:
 
 a) Por mes. 480.0 UMA
 
-*ADICIONADO, P.O. 24 DE DICIEMBRE DE 2016*
-
 b) Por semestre. 2880.0 UMA
-
-*ADICIONADO, P.O. 24 DE DICIEMBRE DE 2016*
 
 c) Por año. 5760.0 UMA
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 24 DE DICIEMBRE DE 2016*
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
 
-XI. Por servicio de 24 horas a instituciones de banca múltiple y similares con manejo de efectivo, con elemento de la policía desarmado de lunes a sábado:
+*Reformado P.O. 7753 Spto. C 24-Dic-2016*
 
-*ADICIONADO, P.O. 24 DE DICIEMBRE DE 2016*
+XI. Por servicio de 24 horas a instituciones de banca múltiple y similares con manejo de efectivo, con elemento desarmado de lunes a sábado:
 
 a) Por mes. 355.0 UMA
 
-*ADICIONADO, P.O. 24 DE DICIEMBRE DE 2016*
-
 b) Por semestre. 2130.0 UMA
-
-*ADICIONADO, P.O. 24 DE DICIEMBRE DE 2016*
 
 c) Por año. 4260.0 UMA
 
-*REFORMADA, P.O. 5 DE JULIO DE 2017*
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
 
-XII. Por servicio extraordinario de 12 horas con elemento de la policía desarmado. 25.0 UMA
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
-*REFORMADA, P.O. 5 DE JULIO DE 2017*
+XII. Por servicio extraordinario de 12 horas con elemento desarmado. 25.0 UMA
 
-XIII. Por servicio extraordinario de 12 horas con elemento de la policía armado. 30.0 UMA
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
 
-*REFORMADA, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
-XIV. Por servicio de 6 rondines en turno de
+XIII. Por servicio extraordinario de 12 horas con elemento armado. 30.0 UMA
 
-12 horas con patrulla. 25.0 UMA
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
-*REFORMADA, P.O. 5 DE JULIO DE 2017*
+XIV. Por servicio de 6 rondines en turno de 12 horas con patrulla. 25.0 UMA
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 XV. Por servicio de patrulla establecida en turno de 12 horas. 50.0 UMA
 
-*REFORMADA, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 XVI. Por servicio de una hora por elemento desarmado. 6.0 UMA
 
-*REFORMADA, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 XVII. Por servicio de una hora por elemento armado. 8.0 UMA
 
 XVIII. Por la Custodia de Valores y Mercancía:
 
-*REFORMADO, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 a) Por transporte de valores o mercancía de lunes a viernes. 114.0 UMA
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 b) Por kilómetro adicional en trayectos fuera de la ciudad de Villahermosa. 0.32 UMA
 
 En este caso los gastos de peaje se pagarán por el particular que contrata el servicio.
 
-*REFORMADO, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 c) Cuotas de riesgo por valor de traslado local. 0.09 UMA
 
-*REFORMADO, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 d) Cuotas de riesgo por valor de traslado foráneo. 0.11 UMA
 
-*ADICIONADA [N. DE E. CON SUS INCISOS], P.O. 21 DE DICIEMBRE DE 2021*
+*Adicionada P.O. Extraordinario 232 de fecha 21-Dic-2021*
 
-XIX. Por asesoría y consultoría en materia de seguridad, vigilancia, custodia y protección de personas y bienes:
+XIX. Por asesoría y consultoria en materia de seguridad, vigilancia, custodia y protección de personas y bienes:
 
 a) Por constancia de asesoría: 10.00 UMA
 
-b) Por constancia de consultoría: 5.0 UMA
+b) Por constância de consultoría: 5.00 UMA
 
-*ADICIONADA [N. DE E. CON SUS INCISOS], P.O. 21 DE DICIEMBRE DE 2021*
+*Adicionada P.O. Extraordinario 232 de fecha 21-Dic-2021*
 
-XX. Por servicio de capacitación y adiestramiento en materia de seguridad, vigilancia, custodia y protección de personas y bienes:
+XX. Por servicio de capacitación y adiestramiento em materia de seguridad, vigilancia, custodia y protección de personas y bienes:
 
 a) Por capacitación y adiestramiento de 12 horas con 5 participantes: 60.00 UMA
 
@@ -2200,7 +2518,7 @@ d) Por capacitación y adiestramiento de 96 horas con 30 participantes: 480.00 U
 
 e) Por capacitación y adiestramiento de 120 horas con 50 participantes: 960.00 UMA
 
-*ADICIONADA [N. DE E. CON SUS INCISOS], P.O. 21 DE DICIEMBRE DE 2021*
+*Adicionada P.O. Extraordinario 232 de fecha 21-Dic-2021*
 
 XXI. Por arrendamiento de equipos, dispositivos y accesorios necesarios para la seguridad y protección de las personas físicas y jurídicas colectivas, así como de sus bienes y establecimientos:
 
@@ -2214,19 +2532,21 @@ d) Por semestres de renta y mantenimiento de equipos, dispositivos y accesorios 
 
 e) Por semestres de renta y mantenimiento de equipos, dispositivos y accesorios para 15 personas: 560.00 UMA
 
-f) Por semestre de renta y mantenimiento de equipos, dispositivos y accesorios para 20 personas: 600.00 UMA
+f) Por semestres de renta y mantenimiento de equipos, dispositivos y accesorios para 20 personas: 600.00 UMA
 
-g) Por año de renta y mantenimiento de equipos, dispositivos y accesorios para 5 personas: 1080.00 UMA
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
+
+g) Clave de identificación de los elementos que prestarán los servicios, misma que será proporcionada por la Guardia Auxiliar, Bancaria, Industrial y Comercial: 1080.00 UMA
 
 h) Por año de renta y mantenimiento de equipos, dispositivos y accesorios para 15 personas: 1085.00 UMA
 
 i) Por año de renta y mantenimiento de equipos, dispositivos y accesorios para 20 personas: 1090.00 UMA
 
-*REFORMADO, P.O. 21 DE DICIEMBRE DE 2021*
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
 
 Los derechos a que se refiere el presente artículo, contenidos en las fracciones de la I a la XI, deberán pagarse a más tardar durante los siguientes 5 días hábiles a aquel en que inició la prestación del servicio, y los derechos contenidos en las fracciones de la XII a la XXI, se pagarán antes del inicio de la prestación del servicio.
 
-*ADICIONADO, P.O. 24 DE DICIEMBRE DE 2016*
+*Adicionado P.O. 7753 Spto. C 24-Dic-2016*
 
 El contribuyente deberá solicitar el servicio a través del formato que para tal efecto expida la Secretaría, mismo que deberá contener como mínimo lo siguiente:
 
@@ -2250,535 +2570,951 @@ i) Costo del servicio solicitado.
 
 j) Firma del solicitante del servicio.
 
-#### Capítulo CUARTO · DE LOS SERVICIOS PRESTADOS POR LA SECRETARÍA DE ADMINISTRACIÓN Y FINANZAS
+*Adicionado P.O. 8793 de fecha 12-Dic-2026*
 
-##### Sección PRIMERA · CATASTRO
+##### SECCIÓN CUARTA · SEGURIDAD PRIVADA
+
+*Adicionado P.O. 8793 de fecha 12-Dic-2026*
+
+###### Artículo 77 Bis.
+
+Por los servicios prestados por la Secretaría de Seguridad y Protección Ciudadana, relacionados con la seguridad privada se causarán y pagarán los derechos siguientes:
+
+I. Por la revisión y la verificación de los requisitos que establecen las disposiciones jurídicas y administrativas en la solicitud de la autorización, del permiso o de la revalidación por cada modalidad. 265.0 UMA
+
+II. Por la expedición de la autorización, del permiso o de la revalidación para la prestación de servicio en cualquiera de sus modalidades. 40.0 UMA
+
+III. Por cada consulta de antecedentes de los aspirantes a personal operativo de empresas de seguridad privada. 1.0 UMA
+
+IV. Por la revalidación de la autorización o permiso para la prestación de servicios de seguridad privada, por cada modalidad solicitada. 130.0 UMA
+
+V. Por la inscripción de cada uno de los integrantes del personal directivo, administrativo y operativo en el Registro de Servicios de Seguridad Privada y de Personal. 2.0 UMA
+
+VI. Por cada expedición de constancia que lo acredita como personal directivo, administrativo u operativo de los prestadores de servicio de seguridad privada inscrito en el registro. 1.0 UMA
+
+VII. Por cada inscripción de registro de licencia para portación de armas de fuego expedida por las autoridades federales en el Registro de los Servicios de Seguridad Privada y de Personal. 2.0 UMA
+
+VIII. Por cada cambio de representante o apoderado legal que se asiente en el Registro de los Servicios de Seguridad Privada y de Personal. 5.0 UMA
+
+IX. Por cada cambio de accionistas o socios que se asienten en el Registro de los Servicios de Seguridad Privada y de Personal. 5.0 UMA
+
+X. Por cada cambio o aumento de modalidad de prestación del servicio de seguridad privada. 60.0 UMA
+
+XI. Por cada registro e inspección de vehículo para la prestación de seguridad privada. 1.0 UMA
+
+XII. Por cada registro y verificación de caninos de seguridad. 2.0 UMA
+
+Las inscripciones al Registro de los Servicios de Seguridad Privada y de Personal a que se refiere las fracciones X, XI y XII, se cobrarán sólo la primera vez que sean asentadas.
+
+*Reformada P.O. 8586 “L” de fecha 18-Dic-2024*
+
+*Reformada P.O. 8065 “C” de fecha 21-Dic-2019*
+
+*Reformado P.O. 7753 Spto. C 24-Dic-2016*
+
+#### CAPÍTULO CUARTO · DE LOS SERVICIOS PRESTADOS POR LA SECRETARÍA DE ADMINISTRACIÓN Y FINANZAS
+
+*Reformada P.O. 8065 “C” de fecha 21-Dic-2019*
+
+*Reformado P.O. 7753 Spto. C 24-Dic-2016*
+
+##### SECCIÓN PRIMERA · CATASTRO
+
+*Reformada P.O. 8586 “L” de fecha 18-Dic-2024*
+
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Reformada P.O. 8065 “C” de fecha 21-Dic-2019*
 
 ###### Artículo 78.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 18 DE DICIEMBRE DE 2024*
+Por los servicios prestados por la Secretaría de Administración y Finanzas, relacionados con la Dirección de Catastro, se causarán y pagarán los derechos siguientes:
 
-Por los servicios prestados por la Secretaría de Administración y Finanzas relacionados con la Dirección de Catastro, se causarán y pagarán los derechos siguientes:
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
 
-*REFORMADA P.O. 21 DE DICIEMBRE DE 2021*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 I. Por la expedición y certificación del valor catastral de la propiedad raíz a petición de parte. 4.0 UMA
 
-*REFORMADA P.O. 21 DE DICIEMBRE DE 2021*
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 II. Por la expedición de cada plano. 10.0 UMA
 
-*REFORMADA P.O. 21 DE DICIEMBRE DE 2021*
+*Adicionada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Derogada P.O. 8065 “C” de fecha 21-Dic-2019*
 
 III. Certificación de documentos catastrales. 5.0 UMA
 
-*REFORMADA P.O. 21 DE DICIEMBRE DE 2021*
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 IV. Rectificación de medidas y colindancias:
 
-a) Predio urbano lote tipo hasta 600 metros cuadrados. 15.0 UMA
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
+
+a) Predio urbano lote tipo hasta metros cuadrados. 15.0 UMA
+
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
 
 b) Predio rústico:
 
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
+
 (a) Hasta 5 hectáreas. 45.0 UMA
+
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 (b) De 5-00-01 Hectáreas a 10-00-00 hectáreas. 80.0 UMA
 
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
+
 (c) De 10-00-01 Hectáreas en adelante. 100.0 UMA
 
-*REFORMADA P.O. 21 DE DICIEMBRE DE 2021*
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
 
 V. Copia de los planos cartográficos:
 
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
+
 a) Tamaño carta (21 x 27 centímetros) a color, oficio (20 x 32 centímetros) 4.0 UMA
 
-b) Plano tamaño lámina con medidas 60 x 90 centímetros digital en formato jpg en resolución de 300 ppi (o alta resolución). 5.0 UMA
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
 
-*REFORMADA P.O. 21 DE DICIEMBRE DE 2021*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
+
+b) Plano tamaño lámina con medidas 60 x 90 centimetros digital en formato jpg en resolución de 300 ppi (o alta resolución). 5.0 UMA
+
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Reformada P.O. 8065 “C” de fecha 21-Dic-2019*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 VI. Planos manzaneros de 90 x 60 centímetros digital en formato jpg en resolución de 300 ppi (o alta resolución). 15.0 UMA
 
-*REFORMADA P.O. 21 DE DICIEMBRE DE 2021*
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 VII. A solicitud del interesado verificación de predio, planos, de fraccionamientos urbanizados, por cada manzana. 7.0 UMA
 
-*REFORMADA P.O. 21 DE DICIEMBRE DE 2021*
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 VIII. Verificación de la poligonal del terreno de los predios rústicos en caso de fraccionamiento, por metro cuadrado. 0.05 UMA
 
-*REFORMADA P.O. 21 DE DICIEMBRE DE 2021*
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
 
-IX. Por trámites efectuados vía Sistema Catastral y Registral del Estado de Tabasco:
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
 
-a) Consulta de información documental almacenada en disco compacto, por documento. 1.0 UMA
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
-*REFORMADA, P.O. 11 DE ABRIL DE 2026*
+IX. Consulta de información documental.
 
-X. Constancia certificada de no propiedad. 3.0 UMA
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
 
-*REFORMADA, P.O. 11 DE ABRIL DE 2026*
+a) Consulta de información documental almacenada em disco compacto, por documento. 1.0 UMA
+
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
+
+*Reformada P.O. 8723 “N” 11-Abril-2026*
+
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+X. Constancia certificada de no propiedad. 5.0 UMA
+
+*Reformada P.O. 8723 “N” 11-Abril-2026*
+
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 XI. Constancia certificada de propiedad por predio. 5.0 UMA
 
-*REFORMADA P.O. 21 DE DICIEMBRE DE 2021*
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
 
-XII. Por levantamiento topográfico: incluye generación del polígono, georreferenciación de puntos con coordenadas métricas UTM, impreso en papel tamaño carta, en la escala que se requiera:
+XII. Por levantamiento topográfico: incluye generación del polígono, georreferenzación de puntos con coordenadas métricas UTM, impreso en papel tamaño carta, en la escala que se requiera:
+
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Reformada P.O. 8065 “C” de fecha 21-Dic-2019*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 a) Predio urbano lote tipo hasta 600.00 metros cuadrados. 25.0 UMA
 
-b) Tratándose de predios rústicos, en transición con pendiente ascendente (+) o descendente (-) a partir del punto de origen del levantamiento, por hectárea o fracción, de 0 a 45 grados. 10.0 UMA
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
 
-(a) Mayor a 45 grados. 13.0 UMA
+b) Tratándose de prédios rústicos, en transición con pendiente ascedente (+) o descendente (-) a partir del punto de origen del levantamento, por hectárea o fracción, de 0 a 45 grados. 10.0 UMA
 
-*REFORMADA, P.O. 20 DE DICIEMBRE DE 2023*
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+(a) Mayor de 45 grados. 13.0 UMA
+
+*Reformada P.O. 8482 “J” de fecha 20-Dic-2023*
+
+*Reformado P.O. 8380 “H” de fecha 28-Dic-2022*
+
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 XIII. Por la expedición anual de constancia que acredite su inscripción como perito valuador de la Secretaría. 15.0 UMA
 
-*REFORMADA, P.O. 20 DE DICIEMBRE DE 2023*
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
 
-XIV. Por la expedición anual de constancia que acredite su inscripción como perito dibujante en el Estado. 14.0 UMA
+*Reformada P.O. 8482 “J” de fecha 20-Dic-2023*
 
-*REFORMADA P.O. 21 DE DICIEMBRE DE 2021*
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+XIV. Por la expedición anual de constancia que acredite su inscripción como perito dibujante en el Estado. 15.0 UMA
+
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 XV. Por revisión y validación de avalúo comercial a peritos registrados ante la Secretaría. 25.0 UMA
 
-*REFORMADA P.O. 21 DE DICIEMBRE DE 2021*
+*Derogado P.O. 8793 de fecha 12-Dic-2026*
 
-XVI. Por revisión y validación de avalúo catastral a peritos registrados ante la Secretaría. 25.0 UMA
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
 
-*REFORMADA P.O. 21 DE DICIEMBRE DE 2021*
+*Reformada P.O. 8065 “C” de fecha 21-Dic-2019*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
+
+XVI. Se deroga.
+
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 XVII. Expedición de cada folio para realizar Avalúo Comercial de predio urbano. 2.0 UMA
 
-*REFORMADA P.O. 21 DE DICIEMBRE DE 2021*
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Reformada P.O. 8065 “C” de fecha 21-Dic-2019*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 XVIII. Expedición de cada folio para realizar Avalúo Comercial de predio rústico. 1.0 UMA
 
-*REFORMADA P.O. 21 DE DICIEMBRE DE 2021*
+*Derogado P.O. 8793 de fecha 12-Dic-2026*
 
-XIX. Expedición de cada folio para realizar Avalúo Catastral en predios rústicos y urbanos. 1.0 UMA
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
 
-*REFORMADA P.O. 21 DE DICIEMBRE DE 2021*
+*Reformada P.O. 8065 “C” de fecha 21-Dic-2019*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
+
+XIX. Se deroga.
+
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Reformada P.O. 8065 “C” de fecha 21-Dic-2019*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 XX. Cédula Catastral. 5.0 UMA
 
-*ADICIONADA, P.O. 18 DE DICIEMBRE DE 2024*
+*Adicionada P.O. 8586 “L” de fecha 18-Dic-2024*
 
 XXI. Rectificación de Plano Catastral hasta 15 Coordenadas UTM. 1.0 UMA
 
-*ADICIONADA, P.O. 18 DE DICIEMBRE DE 2024*
+*Adicionada P.O. 8586 “L” de fecha 18-Dic-2024*
 
 XXII. Rectificación de Plano Catastral de 16 hasta 50 Coordenadas UTM. 2.0 UMA
 
-*ADICIONADA, P.O. 18 DE DICIEMBRE DE 2024*
+*Adicionada P.O. 8586 “L” de fecha 18-Dic-2024*
 
-XXIII. Rectificación de Plano Catastral de 51 Coordenadas UTM en adelante. 3.0 UMA
+XXIII. Rectificación de Plano Catrastal de 51 Coordenadas UTM em adelante. 3.0 UMA
 
-*ADICIONADA, P.O. 18 DE DICIEMBRE DE 2024*
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
 
-XXIV. Expedición de Folio para realizar plano cartográfico para trámites catastrales (Predio Rústico y Predio Urbano). 1.0 UMA
+*Adicionada P.O. 8586 “L” de fecha 18-Dic-2024*
 
-*ADICIONADA, P.O. 24 DE DICIEMBRE DE 2025*
+XXIV. Por la revisión y validación del plano cartográfico acompañado del archivo digital en formato SHAPE, presentados de manera conjunta. 1.0 UMA
 
-XXV. Por evaluación para pertenecer al Padrón de
+*Adicionado P.O. 8692 “D” de fecha 24-Dic-2025*
 
-Peritos Dibujantes del Estado de Tabasco. 5.0 UMA
+XXV. Por evaluación para pertenecer al Padrón de Peritos Dibujantes del Estado de Tabasco. 5.0 UMA
 
-*ADICIONADA, P.O. 24 DE DICIEMBRE DE 2025*
+*Adicionado P.O. 8692 “D” de fecha 24-Dic-2025*
 
 XXVI. Por evaluación para pertenecer al Registro de Valuadores del Estado de Tabasco. 5.0 UMA
 
+*Adicionado P.O. 8793 de fecha 12-Dic-2026*
+
+XXVII. Constancia de Propiedad. 3.0 UMA
+
+*Adicionado P.O. 8793 de fecha 12-Dic-2026*
+
+XXVIII. Constancia de No propiedad. 3.0 UMA
+
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
 Cuando se trate de viviendas de interés social o popular, se cobrará en el primer caso el 25 por ciento; y en el segundo, el 50 por ciento del monto total de las contribuciones señaladas en las fracciones I y II del presente artículo.
+
+*Derogado P.O. 8065 “C” de fecha 21-Dic-2019*
+
+*Adicionado P.O. 7753 Spto. C 24-Dic-2016*
 
 ###### Artículo 78-A.
 
-(DEROGADO, P.O. 21 DE DICIEMBRE DE 2019)
+Se deroga
+
+*Derogado P.O. 8065 “C” de fecha 21-Dic-2019*
+
+*Adicionado P.O. 7753 Spto. C 24-Dic-2016*
 
 ###### Artículo 78-B.
 
-(DEROGADO, P.O. 21 DE DICIEMBRE DE 2019)
+S e d e r o g a
+
+*Derogado P.O. 8065 “C” de fecha 21-Dic-2019*
+
+*Adicionado P.O. 7753 Spto. C 24-Dic-2016*
 
 ###### Artículo 78-C.
 
-(DEROGADO, P.O. 21 DE DICIEMBRE DE 2019)
+Se deroga
+
+*Derogado P.O. 8065 “C” de fecha 21-Dic-2019*
+
+*Adicionado P.O. 7753 Spto. C 24-Dic-2016*
 
 ###### Artículo 78-D.
 
-(DEROGADO, P.O. 21 DE DICIEMBRE DE 2019)
+Se deroga.
+
+*Derogado P.O. 8065 “C” de fecha 21-Dic-2019*
+
+*Adicionado P.O. 7753 Spto. C 24-Dic-2016*
 
 ###### Artículo 78-E.
 
-(DEROGADO, P.O. 21 DE DICIEMBRE DE 2019)
+Se deroga.
+
+*Derogado P.O. 8065 “C” de fecha 21-Dic-2019*
+
+*Adicionado P.O. 7753 Spto. C 24-Dic-2016*
 
 ###### Artículo 78-F.
 
-(DEROGADO, P.O. 21 DE DICIEMBRE DE 2019)
+Se deroga.
+
+*Derogado P.O. 8065 “C” de fecha 21-Dic-2019*
+
+*Adicionado P.O. 7753 Spto. C 24-Dic-2016*
 
 ###### Artículo 78-G.
 
-(DEROGADO, P.O. 21 DE DICIEMBRE DE 2019)
+Se deroga
 
-##### Sección SEGUNDA · VENTA, DISTRIBUCIÓN, TRANSPORTACIÓN Y CONSUMO DE BEBIDAS ALCOHÓLICAS
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Reformada P.O. Extraordinario 196 de fecha 18-Dic-2020*
+
+##### SECCIÓN SEGUNDA · VENTA, DISTRIBUCIÓN, TRANSPORTACIÓN Y CONSUMO DE BEBIDAS ALCOHÓLICAS
+
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
 
 ###### Artículo 79.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 21 DE DICIEMBRE DE 2021*
-
-Por los servicios relacionados con la ley en materia de bebidas alcohólicas en el estado, se causarán y pagarán los derechos siguientes:
+Por los servicios relacionados con la Ley en materia de bebidas alcohólicas en el estado, se causarán y pagarán los derechos siguientes:
 
 I. Por la expedición de licencia para el funcionamiento de establecimiento cuyo giro sea:
 
 a) En envase cerrado:
 
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2020*
+*Reformada P.O. Extraordinario 196 de fecha 18-Dic-2020*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 (a) Abarrotes. 300.0 UMA
 
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2020*
+*Reformada P.O. Extraordinario 196 de fecha 18-Dic-2020*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 (b) Expendio. 300.0 UMA
 
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2020*
+*Reformada P.O. Extraordinario 196 de fecha 18-Dic-2020*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 (c) Minisúper. 300.0 UMA
 
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2020*
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
 
-(d) Supermercado. 2,000.0 UMA
+*Reformada P.O. Extraordinario 196 de fecha 18-Dic-2020*
 
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2020*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
+
+(d) Supermercado. 5,000.0 UMA
+
+*Reformada P.O. Extraordinario 196 de fecha 18-Dic-2020*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 (e) Ultramarino. 300.0 UMA
 
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2020*
+*Reformada P.O. Extraordinario 196 de fecha 18-Dic-2020*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 (f) Distribuidora. 2,500.0 UMA
 
-*REFORMADO, P.O. 21 DE DICIEMBRE DE 2021*
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Reformada P.O. Extraordinario 196 de fecha 18-Dic-2020*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 (g) Tienda de Conveniencia. 4,000.0 UMA
 
+*Adicionado P.O. 8793 de fecha 12-Dic-2026*
+
+(h) Centro nocturno.
+
 b) En envase abierto:
 
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2020*
+*Reformada P.O. Extraordinario 196 de fecha 18-Dic-2020*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 (a) Bar. 300.0 UMA
 
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2020*
+*Reformada P.O. Extraordinario 196 de fecha 18-Dic-2020*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 (b) Bar con presentación de espectáculos. 3,250.0 UMA
 
-*REFORMADO, P.O. 21 DE DICIEMBRE DE 2021*
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Reformada P.O. Extraordinario 196 de fecha 18-Dic-2020*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 (c) Casino. 9,000.0 UMA
 
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2020*
+*Reformada P.O. Extraordinario 196 de fecha 18-Dic-2020*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 (d) Centro de Espectáculos. 2,250.0 UMA
 
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2020*
+*Reformada P.O. Extraordinario 196 de fecha 18-Dic-2020*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 (e) Club deportivo. 2,250.0 UMA
 
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2020*
+*Reformada P.O. Extraordinario 196 de fecha 18-Dic-2020*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 (f) Desarrollo turístico y recreativo. 2,000.0 UMA
 
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2020*
+*Reformada P.O. Extraordinario 196 de fecha 18-Dic-2020*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 (g) Fábrica de bebidas alcohólicas. 5,000.0 UMA
 
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2020*
+*Reformada P.O. Extraordinario 196 de fecha 18-Dic-2020*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 (h) Discoteca. 2,750.0 UMA
 
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2020*
+*Reformada P.O. Extraordinario 196 de fecha 18-Dic-2020*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 (i) Hoteles. 2,250.0 UMA
 
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2020*
+*Reformada P.O. Extraordinario 196 de fecha 18-Dic-2020*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 (j) Restaurante. 300.0 UMA
 
-*REFORMADO, P.O. 21 DE DICIEMBRE DE 2021*
+*Adicionado P.O. 8793 de fecha 12-Dic-2026*
+
+(j.1) Restaurante Zona Rural:
+
+*Adicionado P.O. 8793 de fecha 12-Dic-2026*
+
+(j.1.1) A, de 31 mesas en adelante de 4 comensales. 300.0 UMA
+
+*Adicionado P.O. 8793 de fecha 12-Dic-2026*
+
+(j.1.2) B, de 1 a 30 mesas de 4 comensales. 300.0 UMA
+
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Reformada P.O. Extraordinario 196 de fecha 18-Dic-2020*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 (k) Estadio deportivo. 500.0 UMA
 
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2020*
+*Reformada P.O. Extraordinario 196 de fecha 18-Dic-2020*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 (l) Salón de baile. 750.0 UMA
 
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2020*
+*Reformada P.O. Extraordinario 196 de fecha 18-Dic-2020*
 
-(m) Productor de bebidas alcohólicas artesanales. 300.0 UMA
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
-*REFORMADO, P.O. 21 DE DICIEMBRE DE 2021*
+(m) Productor de bebidas alcohólicas Artesanal. 300.0 UMA
 
-(n) Moteles. 2,250.0 UMA
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
 
-*ADICIONADO, P.O. 21 DE DICIEMBRE DE 2021*
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Reformada P.O. Extraordinario 196 de fecha 18-Dic-2020*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
+
+(n) Moteles. 300.0 UMA
+
+*Adicionada P.O. Extraordinario 232 de fecha 21-Dic-2021*
 
 (ñ) Cine V.I.P. 1,500.0 UMA
 
 Cuando la expedición de la licencia sea con vigencia de más de un año, a la cantidad que resulte de la expedición de la licencia con vigencia de un año, el pago de los derechos se incrementarán en un 15.0 por ciento por cada uno de los años subsecuentes, en cada uno de los giros que se señalan en esta fracción.
 
-*REFORMADA, P.O. 18 DE DICIEMBRE DE 2020*
+*Reformada P.O. Extraordinario 196 de fecha 18-Dic-2020*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 II. Por el refrendo anual de la licencia, cuyo giro sea:
 
+*Adicionada P.O. Extraordinario 196 de fecha 18-Dic-2020*
+
 a) Envase cerrado:
+
+*Adicionada P.O. Extraordinario 196 de fecha 18-Dic-2020*
 
 (a) Abarrotes. 150.0 UMA
 
-*REFORMADO, P.O. 21 DE DICIEMBRE DE 2021*
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Adicionada P.O. Extraordinario 196 de fecha 18-Dic-2020*
 
 (b) Expendio. 300.0 UMA
 
+*Adicionada P.O. Extraordinario 196 de fecha 18-Dic-2020*
+
 (c) Minisúper. 300.0 UMA
 
-*REFORMADO, P.O. 21 DE DICIEMBRE DE 2021*
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Adicionada P.O. Extraordinario 196 de fecha 18-Dic-2020*
 
 (d) Supermercado. 500.0 UMA
 
-*REFORMADO, P.O. 21 DE DICIEMBRE DE 2021*
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
 
-(e) Ultramarino. 300.0 UMA
+*Adicionada P.O. Extraordinario 196 de fecha 18-Dic-2020*
 
-(f) Distribuidora. 500.0 UMA
+(e) Ultramarino 300.0 UMA
 
-*REFORMADO, P.O. 21 DE DICIEMBRE DE 2021*
+*Adicionada P.O. Extraordinario 196 de fecha 18-Dic-2020*
 
-(g) Tienda de Conveniencia. 500.0 UMA
+(f) Distribuidora 500.0 UMA
+
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Adicionada P.O. Extraordinario 196 de fecha 18-Dic-2020*
+
+(g) Tienda de Conveniencia 500.0 UMA
+
+*Adicionado P.O. 8793 de fecha 12-Dic-2026*
+
+(h) Centro nocturno.
+
+*Adicionada P.O. Extraordinario 196 de fecha 18-Dic-2020*
 
 b) Envase abierto:
 
-*REFORMADO, P.O. 21 DE DICIEMBRE DE 2021*
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Adicionada P.O. Extraordinario 196 de fecha 18-Dic-2020*
 
 (a) Bar. 500.0 UMA
 
-(b) Bar con presentación de espectáculos. 500.0 UMA
+*Adicionada P.O. Extraordinario 196 de fecha 18-Dic-2020*
 
-*REFORMADO, P.O. 21 DE DICIEMBRE DE 2021*
+(b) Bar com presentación de eséctáculos. 500.0 UMA
+
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Adicionada P.O. Extraordinario 196 de fecha 18-Dic-2020*
 
 (c) Casino. 750.0 UMA
 
-*REFORMADO, P.O. 21 DE DICIEMBRE DE 2021*
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
 
-(d) Centro de Espectáculos. 500.0 UMA
+*Adicionada P.O. Extraordinario 196 de fecha 18-Dic-2020*
 
-*REFORMADO, P.O. 21 DE DICIEMBRE DE 2021*
+(d) Centro de espectáculos. 500.0 UMA
 
-(e) Club deportivo. 500.0 UMA
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
 
-(f) Desarrollo turístico y recreativo. 400.0 UMA
+*Adicionada P.O. Extraordinario 196 de fecha 18-Dic-2020*
+
+(e) Club desportivo. 500.0 UMA
+
+*Adicionada P.O. Extraordinario 196 de fecha 18-Dic-2020*
+
+(f) Desarrollo Turístico y recreativo. 400.0 UMA
+
+*Adicionada P.O. Extraordinario 196 de fecha 18-Dic-2020*
 
 (g) Fábrica de bebidas alcohólicas. 500.0 UMA
 
+*Adicionada P.O. Extraordinario 196 de fecha 18-Dic-2020*
+
 (h) Discoteca. 500.0 UMA
 
-*REFORMADO, P.O. 21 DE DICIEMBRE DE 2021*
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Adicionada P.O. Extraordinario 196 de fecha 18-Dic-2020*
 
 (i) Hoteles. 500.0 UMA
 
-*REFORMADO, P.O. 21 DE DICIEMBRE DE 2021*
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Adicionada P.O. Extraordinario 196 de fecha 18-Dic-2020*
 
 (j) Restaurante. 500.0 UMA
 
-*REFORMADO, P.O. 21 DE DICIEMBRE DE 2021*
+*Adicionado P.O. 8793 de fecha 12-Dic-2026*
+
+(j.1) Restaurante Zona Rural:
+
+*Adicionado P.O. 8793 de fecha 12-Dic-2026*
+
+(j.1.1) A, de 31 mesas en adelante de 4 comensales. 400.0 UMA
+
+*Adicionado P.O. 8793 de fecha 12-Dic-2026*
+
+(j.1.2) B, de 1 a 30 mesas de 4 comensales. 200.0 UMA
+
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Adicionada P.O. Extraordinario 196 de fecha 18-Dic-2020*
 
 (k) Estadio deportivo. 500.0 UMA
 
-*REFORMADO, P.O. 21 DE DICIEMBRE DE 2021*
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
 
-(l) Salón de baile. 300.0 UMA
+*Adicionada P.O. Extraordinario 196 de fecha 18-Dic-2020*
 
-(m) Productor de bebidas alcohólicas artesanales. 150.0 UMA
+(l) Salon de baile. 300.0 UMA
 
-*REFORMADO, P.O. 21 DE DICIEMBRE DE 2021*
+*Adicionada P.O. Extraordinario 196 de fecha 18-Dic-2020*
+
+(m)Productor de bebidas alcohólicas artesanales. 150.0 UMA
+
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Adicionada P.O. Extraordinario 196 de fecha 18-Dic-2020*
 
 (n) Moteles. 500.0 UMA
 
-*ADICIONADO, P.O. 21 DE DICIEMBRE DE 2021*
+*Adicionada P.O. Extraordinario 232 de fecha 21-Dic-2021*
 
 (ñ) Cine V.I.P. 500.0 UMA
 
-*ADICIONADO, P.O. 28 DE DICIEMBRE DE 2022*
+*Derogado P.O. 8793 de fecha 12-Dic-2026*
 
-(o) Restaurante-Bar. 500.0 UMA
+*Adicionado P.O. 8380 “H” de fecha 28-Dic-2022*
 
-*REFORMADA, P.O. 5 DE JULIO DE 2017*
+(o) Se deroga.
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 III. Por el cambio de domicilio en cualquiera de los giros establecidos en Ley. 600.0 UMA
 
 IV. Permisos para el Funcionamiento Temporal:
 
-*REFORMADO, P.O. 21 DE DICIEMBRE DE 2021*
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
 
-a) Permiso para stand en playa por día. 50.0 UMA
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
-*REFORMADO, P.O. 21 DE DICIEMBRE DE 2021*
+a) Permiso para stand en playa por día; 50.0 UMA
 
-b) Permiso temporal en ejidos, rancherías, poblados, villas o localidades pequeñas, por día. 50.0 UMA
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
+
+b) Permiso temporal en ejidos, ranchería, poblados, villas o localidades pequeñas, por día. 50.0 UMA
 
 V. Permiso temporal en ferias por día:
 
-*REFORMADO, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 a) De 5 metros cuadrados hasta 50 metros cuadrados; 20.0 UMA
 
-*REFORMADO, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 b) De 51 metros cuadrados a 100 metros cuadrados; 40.0 UMA
 
-*REFORMADO, P.O. 21 DE DICIEMBRE DE 2019*
+*Reformada P.O. 8065 “C” de fecha 21-Dic-2019*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 c) De 101 a 150 metros cuadrados; 70.0 UMA
 
-*ADICIONADO, P.O. 21 DE DICIEMBRE DE 2019*
+*Adicionada P.O. 8065 “C” de fecha 21-Dic-2019*
 
 d) De 151 metros cuadrados en adelante; 150.0 UMA
 
-*REFORMADA, P.O. 5 DE JULIO DE 2017*
+*Derogado P.O. 8793 de fecha 12-Dic-2026*
 
-VI. Permiso temporal en cabeceras municipales, por día. 50.0 UMA
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
-*REFORMADA, P.O. 5 DE JULIO DE 2017*
+VI. Se deroga.
 
-VII. Permiso temporal para eventos masivos, por día. 250.0 UMA
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
 
-*REFORMADA, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
+
+VII. Permiso temporal para eventos masivos, por día: 250.0 UMA
+
+*Adicionado P.O. 8793 de fecha 12-Dic-2026*
+
+a) Con afluencia de 1 a 500 personas. 250.0 UMA
+
+*Adicionado P.O. 8793 de fecha 12-Dic-2026*
+
+b) Con afluencia mayor a 500 personas 300.0 UMA
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 VIII. Permiso temporal para degustación de bebidas alcohólicas. 50.0 UMA
 
-*REFORMADA [N. DE E. CON SUS INCISOS], P.O. 21 DE DICIEMBRE DE 2019*
+*Reformada P.O. 8065 “C” de fecha 21-Dic-2019*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 IX. Autorización de ampliación de horario, por hora:
 
-a) Para los giros que venden bebidas alcohólicas en envase cerrado; 30.0 UMA
+*Adicionada P.O. 8065 “C” de fecha 21-Dic-2019*
 
-*ADICIONADO, P.O. 19 DE SEPTIEMBRE DE 2025*
+a) Para los giros que venden bebidas alcoholicas em envase cerrado; 30.0 UMA
+
+*Reformada P.O. Extraordinario 301 19-Sep-2025*
+
+*Derogada P.O. 8599 “I” de fecha 1-Feb-2025*
+
+*Adicionada P.O. 8065 “C” de fecha 21-Dic-2019*
 
 b) Para los giros que venden bebidas alcohólicas en envase abierto; 50.00 UMA
 
-c) Permisos para el funcionamiento temporal contemplados en las fracciones IV, V, VI, VII y
+*Adicionada P.O. 8065 “C” de fecha 21-Dic-2019*
 
-VIII de este artículo. 10.0 UMA
+c) Permisos para el funcionamento temporal contemplados em las fracciones IV, V, VI, VII y VIII de este artículo. 10.0 UMA
 
-*REFORMADA, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 X. La reposición de la licencia, permiso o autorización. 50.0 UMA
 
-*REFORMADA, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 XI. Por cambio de giro. 600.0 UMA
 
-*REFORMADA, P.O. 21 DE DICIEMBRE DE 2021*
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 XII. Autorización anual para venta de bebidas alcohólicas en horario extendido, en aquellos giros permitidos por la Ley de la materia. 1,000.0 UMA
 
-*REFORMADA, P.O. 9 DE DICIEMBRE DE 2017*
+*Reformada P.O. 7853 “E” de fecha 09-Diciembre-2017*
 
-XIII. Por autorización de cambio de titular de 600.0 UMA una licencia
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
-*REFORMADA, P.O. 5 DE JULIO DE 2017*
+XIII. Por autorización de cambio de titular de una licencia. 600.0 UMA
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 XIV. Por autorización de cambio de titular de una licencia por fallecimiento. 200.0 UMA
 
-*ADICIONADA, P.O. 18 DE DICIEMBRE DE 2020*
+*Adicionada P.O. Extraordinario 196 de fecha 18-Dic-2020*
 
 XV. Por cambio de denominación social. 200.0 UMA
 
-*ADICIONADA, P.O. 18 DE DICIEMBRE DE 2020*
+*Adicionada P.O. Extraordinario 196 de fecha 18-Dic-2020*
 
 XVI. Estudio de prefactibilidad. 100.0 UMA
 
-*ADICIONADA, P.O. 21 DE DICIEMBRE DE 2021*
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
 
-XVII. Permiso para venta en línea. 500.0 UMA
+*Adicionada P.O. Extraordinario 232 de fecha 21-Dic-2021*
 
-*ADICIONADA, P.O. 21 DE DICIEMBRE DE 2021*
+XVII. Permiso anual para venta en linea o venta vía Telefónica.
 
-XVIII. Permiso para venta para llevar. 400.0 UMA
+*Adicionado P.O. 8793 de fecha 12-Dic-2026*
 
-*ADICIONADA, P.O. 21 DE DICIEMBRE DE 2021*
+a) Permiso especial. 200.0 UMA
 
-XIX. Alta de unidades de reparto a menudeo por cada unidad. 20.0 UMA
+*Adicionado P.O. 8793 de fecha 12-Dic-2026*
 
-*ADICIONADO, P.O. 21 DE DICIEMBRE DE 2019*
+b) Permiso adicional:
+
+(a) Tipo A. 100.0 UMA
+
+(b) Tipo B. 500.0 UMA
+
+*Derogado P.O. 8793 de fecha 12-Dic-2026*
+
+*Adicionada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+XVIII. Se deroga.
+
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
+
+*Adicionada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+XIX. Alta mensual de unidades de reparto a menudeo por cada unidad. 20.0 UMA
+
+*Adicionado P.O. 8793 de fecha 12-Dic-2026*
+
+XX. Permiso anual para venta de bebidas para llevar. Únicamente para giros con envase abierto. 200.0 UMA
+
+*Adicionado P.O. 8793 de fecha 12-Dic-2026*
+
+XXI. Permiso anual para la transportación única de menudeo (menor de 25 litros). Para empresas de paquetería y mensajería. 200.0 UMA
+
+*Adicionado P.O. 8793 de fecha 12-Dic-2026*
+
+XXII. Permiso temporal decembrino para la venta de bebidas en envase cerrado, durante el periodo noviembre, diciembre y enero del año siguiente. 100.0 UMA
+
+*Adicionada P.O. 8065 “C” de fecha 21-Dic-2019*
 
 El importe correspondiente al 10% del monto total de los derechos que se obtengan por los conceptos establecidos en este artículo será destinados al auxilio y estímulo de las acciones en materia de salud efectuadas por instituciones humanitarias de asistencia pública o privada, tales como servicio de urgencias médicas o de emergencia y socorro para víctimas. Los recursos serán otorgados de conformidad con los convenios que para tal efecto suscriban con la Secretaría.
 
-##### Sección TERCERA · REGULACIÓN DE CASAS DE EMPEÑO
+##### SECCIÓN TERCERA · REGULACIÓN DE CASAS DE EMPEÑO
 
 ###### Artículo 80.
 
 Por los servicios derivados, relacionados o prestados como consecuencia de la aplicación de la Ley que Regula las Casas de Empeño en el Estado de Tabasco, se causarán y pagarán los siguientes derechos:
 
-*REFORMADA, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 I. Por la expedición de licencia nueva de funcionamiento de cada establecimiento. 1,500.0 UMA
 
-*REFORMADA, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 II. Por la revalidación anual de la licencia de casas de empeño. 300.0 UMA
 
-*REFORMADA, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 III. Por el cambio de domicilio de cada establecimiento. 500.0 UMA
 
-*REFORMADA, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 IV. Por la revisión y validación anual de cada póliza de seguro otorgada por compañía autorizada. 50.0 UMA
 
-*REFORMADA, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 V. Por el Cambio de Titular de la Licencia. 700.0 UMA
 
-*REFORMADA, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 VI. Por la reposición de la Licencia por extravío o robo. 50.0 UMA
 
-*REFORMADA, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 VII. Por modificación de cada permiso de cada establecimiento. 100.0 UMA
 
-##### Sección CUARTA · REGISTRO ESTATAL DE VEHÍCULOS
+##### SECCIÓN CUARTA · REGISTRO ESTATAL DE VEHÍCULOS
+
+*Reformada P.O. 8482 “J” de fecha 20-Dic-2023*
 
 ###### Artículo 81.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 20 DE DICIEMBRE DE 2023*
-
 La Secretaría establecerá un registro estatal de vehículos, con la finalidad de llevar un control de los contribuyentes tenedores, usuarios o propietarios de vehículos automotores, emisión de tarjetas de circulación físicas y digitales, y otorgamiento de juego de placas, calcomanías y demás comprobantes de pago de impuestos y derechos establecidos en las leyes estatales y federales.
 
-*ADICIONADO, P.O. 20 DE DICIEMBRE DE 2023*
+*Adicionado P.O. 8482 “J” de fecha 20-Dic-2023*
 
 La tarjeta de circulación digital será intransferible por lo que no podrá ser compartida ni descargada por terceras personas, asimismo le será aplicable el marco jurídico vigente en materia de protección de datos personales. Será expedida conforme a las Reglas de Operación que para tales efectos establezca la propia Secretaría a través de las herramientas tecnológicas que ésta determine.
 
-*ADICIONADO, P.O. 20 DE DICIEMBRE DE 2023*
+*Adicionado P.O. 8482 “J” de fecha 20-Dic-2023*
 
 Los conductores contarán con un comprobante de vigencia de la tarjeta de circulación emitido por la Secretaría, el cual deberán portar dentro del vehículo de forma impresa.
 
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2024*
+*Reformada P.O. 8586 “L” de fecha 18-Dic-2024*
+
+*Adicionado P.O. 8380 “H” de fecha 28-Dic-2022*
 
 Conforme a lo establecido en esta sección, a fin de validar la información o datos que se encuentran en los documentos proporcionados y en la unidad automotriz, todos los contribuyentes tenedores, usuarios o propietarios de vehículos automotores, que realicen ante el Registro Estatal de Vehículos: altas, cambio de propietario, cambio de motor o color, deberán cumplir previamente con la verificación física y documental de dichas unidades ante la Secretaría, atendiendo el procedimiento que para tal efecto dicte la propia dependencia.
 
-###### Artículo 81-A.
+*Adicionada P.O. 8026 “H” de fecha 7-agosto-2019 (entra en vigor el 1 enero 2020*
 
-*ADICIONADO, P.O. 7 DE AGOSTO DE 2019*
+###### Artículo 81-A.
 
 La Secretaría proporcionará a los establecimientos que comercialicen motocicletas, motocarros o motonetas, los sistemas necesarios para iniciar la inscripción de la información correspondiente de dichos vehículos y de sus compradores en el Registro Estatal de Vehículos, mediante las disposiciones que para tal efecto establezca en Reglas de Carácter General.
 
-Conforme a lo establecido en la fracción I del artículo 82 de la presente Ley, los contribuyentes que adquieran motocicletas, motocarros o motonetas, deberán acudir a la Secretaría de Seguridad y Protección Ciudadana a través de la Dirección General de la Policía Estatal de Caminos y a la Secretaría a concluir el trámite de inscripción en el Registro Estatal de Vehículos.
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
 
-*REFORMADO, P.O. 21 DE DICIEMBRE DE 2021*
+Conforme a lo establecido en la fracción I del artículo 82 de la presente Ley, los contribuyentes que adquieran motocicletas, motocarros o motonetas, deberán acudir a la Secretaría de Seguridad y Protección Ciudadana a través de la Dirección General de la Guardia Estatal de Caminos y a la Secretaría a concluir el trámite de inscripción en el Registro Estatal de Vehículos.
+
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
 
 Las personas físicas y jurídicas colectivas propietarias de los establecimientos que comercialicen motocicletas, motocarros o motonetas, se cerciorarán previo a la entrega de dichos vehículos, que el adquirente haya realizado el pago del derecho establecido en el artículo 85, fracción I, incisos b) y c) de esta Ley, informando a la Secretaría dentro de las 48 horas siguientes a su enajenación.
 
-En caso de que el contribuyente omita el cumplimiento de la obligación de pago del derecho a que se refiere en el párrafo anterior, las personas físicas o jurídicas colectivas propietarias de los establecimientos que comercialicen motocicletas, motocarros o motonetas, retendrán, enterarán e informarán dentro de las 48 horas siguientes a su enajenación a la Secretaría dicho derecho.
+En caso de que el contribuyente omita el cumplimiento de la obligación de pago del derecho a que se refiere en el párrafo anterior, las personas físicas o jurídicas colectivas propietarias de los establecimientos que comercialicen motocicletas, motocarros o motonetas, retendrán, enterarán e informarán dentro de las 48 horas siguientes a su enajenación a la Secretaría dicho derecho
 
-*REFORMADO, P.O. 21 DE DICIEMBRE DE 2021*
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
 
 En términos de la fracción V del artículo 18 del Código Fiscal del Estado de Tabasco, serán responsables solidarios las personas físicas y jurídicas colectivas obligadas a informar, retener y enterar el derecho establecido en el artículo 85 fracción I, incisos b) y c) de esta Ley.
+
+*Adicionado P.O. 8793 de fecha 12-Dic-2026*
+
+Para poder obtener placas de circulación de tipo discapacidad previo pago del derecho correspondiente, se establece que el solicitante debe encuadrar en los siguientes supuestos:
+
+*Adicionado P.O. 8793 de fecha 12-Dic-2026*
+
+I. Tener una discapacidad motriz permanente o movilidad limitada.
+
+*Adicionado P.O. 8793 de fecha 12-Dic-2026*
+
+Para tales efectos, el funcionario de la Unidad Recaudadora, tomará foto del usuario al momento de otorgar el juego de placas de circulación, misma que se integrará en el archivo de la Secretaría y que guardará los principios de reserva y confidencialidad a que se refiere el artículo 56 del Código Fiscal del Estado de Tabasco.
+
+*Adicionado P.O. 8793 de fecha 12-Dic-2026*
+
+En caso de que el ciudadano no acuda personalmente a hacer el trámite o se niegue a que se le tome la evidencia fotográfica, será necesario que se acompañe al trámite, el documento expedido por institución pública de salud, que certifique la existencia de la discapacidad.
+
+*Adicionado P.O. 8793 de fecha 12-Dic-2026*
+
+II. Tratándose de personas con discapacidad permanente "invisible", deberá acompañar documento expedido por institución pública de salud, que certifique la existencia de la discapacidad.
+
+*Adicionado P.O. 8793 de fecha 12-Dic-2026*
+
+III. Tratándose de personas que tengan 70 años o más, podrán solicitar la expedición de estas placas acreditando su edad con identificación oficial.
 
 ###### Artículo 82.
 
@@ -2792,19 +3528,23 @@ II. En el cambio de propietario de vehículo, deberá tramitarse la baja del pro
 
 III. Los propietarios, usuarios o tenedores de vehículos están obligados a presentar la baja correspondiente dentro del término de 60 días contados a partir del día siguiente al de la determinación por autoridad competente en los siguientes casos:
 
-*REFORMADO, P.O. 20 DE DICIEMBRE DE 2023*
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
 
-a) Que como resultado de algún accidente o siniestro sea declarada la pérdida total o destrucción del vehículo, mediante documento oficial emitido por la Fiscalía General del Estado, Secretaría de Seguridad y Protección Ciudadana a través de la Dirección General de la Policía Estatal de Caminos, por las autoridades homólogas en otras entidades o por la Fiscalía General de la República.
+*Reformado P.O. 8482 “J” de fecha 20-Dic-2023*
 
-*ADICIONADO, P.O. 18 DE DICIEMBRE DE 2024*
+*Reformada P.O. 8065 “C” de fecha 21-Dic-2019*
+
+a) Que como resultado de algún accidente o siniestro sea declarada la pérdida total o destrucción del vehículo, mediante documento oficial emitido por la Fiscalía General del Estado, Secretaría de Seguridad y Protección Ciudadana a través de la Dirección General de la Guardia Estatal de Caminos, por las autoridades homólogas en otras entidades o por la Fiscalía General de la República.
+
+*Adicionado P.O. 8586 “L” de fecha 18-Dic-2024*
 
 En el supuesto de que ninguna autoridad haya intervenido, si el vehículo estaba asegurado, podrán presentar constancia que expida la compañía aseguradora en la que se indique la fecha del siniestro.
 
-*REFORMADO, P.O. 21 DE DICIEMBRE DE 2019*
+*Reformada P.O. 8065 “C” de fecha 21-Dic-2019*
 
 b) Que acredite el robo del vehículo, mediante acta administrativa instrumentada ante la Fiscalía General del Estado, por las autoridades homólogas en otras entidades o por la Fiscalía General de la República, debidamente certificada.
 
-*REFORMADO, P.O. 21 DE DICIEMBRE DE 2019*
+*Reformada P.O. 8065 “C” de fecha 21-Dic-2019*
 
 c) Que acredite el robo, deterioro o extravío de las placas de circulación mediante acta administrativa instrumentada por el Fiscal del Ministerio Público competente de la Fiscalía General del Estado, por las autoridades homólogas en otras entidades federativas o por la Fiscalía General de la República, debidamente certificada.
 
@@ -2812,29 +3552,99 @@ d) Que acredite con la manifestación de baja expedida por la autoridad competen
 
 e) Que acredite con documento expedido por el distribuidor, fabricante o comerciante de vehículos en el que conste que fue devuelto para dejar de ser de su propiedad o posesión.
 
-*REFORMADO, P.O. 20 DE DICIEMBRE DE 2023*
+*Reformado P.O. 8482 “J” de fecha 20-Dic-2023*
+
+*Reformada P.O. 8065 “C” de fecha 21-Dic-2019*
 
 f) Que acredite con la factura expedida por el distribuidor, fabricante o comerciante la adquisición de un motor distinto al de origen del vehículo de su posesión y el acta de inspección vehicular realizada por la Secretaría.
 
-*REFORMADO, P.O. 20 DE DICIEMBRE DE 2023*
+*Reformado P.O. 8482 “J” de fecha 20-Dic-2023*
+
+*Reformada P.O. 8065 “C” de fecha 21-Dic-2019*
 
 g) Cuando el propietario, usuario o tenedor de un vehículo destinado al servicio particular, pretenda realizar el cambio a servicio público deberá acreditarlo con la manifestación de baja expedida por la Secretaría.
 
-*REFORMADO, P.O. 16 DE MARZO DE 2019*
+*Reformada P.O. 7985 “C” de fecha 16-Marzo-2019*
 
 Cuando el propietario, usuario o tenedor de un vehículo destinado al servicio público, pretenda realizar el cambio a servicio particular deberá acreditarlo con la manifestación de baja expedida por la Secretaría de Movilidad.
 
-###### Artículo 82-A.
+*Adicionada P.O. 8026 “H” de fecha 7-agosto-2019*
 
-*ADICIONADO, P.O. 7 DE AGOSTO DE 2019*
+###### Artículo 82-A.
 
 Las autoridades fiscales en términos del artículo 18 de la Ley del Registro Público Vehicular, exigirán como requisito previo para los trámites relacionados al pago de contribuciones estatales vehiculares, que estos se encuentren inscritos en el Registro Público Vehicular.
 
+*Adicionada P.O. 8026 “H” de fecha 7-agosto-2019*
+
 ###### Artículo 82-B.
 
-*ADICIONADO, P.O. 7 DE AGOSTO DE 2019*
-
 Las autoridades de tránsito, vialidad y control vehicular verificarán que los vehículos que circulen en el Estado o pretendan inscribirse en el Registro Estatal de Vehículos, cuenten con el dispositivo electrónico a que se refiere el artículo 18 del Reglamento de la Ley del Registro Público Vehicular y este permita consultar de forma remota y a través de sistemas, los datos del Registro Público Vehicular.
+
+*Adicionado P.O. 8793 de fecha 12-Dic-2026*
+
+###### Artículo 82-C.
+
+La Secretaría de Administración y Finanzas expedirá el Certificado de posesión vehicular, previo pago del derecho correspondiente conforme a los siguientes supuestos:
+
+I. Tratándose de vehículos que se encuentren registrados en el año 2020 o en años posteriores, en el Registro Estatal de Vehículos de la Secretaría de Administración y Finanzas a nombre del solicitante en el Registro Estatal de Vehículos, se otorgará cumpliendo los siguientes requisitos:
+
+a) Someter el vehículo a inspección física y verificación por parte de la Guardia Estatal de Caminos o de la autoridad competente, a efecto de corroborar la autenticidad de sus medios de identificación, sus condiciones físicas y su situación jurídica;
+
+b) El solicitante deberá comparecer personalmente y acreditar su identidad con licencia de conducir vigente expedida por el Estado de Tabasco y su credencial para votar expedida por el Instituto Nacional Electoral. En el caso de extranjeros residentes en Tabasco, deberán presentar la tarjeta de residencia emitida por el Instituto Nacional de Migración;
+
+c) En caso de personas jurídico colectivas, su representante o apoderado deberá contar con poder para actos de dominio y su identidad con licencia de conducir vigente expedida por el Estado de Tabasco;
+
+d) El solicitante deberá suscribir, bajo protesta de decir verdad, una manifestación en la que exponga detalladamente las circunstancias del extravío, destrucción o imposibilidad de exhibir la documentación original que ampara la propiedad del vehículo, adjuntando el acta que se levante ante la Fiscalía General del Estado de Tabasco o autoridad homóloga;
+
+e) Obtener resultado favorable de la consulta realizada por la Secretaría en el Registro Estatal de Vehículos, Plataforma México y demás registros oficiales disponibles, para verificar que la unidad no cuente con reporte de robo, aseguramiento, alteración en sus medios de identificación o cualquier impedimento legal para su inscripción;
+
+f) Cubrir la totalidad de los adeudos fiscales, derechos y demás contribuciones que, en su caso, recaigan sobre la unidad vehicular, así como el derecho por la expedición del Certificado de posesión vehicular; y
+
+g) Aportar toda la documentación relacionada con la unidad vehicular como tarjeta de circulación, pagos, escritos de traslado y demás documentos con los que cuente.
+
+II. Tratándose de vehículos que se encuentren registrados en el año 2020 o en años posteriores, en el Registro Estatal de Vehículos de la Secretaría de Administración y Finanzas y no estén a nombre del solicitante en el registro estatal de vehículos se otorgará cumpliendo los siguientes requisitos:
+
+a) Someter el vehículo a inspección física y verificación por parte de la Guardia Estatal de Caminos o de la autoridad competente, a efecto de corroborar la autenticidad de sus medios de identificación, sus condiciones físicas y su situación jurídica;
+
+b) El solicitante deberá comparecer personalmente y acreditar su identidad con licencia de conducir vigente expedida por el Estado de Tabasco y su credencial para votar expedida por el Instituto Nacional Electoral. En el caso de extranjeros residentes en Tabasco, deberán presentar la tarjeta de residencia emitida por el Instituto Nacional de Migración;
+
+c) En caso de personas jurídico colectivas, deberá contar con poder para actos de dominio y su identidad con licencia de conducir vigente expedida por el Estado de Tabasco;
+
+d) El solicitante deberá comparecer personalmente ante la Secretaría de Administración y Finanzas, acompañados de dos testigos que manifiesten, bajo protesta de decir verdad, que el solicitante ha ejercido la posesión de la unidad vehicular de manera pacífica, continua, pública y de buena fe por un periodo mayor a un año;
+
+e) El solicitante deberá suscribir, bajo protesta de decir verdad, una manifestación en la que exponga detalladamente las circunstancias del extravío, destrucción o imposibilidad de exhibir la documentación original que ampara la propiedad del vehículo, adjuntando el acta que se levante ante la Fiscalía General del Estado de Tabasco o autoridad homóloga;
+
+f) Obtener resultado favorable de la consulta realizada por la Secretaría en el Registro Estatal de Vehículos, Plataforma México y demás registros oficiales disponibles, para verificar que la unidad no cuente con reporte de robo, aseguramiento, alteración en sus medios de identificación o cualquier impedimento legal para su inscripción;
+
+g) Cubrir la totalidad de los adeudos fiscales, derechos y demás contribuciones que, en su caso, recaigan sobre la unidad vehicular, así como el derecho por la expedición del Certificado de posesión vehicular; y
+
+h) Aportar toda la documentación relacionada con la unidad vehicular como tarjeta de circulación, pagos, escritos de traslado y demás documentos con los que cuente.
+
+III. Tratándose de vehículos que se encuentren registrados en años anteriores al 2020, en el Registro Estatal de Vehículos de la Secretaría de Administración y Finanzas o no se encuentran inscritos en el referido registro, pero el solicitante ha ejercido la posesión de la unidad vehicular de manera pacífica, continua, pública y de buena fe por un periodo mayor a un año, solo procederá cuando el vehículo tenga una antigüedad mayor de diez años, considerando su año modelo y cumpliendo los siguientes requisitos:
+
+a) Someter el vehículo a inspección física y verificación por parte de la Guardia Estatal de Caminos o de la autoridad competente, a efecto de corroborar la autenticidad de sus medios de identificación, sus condiciones físicas y su situación jurídica;
+
+b) El solicitante deberá comparecer personalmente y acreditar su identidad con licencia de conducir vigente expedida por el Estado de Tabasco y su credencial para votar expedida por el Instituto Nacional Electoral. En el caso de extranjeros residentes en Tabasco, deberán presentar la tarjeta de residencia emitida por el Instituto Nacional de Migración;
+
+c) En caso de personas jurídico colectivas, deberá acreditar contar con poder para actos de dominio y su identidad con licencia de conducir vigente expedida por el Estado de Tabasco;
+
+d) Comparecer acompañado de dos testigos vecinos del domicilio o de la misma colonia del solicitante, quienes deberán acreditar una residencia mínima de dos años mediante comprobantes de domicilio, consistente en recibo de energía eléctrica, agua potable, telefonía fija, impuesto predial o documento equivalente, así como identificarse con credencial para votar expedida por el Instituto Nacional Electoral vigente y manifestar bajo protesta de decir verdad, apercibidos de las responsabilidades administrativas, civiles y penales en que incurran por proporcionar información falsa, que saben y les consta, que el solicitante ha tenido la posesión de la unidad vehicular de manera pacífica, continua, pública y de buena fe por un periodo mayor a un año;
+
+e) El solicitante deberá suscribir, bajo protesta de decir verdad, una manifestación en la que exponga detalladamente las circunstancias del extravío, destrucción o imposibilidad de exhibir la documentación original que ampara la propiedad del vehículo, adjuntando el acta que se levante ante la Fiscalía General del Estado de Tabasco o autoridad homóloga;
+
+f) Acreditar su domicilio en el Estado mediante comprobante con una antigüedad no mayor de tres meses;
+
+g) Cubrir la totalidad de los adeudos fiscales, derechos y demás contribuciones que, en su caso, recaigan sobre la unidad vehicular, así como el derecho por la expedición del Certificado de posesión vehicular;
+
+h) Obtener resultado favorable de la consulta realizada por la Secretaría en el Registro Estatal de Vehículos, Plataforma México y demás registros oficiales disponibles, para verificar que la unidad no cuente con reporte de robo, aseguramiento, alteración en sus medios de identificación o cualquier impedimento legal para su inscripción; y
+
+i) Aportar toda la documentación relacionada con la unidad vehicular como placas, tarjeta de circulación, pagos, escritos de traslado y demás documentos con los que cuente.
+
+En todos los casos la Secretaría publicará un aviso en sus estrados electrónicos por un plazo de quince días hábiles, a efecto de que cualquier persona que considere tener mejor derecho sobre el vehículo pueda manifestar su inconformidad con la emisión de dicho certificado, ya que el mismo es únicamente para efectos del Registro Estatal de Vehículos.
+
+Para los efectos del presente artículo, la expedición del Certificado de posesión vehicular no constituye título traslativo de dominio ni convalida actos jurídicos nulos o inexistentes.
+
+Cuando con posterioridad se acredite que el Certificado fue obtenido con documentación falsa, declaraciones inexactas o mediante cualquier acto contrario a la ley, la Secretaría de Administración y Finanzas revocará el registro y dejará sin efectos el Certificado expedido, sin perjuicio de las responsabilidades administrativas, civiles y penales a que haya lugar.
 
 ###### Artículo 83.
 
@@ -2842,13 +3652,13 @@ Tratándose de periodo de canje general de placas de circulación, los derechos 
 
 Tratándose de refrendo anual de placa de circulación, los derechos a los que se refieren los artículos 85, fracción IV y 86, fracción IV, de esta Ley deberán pagarse a más tardar el último día del mes de abril de cada año para que se realice el refrendo.
 
+*Reformado P.O. 7753 Spto. C 24-Dic-2016*
+
 ###### Artículo 84.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 24 DE DICIEMBRE DE 2016*
+Para efectos de la presente sección el vehiculo se clasificará conforme a lo siguiente:
 
-Para efectos de la presente sección el vehículo se clasificará conforme a lo siguiente:
-
-I. Vehículo: Aparato con motor que se desplaza o mueve sobre el suelo y sirve para transportar cosas o personas y que puede incluir sin limitación entre otros: automóvil, camioneta “pick up”, ómnibus, van, camiones, góndolas, volteos, minibuses, microbuses, autobuses integrales, tractores no agrícolas tipo quinta rueda, motocicletas, bicimotos, cuatrimotos, motonetas, motocarro, triciclos automotores, equipo especial móvil de la industria del comercio; cualquiera que sea su diseño, modelo, tipo, precio, dimensión, compartimentos, ejes, marca, origen o uso;
+I. Vehículo: Aparato con motor que se desplaza o mueve sobre el suelo y sirve para transportar cosas o personas y que puede incluir sin limitación entre otros: automóvil, camioneta “pick up”, ómnibus, van, camiones, góndolas, volteos, minibuses, microbuses, autobuses integrales, tractores no agrícolas tipo quinta rueda, motocicletas, bicimotos, cuatrimotos, motonetas, motocarro, triciclos automotores, equipo especial móvil de la industria del comercio; cualquiera que sea su diseño, modelo, tipo, precio, dimensión, compartimentos, ejes, marca, origen o uso;
 
 II. Vehículo terrestre: el que se desplaza o mueve sobre el suelo;
 
@@ -2860,13 +3670,13 @@ V. Vehículos terrestres destinados al transporte de más de 9 pasajeros o para 
 
 VI. Vehículo nuevo:
 
+*Adicionado P.O. 7753 Spto. C 24-Dic-2016*
+
+Cuando en la presente sección se refiere a vehiculo, ésta se entenderá hecha a todas las clasificaciones mencionadas en el presente artículo.
+
 a) El que se enajena por primera vez al consumidor por el fabricante, ensamblador, distribuidor o comerciantes en el ramo de vehículos; y
 
 b) El importado definitivamente al país, que corresponda al año modelo en que se efectúe la importación.
-
-*ADICIONADO, P.O. 24 DE DICIEMBRE DE 2016*
-
-Cuando en la presente sección se refiera a vehículo, ésta se entenderá hecha a todas las clasificaciones mencionadas en el presente artículo.
 
 ###### Artículo 85.
 
@@ -2874,45 +3684,59 @@ Por los servicios relacionados con vehículos particulares, se causarán y pagar
 
 I. Por registro, emisión de tarjeta de circulación, calcomanía y otorgamiento de juego de placas:
 
-*REFORMADO, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 a) Vehículos. 15.0 UMA
 
-*REFORMADO, P.O. 24 DE DICIEMBRE DE 2025*
+*Reformado P.O. 8692 “D” de fecha 24-Dic-2025*
+
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 b) Motocicletas, motocarro de 3 llantas y motonetas. 5.0 UMA
 
-*REFORMADO, P.O. 21 DE DICIEMBRE DE 2021*
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 c) Motocarros de 4 llantas y vehículos recreativos todo terreno. 9.0 UMA
 
-*ADICIONADO, P.O. 20 DE DICIEMBRE DE 2023*
+*Adicionado P.O. 8482 “J” de fecha 20-Dic-2023*
 
 d) Remolque:
 
-(a) Con capacidad de carga de hasta 1,000 Kg. 5.0 UMA
+a) Con capacidad de carga de hasta 1,000 Kg. 5.0 UMA
 
-(b) Con capacidad de carga de 1,001 a 5,000 Kg. 6.5 UMA
+b) Con capacidad de carga de 1,001 a 5,000 Kg. 6.5 UMA
 
-(c) Con capacidad de carga de 5,001 a 10,000 Kg. 7.5 UMA
+c) Con capacidad de carga de 5,001 a 10,000 Kg. 7.5 UMA
 
-(d) Con capacidad de carga de 10,001 Kg, en adelante. 9.5 UMA
+d) Con capacidad de carga de 10,001 Kg, en adelante 9.5 UMA
 
 II. Por reposición de juegos de placas, calcomanía y emisión de tarjeta de circulación:
 
-*REFORMADO, P.O. 24 DE DICIEMBRE DE 2025*
+*Reformado P.O. 8692 “D” de fecha 24-Dic-2025*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 a) Vehículos. 15.0 UMA
 
-*REFORMADO, P.O. 24 DE DICIEMBRE DE 2025*
+*Reformado P.O. 8692 “D” de fecha 24-Dic-2025*
+
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 b) Motocicletas, motocarro de 3 llantas y motonetas. 5.0 UMA
 
-*REFORMADO, P.O. 21 DE DICIEMBRE DE 2021*
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 c) Motocarro de 4 llantas y vehículos recreativos todo terreno. 6.0 UMA
 
-*ADICIONADO, P.O. 20 DE DICIEMBRE DE 2023*
+*Adicionado P.O. 8482 “J” de fecha 20-Dic-2023*
 
 d) Remolque:
 
@@ -2922,27 +3746,37 @@ d) Remolque:
 
 (c) Con capacidad de carga de 5,001 a 10,000 Kg. 5.0 UMA
 
-(d) Con capacidad de carga de 10,001 Kg, en adelante. 6.0 UMA
+(d) Con capacidade de carga de 10,001 Kg, en adelante 6.0 UMA
 
-*REFORMADA, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 III. Por la modificación, reexpedición de tarjeta de circulación o recibo de pago de contribuciones vehiculares. 5.0 UMA
 
-IV. Por el refrendo anual de placa de circulación, tarjeta de circulación y calcomanía para:
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
 
-*REFORMADO, P.O. 5 DE JULIO DE 2017*
+IV. Por el refrendo anual de placa de circulación, de la tarjeta de circulación y de la calcomanía para:
 
-a) Vehículos. 10.0 UMA
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
 
-*REFORMADO, P.O. 24 DE DICIEMBRE DE 2025*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
+
+a) Vehículos. 15.0 UMA
+
+*Reformado P.O. 8692 “D” de fecha 24-Dic-2025*
+
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 b) Motocicletas, motocarro de 3 llantas y motonetas. 5.0 UMA
 
-*REFORMADO, P.O. 21 DE DICIEMBRE DE 2021*
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 c) Motocarro de 4 llantas y vehículos recreativos todo terreno. 6.0 UMA
 
-*ADICIONADO, P.O. 20 DE DICIEMBRE DE 2023*
+*Adicionado P.O. 8482 “J” de fecha 20-Dic-2023*
 
 d) Remolque:
 
@@ -2950,289 +3784,397 @@ d) Remolque:
 
 (b) Con capacidad de carga de 1,001 a 5,000 Kg. 4.5 UMA
 
-(c) Con capacidad de carga de 5,001 a 10,000 Kg- 5.5 UMA
+(c) Con capacidad de carga de 5,001 A 10,000 Kg. 5.5 UMA
 
-(d) Con capacidad de carga de 10,001 Kg, en adelante. 6.5 UMA
+(d) Con capacidad de carga de 10,001 Kg, en adelante. 6.0 UMA
 
 V. Por canje de placas y emisión de documentos que amparen a la unidad para que circule legalmente en la vía pública:
 
-*REFORMADO, P.O. 24 DE DICIEMBRE DE 2025*
+*Reformado P.O. 8692 “D” de fecha 24-Dic-2025*
 
-a) Vehículos 15.0 UMA
+*Reformada P.O. 8065 “C” de fecha 21-Dic-2019*
 
-*REFORMADO, P.O. 24 DE DICIEMBRE DE 2025*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
+
+a) Vehículos. 15.0 UMA
+
+*Reformado P.O. 8692 “D” de fecha 24-Dic-2025*
+
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 b) Motocicletas, motocarro de 3 llantas y motonetas. 5.0 UMA
 
-*REFORMADO, P.O. 21 DE DICIEMBRE DE 2021*
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 c) Motocarro de 4 llantas y vehículos recreativos todo terreno. 6.0 UMA
 
-*ADICIONADO, P.O. 20 DE DICIEMBRE DE 2023*
+*Adicionado P.O. 8482 “J” de fecha 20-Dic-2023*
 
 d) Remolque:
 
-(a) Con capacidad de carga de hasta 1,000 Kg. 3.0 UMA
+(a) Con capacidad de carga de hasta 1,000 Kg 3.0 UMA
 
 (b) Con capacidad de carga de 1,001 a 5,000 Kg. 4.0 UMA
 
 (c) Con capacidad de carga de 5,001 a 10,000 Kg. 5.0 UMA
 
-(d) Con capacidad de carga de 10,001 Kg, en adelante. 6.0 UMA
+(d) Con capacidad de carga de 10,001 Kg, en adelante 6.0 UMA
 
 VI. Por baja de vehículos de servicio particular por:
 
-*REFORMADO, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 a) Destrucción de Vehículo. 5.0 UMA
 
-*REFORMADO, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 b) Cambio de propietario. 5.0 UMA
 
-*REFORMADO, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 c) Cambio de estado o municipio. 5.0 UMA
 
-*REFORMADO, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 d) Robo de Vehículo. 5.0 UMA
 
-*REFORMADO, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 e) Extravío de placas. 5.0 UMA
 
-*REFORMADO, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 f) Robo de placas. 5.0 UMA
 
-*REFORMADO, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 g) Cambio de servicio. 5.0 UMA
 
-*REFORMADO, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 h) Deterioro de placas. 5.0 UMA
 
-*REFORMADO, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 i) Devolución de unidad. 5.0 UMA
 
-*REFORMADO, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 j) Pérdida total. 5.0 UMA
 
-*REFORMADO, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 k) Cambio de motor o chasis. 3.0 UMA
 
-*ADICIONADO, P.O. 24 DE DICIEMBRE DE 2016*
+*Reformado P.O. 7753 Spto. C 24-Dic-2016*
 
-l) Suspensión de obligaciones vehiculares en el Registro Estatal de Vehículos. 5.0 UMA
+l) Suspensión de obligaciones vehiculares en el Registro Estatal de Vehiculos. 5.0 UMA
 
-*ADICIONADO, P.O. 21 DE DICIEMBRE DE 2021*
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Adicionado P.O. 7753 Spto. C 24-Dic-2016*
 
 m) Deterioro natural. 5.0 UMA
 
-*REFORMADO, P.O. 24 DE DICIEMBRE DE 2016*
+*Adicionada P.O. Extraordinario 232 de fecha 21-Dic-2021*
 
 n) Otros. 5.0 UMA
 
-*ADICIONADO, P.O. 24 DE DICIEMBRE DE 2025*
+*Adicionado P.O. 8692 “D” de fecha 24-Dic-2025*
 
 No se cobrarán las bajas previstas en los incisos e), f) y h), cuando se cubra el derecho previsto en la fracción II de este artículo.
 
-*ADICIONADA, P.O. 21 DE DICIEMBRE DE 2019*
+*Adicionada P.O. 8065 “C” de fecha 21-Dic-2019*
 
-VII. Por el registro y emisión de la constancia de verificación de documentos que acrediten la legal estancia en el país de vehículos de procedencia extranjera, la cual tendrá una vigencia de 30 días hábiles a partir de la fecha de expedición, por los servicios mencionados en las fracciones: I, II, III, IV,
+VII. Por el registro y emisión de la constancia de verificación de documentos que acrediten la legal estancia en el país de vehículos de procedencia extranjera, la cual tendrá una vigencia de 30 días hábiles a partir de la fecha de expedición, por los servicios mencionados en las fracciones: I, II, III, IV, V y VI de este artículo 4.0 UMA
 
-V y VI de este artículo. 4.0 UMA
-
-*ADICIONADA, P.O. 21 DE DICIEMBRE DE 2019*
+*Adicionada P.O. 8065 “C” de fecha 21-Dic-2019*
 
 VIII. Por la gestión del trámite de certificación de documento que acredite la legal estancia en el país de vehículos de procedencia extranjera, por los motivos de extravío, destrucción, robo y deterioro. 15.0 UMA
 
-*ADICIONADA, P.O. 24 DE DICIEMBRE DE 2025*
+*Adicionado P.O. 8692 “D” de fecha 24-Dic-2025*
 
 IX. Por la autorización de una prórroga de treinta días hábiles para la entrega de las placas anteriores, una vez que el contribuyente haya recibido las nuevas placas con motivo del pago del derecho previsto en la fracción V de este artículo, siempre que el titular del vehículo se encuentre registrado en el Tabasco-Buzón Fiscal. 5.0 UMA
 
-Transcurrido dicho plazo sin que el interesado entregue las placas anteriores, éste será acreedor a la sanción correspondiente, de conformidad con lo dispuesto por el
+*Adicionado P.O. 8793 de fecha 12-Dic-2026*
 
-Código Fiscal del Estado de Tabasco.
+X. Por la expedición del Certificado de posesión vehicular que se establece en el artículo 82-C:
+
+a) Vehículos. 25.0 UMA
+
+b) Motocicletas, motocarros, remolques. 10.0 UMA
+
+El pago del derecho previsto en esta fracción, será independiente de las contribuciones, aprovechamientos, accesorios, derechos registrales, placas, tarjeta de circulación o cualquier otro concepto que deba cubrirse conforme a las disposiciones fiscales aplicables.
+
+Transcurrido dicho plazo sin que el interesado entregue las placas anteriores, éste será acreedor a la sanción correspondiente, de conformidad con lo dispuesto por el Código Fiscal del Estado de Tabasco.
 
 ###### Artículo 86.
 
 De los servicios relacionados con el transporte público se causarán y pagarán los derechos siguientes:
 
-*REFORMADA [N. DE E. CON SUS INCISOS], P.O. 21 DE DICIEMBRE DE 2021*
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
 
 I. Por registro, emisión de tarjeta de circulación, calcomanía y otorgamiento de juego de placas.
 
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
+
 a) Vehículos. 15.0 UMA
 
-*REFORMADO, P.O. 24 DE DICIEMBRE DE 2025*
+*Reformado P.O. 8692 “D” de fecha 24-Dic-2025*
+
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 b) Motocarro de 3 llantas. 5.0 UMA
+
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 c) Motocarro de 4 llantas y vehículos recreativos todo terreno. 9.0 UMA
 
-d) (DEROGADO, P.O. 20 DE DICIEMBRE DE 2023)
+*Derogado P.O. 8482 “J” de fecha 20-Dic-2023*
 
-e) Equipo especial móvil de la industria del comercio. 15.0 UMA
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
 
-*REFORMADA [N. DE E. CON SUS INCISOS], P.O. 21 DE DICIEMBRE DE 2021*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
+
+d) Derogado
+
+*Adicionada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+e) Equipo especial móvil de la indústria del comercio. 15.0 UMA
+
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
 
 II. Por reposición de juego de placas, calcomanía y emisión de tarjeta de circulación.
 
-*REFORMADO, P.O. 24 DE DICIEMBRE DE 2025*
+*Reformado P.O. 8692 “D” de fecha 24-Dic-2025*
+
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 a) Vehículos. 15.0 UMA
 
-*REFORMADO, P.O. 24 DE DICIEMBRE DE 2025*
+*Reformado P.O. 8692 “D” de fecha 24-Dic-2025*
+
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 b) Motocarro de 3 llantas. 5.0 UMA
 
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
+
 c) Motocarro de 4 llantas y vehículos recreativos todo terreno. 6.0 UMA
 
-d) (DEROGADO, P.O. 20 DE DICIEMBRE DE 2023)
+*Derogado P.O. 8482 “J” de fecha 20-Dic-2023*
 
-e) Equipo especial móvil de la industria del comercio. 15.00 UMA
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
+
+d) Se deroga.
+
+e) Equipo especial móvil de la indústria del comercio. 15.0 UMA
 
 III. Por la modificación y reexpedición de tarjeta de circulación por:
 
-*REFORMADO, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 a) Cambio de ruta. 5.0 UMA
 
-*REFORMADO, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 b) Cambio de jurisdicción. 5.0 UMA
 
-*REFORMADO, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 c) Ampliación de ruta. 5.0 UMA
 
-*REFORMADO, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 d) Nueva Ruta. 5.0 UMA
 
-*REFORMADO, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 e) Reubicación de Terminal. 5.0 UMA
 
-*REFORMADO, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 f) Cambio de Cromática. 5.0 UMA
 
-*REFORMADO, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 g) Cambio de Modalidad de Transporte Público. 5.0 UMA
 
-*REFORMADO, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 h) Reubicación de base de inicio y cierre de ruta. 5.0 UMA
 
-*REFORMADO, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 i) Cambio de nombre o razón social. 5.0 UMA
 
-*REFORMADO, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 j) Fusión de Rutas. 5.0 UMA
 
-*REFORMADO, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
-k) Enrolamiento interno de vehículos 5.0 UMA
+k) Enrolamiento interno de vehículos . 5.0 UMA
 
-*REFORMADO, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 l) Modificación de Itinerario. 5.0 UMA
 
-*REFORMADO, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 m) Modificación de horario. 5.0 UMA
 
-*REFORMADO, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 n) Otros. 5.0 UMA
 
-*REFORMADA [N. DE E. CON SUS INCISOS], P.O. 21 DE DICIEMBRE DE 2021*
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
 
-IV. Por el refrendo anual de placa de circulación, tarjeta de circulación y calcomanía para vehículos de servicio público:
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
 
-a) Vehículo. 10.0 UMA
+IV. Por el refrendo anual de placa de circulación, de la tarjeta de circulación y de la calcomanía para vehículos de servicio público:
 
-*REFORMADO, P.O. 24 DE DICIEMBRE DE 2025*
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
+
+a) Vehículo. 15.0 UMA
+
+*Reformado P.O. 8692 “D” de fecha 24-Dic-2025*
+
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 b) Motocarro de 3 llantas. 5.0 UMA
+
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 c) Motocarro de 4 llantas y vehículos recreativos todo terreno. 6.0 UMA
 
-d) (DEROGADO, P.O. 20 DE DICIEMBRE DE 2023)
+*Derogado P.O. 8482 “J” de fecha 20-Dic-2023*
+
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
+
+d) Se deroga.
 
 e) Equipo especial móvil de la industria del comercio. 15.0 UMA
 
-*REFORMADA [N. DE E. CON SUS INCISOS], P.O. 21 DE DICIEMBRE DE 2021*
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
 
 V. Por canje de placas y emisión de documentos que amparen a la unidad para que circule legalmente en la vía pública:
 
-*REFORMADO, P.O. 24 DE DICIEMBRE DE 2025*
+*Reformado P.O. 8692 “D” de fecha 24-Dic-2025*
+
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Reformada P.O. 8065 “C” de fecha 21-Dic-2019*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 a) Vehículos. 15.0 UMA
 
-*REFORMADO, P.O. 24 DE DICIEMBRE DE 2025*
+*Reformado P.O. 8692 “D” de fecha 24-Dic-2025*
+
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 b) Motocarro de 3 llantas. 5.0 UMA
 
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
+
 c) Motocarro de 4 llantas y vehículos recreativos todo terreno. 8.0 UMA
 
-d) (DEROGADO, P.O. 20 DE DICIEMBRE DE 2023)
+*Derogado P.O. 8482 “J” de fecha 20-Dic-2023*
+
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
+
+d) Se deroga.
+
+*Adicionada P.O. Extraordinario 232 de fecha 21-Dic-2021*
 
 e) Equipo especial móvil de la industria del comercio. 5.0 UMA
 
 VI. Por baja de vehículos de servicio público:
 
-*REFORMADO, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 a) Sustitución de unidad. 5.0 UMA
 
-*REFORMADO, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 b) Cambio de servicio. 5.0 UMA
 
-*REFORMADO, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 c) Extravío o robo de placas. 5.0 UMA
 
-*REFORMADO, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 d) Robo de vehículo o pérdida total por siniestro. 5.0 UMA
 
-*REFORMADO, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 e) Devolución de unidad. 5.0 UMA
 
-*REFORMADO, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 f) Cambio de propietario por sucesión de derechos o cesión de derechos. 5.0 UMA
 
-*REFORMADO, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 g) Deterioro de placas. 5.0 UMA
 
-*REFORMADO, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 h) Cambio de motor o chasis. 5.0 UMA
 
-*REFORMADO, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 i) Motocarro. 5.0 UMA
 
-*REFORMADO, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 j) Otros. 5.0 UMA
 
-*ADICIONADO, P.O. 24 DE DICIEMBRE DE 2025*
+*Adicionado P.O. 8793 de fecha 12-Dic-2026*
+
+VII. Por la expedición del Certificado de posesión vehicular que se establece en el artículo 82-C:
+
+a) Vehículos. 25.0 UMA
+
+b) Motocicletas, motocarros, remolques. 10.0 UMA
+
+El pago del derecho previsto en esta fracción, será independiente de las contribuciones, aprovechamientos, accesorios, derechos registrales, placas, tarjeta de circulación o cualquier otro concepto que deba cubrirse conforme a las disposiciones fiscales aplicables.
+
+*Adicionado P.O. 8692 “D” de fecha 24-Dic-2025*
 
 No se cobrarán las bajas previstas en los incisos c) y g), cuando se cubra el derecho previsto en la fracción II de este artículo.
 
@@ -3240,11 +4182,13 @@ No se cobrarán las bajas previstas en los incisos c) y g), cuando se cubra el d
 
 Por los servicios relacionados con vehículos nuevos no enajenados se causarán y pagarán los derechos siguientes:
 
-*REFORMADA [N. DE E. CON SUS INCISOS], P.O. 21 DE DICIEMBRE DE 2021*
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
 
-I. Por la emisión inicial de placas de demostración, canje, reposición, refrendo anual (sic) tarjeta de circulación y calcomanía y baja de automóviles, camiones, camionetas, motocicletas, remolques, y otros, conforme siguiente:
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
-a) Emisión inicial. 20.00 UMA
+I. Por la emisión inicial de placas de demostración, canje, reposición, refrendo anual tarjeta de circulación y calcomanía y baja de automóviles, camiones, camionetas, motocicletas, remolques, y otros, conforme lo siguiente:
+
+a) Emisión inicial 20.00 UMA
 
 b) Canje. 20.00 UMA
 
@@ -3254,79 +4198,141 @@ d) Refrendo anual, tarjeta de circulación y calcomanía. 10.00 UMA
 
 e) Baja. 10.00 UMA
 
-*REFORMADA, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 II. Por el uso anual del sistema informático para la expedición de permisos para vehículos en traslado. 100.0 UMA
 
-##### Sección QUINTA · CUMPLIMIENTO DE OBLIGACIONES FISCALES
+*Adicionada P.O. Extraordinario 196 de fecha 18-Dic-2020*
+
+*Derogado P.O. 7753 Spto. C 24-Dic-2016*
+
+##### SECCIÓN QUINTA · CUMPLIMIENTO DE OBLIGACIONES FISCALES
+
+*Reformada P.O. 8586 “L” de fecha 18-Dic-2024*
+
+*Reformada P.O. Extraordinario 196 de fecha 18-Dic-2020*
+
+*Derogado P.O. 7753 Spto. C 24-Dic-2016*
 
 ###### Artículo 88.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 18 DE DICIEMBRE DE 2024*
-
 Por los servicios prestados por la Secretaría de Administración y Finanzas, relacionados con la emisión de la constancia de cumplimiento de obligaciones fiscales, se causarán y pagarán los derechos siguientes:
 
-*REFORMADA, P.O. 21 DE DICIEMBRE DE 2021*
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
 
 I. Por la expedición de la constancia de cumplimiento de obligaciones. 5.00 UMA
 
-##### Sección SEXTA · USO DE BIENES DE DOMINIO PÚBLICO
+*Adicionada P.O. 8586 “L” de fecha 18-Dic-2024*
+
+##### SECCIÓN SEXTA · USO DE BIENES DE DOMINIO PÚBLICO
+
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
+
+*Adicionada P.O. 8586 “L” de fecha 18-Dic-2024*
 
 ###### Artículo 88 Bis.
 
-*ADICIONADO, P.O. 18 DE DICIEMBRE DE 2024*
-
 Por los servicios prestados por la Secretaría de Administración y Finanzas, relacionados con el uso diario de los bienes de dominio público del Estado, se causarán y pagarán los derechos siguientes:
 
-I. Gran Salón del Centro de Convenciones. 1191.68 UMA
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
 
-II. Salón Framboyanes del Centro de Convenciones. 878.73 UMA
+I. Gran Salón del Centro de Convenciones. 1,549.18 UMA
 
-III. Salón Tulipanes del Centro de Convenciones. 507.47 UMA
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
 
-IV. Salón Bugambilias del Centro de Convenciones. 292.91 UMA
+II. Salón Framboyanes del Centro de Convenciones. 1,142.35 UMA
 
-V. Salón Girasoles del Centro de Convenciones. 292.91 UMA
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
 
-VI. Salón Gardenias del Centro de Convenciones. 292.91 UMA
+III. Salón Tulipanes del Centro de Convenciones. 659.71 UMA
 
-VII. Nave I, II y III del Parque Tabasco Dora María, por cada una. 585.82 UMA
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
 
-VIII. Teatro al Aire Libre del Parque Tabasco Dora María. 439.37 UMA
+IV. Salón Bugambilias del Centro de Convenciones. 380.78 UMA
 
-IX. Palenque de Gallos del Parque Tabasco Dora María. 732.28 UMA
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
 
-X. Estacionamiento I, II y III del Parque Tabasco Dora
+V. Salón Girasoles del Centro de Convenciones. 380.78 UMA
 
-María, por cada uno. 219.68 UMA
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
 
-XI. (DEROGADA, P.O. 24 DE DICIEMBRE DE 2025)
+VI. Salón Gardenias del Centro de Convenciones. 380.78 UMA
 
-XII. Zona Rodeo del Parque Tabasco Dora María. 219.68 UMA
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
 
-XIII. Bailódromo del Parque Tabasco Dora María. 219.68 UMA
+VII. Nave I, II y III del Parque Tabasco Dora María, por cada una. 761.57 UMA
 
-XIV. Cualquier espacio interior con medidas de 9 metros 10.00 UMA cuadrados dentro del Parque Tabasco Dora María distinto a los arriba señalados.
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
 
-XV. Por día adicional utilizado para montar o desmontar en 146.45 UMA alguno de los inmuebles señalados en las fracciones anteriores.
+VIII. Teatro al Aire Libre del Parque Tabasco Dora María. 571.18 UMA
 
-XVI. Los estacionamientos I, II y III del Parque 0.46 UMA
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
 
-Tabasco Dora María, por vehículo, cuando no se actualice el supuesto de la fracción X del presente artículo.
+IX. Palenque de Gallos del Parque Tabasco Dora María. 951.96 UMA
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 11 DE ABRIL DE 2026*
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
 
-XVII. Por el uso del estacionamiento de Plaza de Armas al público en general por vehículo, cuando se actualicen los siguientes supuestos:
+X. Estacionamiento I, II y III del Parque Tabasco Dora María, por cada uno. 285.58 UMA
 
-*REFORMADO, P.O. 11 DE ABRIL DE 2026*
+*Adicionado P.O. 8793 de fecha 12-Dic-2026*
 
-a) Por pensión mensual. 7.93 UMA
+*Derogado P.O. 8692 “D” de fecha 24-Dic-2025*
+
+XI. Zona Rodeo del Parque Tabasco Dora María. 285.58 UMA
+
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
+
+XII. Bailódromo del Parque Tabasco Dora María. 285.58 UMA
+
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
+
+XIII. Cualquier espacio interior con medidas de 9 metros cuadrados dentro del Parque Tabasco Dora María distinto a los arriba señalados. 13.00 UMA
+
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
+
+XIV. Por día adicional utilizado para montar o desmontar en alguno de los inmuebles señalados en las fracciones anteriores. 190.39 UMA
+
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
+
+XV. Los estacionamientos I, II y III del Parque Tabasco Dora María, por vehículo, cuando no se actualice el supuesto de la fracción X del presente artículo. 0.60 UMA
+
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
+
+XVI. Por el uso del estacionamiento de Plaza de Armas al público en general por vehículo, cuando se actualicen los siguientes supuestos:
+
+a) Por pension mensual. 7.93 UMA
 
 b) Por 24 horas. 3.12 UMA
 
-c) Por hora o fracción. 0.13 UMA
+c) Por hora o fracción 0.13 UMA
 
-Para el caso de los derechos contemplados en las fracciones I a la XV del presente artículo, se sujetará a lo siguiente:
+*Adicionado P.O. 8793 de fecha 12-Dic-2026*
+
+XVII. Plaza de Armas. 285.58 UMA
+
+*Adicionado P.O. 8793 de fecha 12-Dic-2026*
+
+XVIII. Plaza Bicentenario. 285.58 UMA
+
+*Adicionado P.O. 8793 de fecha 12-Dic-2026*
+
+XIX. Uso de espacios en Plaza de Armas ambulante. 1.67 UMA
+
+*Adicionado P.O. 8793 de fecha 12-Dic-2026*
+
+XX. Uso de espacio en Plaza de Armas semifijo. 3.33 UMA
+
+*Adicionado P.O. 8793 de fecha 12-Dic-2026*
+
+XXI. Uso de espacio em Plaza de Armas fijo. 10.00 UMA
+
+*Adicionado P.O. 8793 de fecha 12-Dic-2026*
+
+XXII. Por el uso mensual de cualquier espacio interior com medidas de 9 metros cuadrados dentro Plaza de Armas o Plaza Bicentenario. 8.0 UMA
+
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
+
+Para el caso de los derechos contemplados en las fracciones I a la XIV, XVII, XVIII y XXII del presente artículo, se sujetará a lo siguiente:
 
 a) El contribuyente adquirente del servicio deberá garantizar, con un 40 por ciento del monto del derecho que corresponda, el buen uso y cuidado de los bienes proporcionados. Dicha garantía se efectuará a través de un depósito de dinero ante la Secretaría;
 
@@ -3336,49 +4342,45 @@ c) La verificación referida se practicará en presencia del contribuyente y deb
 
 d) Para el caso en que existan daños, deterioros o detrimentos distintos a los causados por el paso del tiempo, la garantía se hará efectiva hasta por el monto que derive de los mismos, en caso de ser insuficiente para repararlos, la diferencia estará a cargo del contribuyente; cuando en la verificación se constate que no existen daños, deterioros o detrimentos distintos a los causados por el paso del tiempo, la Secretaría devolverá la garantía previa solicitud del contribuyente de conformidad con el Código Fiscal del Estado, a la que además deberá anexar la constancia de verificación.
 
-La Secretaría podrá exentar o en su caso reducir el pago de los derechos establecidos en el presente artículo, a los Poderes del Estado, sus dependencias, órganos administrativos desconcentrados y organismos descentralizados, así como a los órganos dotados de autonomía constitucional, siempre que utilicen los bienes de dominio público a que se refiere el presente artículo, para el desarrollo o promoción de actividades relacionadas con el ejercicio de sus atribuciones y no se releve de la obligación a un particular.
+La Secretaría podrá exentar o en su caso reducir el pago de los derechos establecidos en el presente artículo, a los Poderes del Estado, sus dependencias, órganos administrativos desconcentrados y organismos descentralizados, así́ como a los órganos dotados de autonomía constitucional, siempre que utilicen los bienes de dominio público a que se refiere el presente artículo, para el desarrollo o promoción de actividades relacionadas con el ejercicio de sus atribuciones y no se releve de la obligación a un particular.
 
 La Secretaría, con motivo de eventos de promoción turística o cultural que emprenda el Gobierno del Estado, podrá exentar o en su caso reducir el pago de los derechos establecidos en el presente artículo.
 
-##### Sección SÉPTIMA · REGISTRO DE PROVEEDORES DE BIENES MUEBLES Y SERVICIOS
+##### SECCIÓN SÉPTIMA · REGISTRO DE PROVEEDORES DE BIENES MUEBLES Y SERVICIOS
+
+*Adicionada P.O. 8586 “L” de fecha 18-Dic-2024*
 
 ###### Artículo 88 Ter.
 
-*ADICIONADO, P.O. 18 DE DICIEMBRE DE 2024*
-
 Por los servicios prestados por la Secretaría de Administración y Finanzas, relacionados con el Registro de Proveedores de Bienes Muebles y Servicios del Estado de Tabasco, se causarán y pagarán los derechos siguientes:
 
-I. Inscripción en el Registro de Proveedores de 12.0 UMA
+I. Inscripción en el Registro de Proveedores de Bienes Muebles y Servicios del Estado de Tabasco. 12.0 UMA
 
-Bienes Muebles y Servicios del Estado de Tabasco.
+II. Revalidación por término de vigencia en el Registro de Proveedores de Bienes Muebles y Servicios del Estado de Tabasco. 12.0 UMA
 
-II. Revalidación por término de vigencia en el Registro de 12.0 UMA
+III. Revalidación por modificación o actualización de datos en el Registro de Proveedores de Bienes Muebles y Servicios del Estado de Tabasco. 6.0 UMA
 
-Proveedores de Bienes Muebles y
+*Adicionado P.O. 8692 “D” de fecha 24-Dic-2025*
 
-Servicios del Estado de Tabasco.
+##### SECCIÓN OCTAVA · REGISTRO ESTATAL DE GESTORES VEHICULARES
 
-III. Revalidación por modificación o actualización de datos 6.0 UMA en el Registro de Proveedores de Bienes Muebles y
-
-Servicios del Estado de Tabasco.
-
-##### Sección OCTAVA · REGISTRO ESTATAL DE GESTORES VEHICULARES
+*Adicionado P.O. 8692 “D” de fecha 24-Dic-2025*
 
 ###### Artículo 88 Quáter.
-
-*ADICIONADO, P.O. 24 DE DICIEMBRE DE 2025*
 
 La Secretaría de Administración y Finanzas establecerá el Registro Estatal de Gestores Vehiculares. Las personas que pretendan realizar trámites vehiculares a nombre de terceros, en los términos previstos en el artículo 20, párrafo quinto, del Código Fiscal del Estado de Tabasco, deberán estar inscritas en el Registro.
 
 Para la operación de dicho Registro, la Secretaría de Administración y Finanzas emitirá los Lineamientos del Registro Estatal de Gestores Vehiculares.
 
-###### Artículo 88 Quinquies.
+*Adicionado P.O. 8692 “D” de fecha 24-Dic-2025*
 
-*ADICIONADO, P.O. 24 DE DICIEMBRE DE 2025*
+###### Artículo 88 Quinquies.
 
 La inscripción al Registro tendrá vigencia sólo durante el ejercicio fiscal en que se tramite, debiendo cumplir con los siguientes requisitos:
 
-a) Cubrir el pago por concepto de inscripción en el registro estatal de gestores vehiculares;
+a) Cubrir el pago por concepto de inscripción en el registro estatal de gestores
+
+vehiculares;
 
 b) Activar el Tabasco Buzón Fiscal;
 
@@ -3392,19 +4394,23 @@ f) Las demás que establezcan los Lineamientos del Registro Estatal de Gestores 
 
 La permanencia en el registro deberá ser renovada al inicio de cada ejercicio fiscal, debiendo cubrir el pago por concepto de refrendo anual en el Registro Estatal de Gestores Vehiculares, previsto en la fracción III del artículo 88 Nonies.
 
-###### Artículo 88 Sexies.
+*Adicionado P.O. 8692 “D” de fecha 24-Dic-2025*
 
-*ADICIONADO, P.O. 24 DE DICIEMBRE DE 2025*
+###### Artículo 88 Sexies.
 
 Serán motivo de suspensión en el Registro Estatal de Gestores Vehiculares las siguientes causales:
 
 a) Cuando se presente documentación apócrifa, alterada, con firmas falsificadas o intenten regularizar vehículos mediante engaños o vicios en los documentos.
 
-b) Cuando se altere el orden público mediante conductas escandalosas, peleas o amenazas en las receptorías de rentas o puntos de cobro de la Secretaría de Administración y Finanzas.
+b) Cuando se altere el orden público mediante conductas escandalosas, peleas o
+
+amenazas en las receptorías de rentas o puntos de cobro de la Secretaría de
+
+Administración y Finanzas.
+
+*Adicionado P.O. 8692 “D” de fecha 24-Dic-2025*
 
 ###### Artículo 88 Septies.
-
-*ADICIONADO, P.O. 24 DE DICIEMBRE DE 2025*
 
 El procedimiento para determinar la suspensión estará regulado en los Lineamientos del Registro Estatal de Gestores Vehiculares, en el cual se deberá observar por lo menos, lo siguiente:
 
@@ -3418,15 +4424,15 @@ c) Transcurrido el plazo señalado para desvirtuar los hechos, la persona titula
 
 La suspensión definitiva impedirá formar parte del Registro Estatal de Gestores Vehiculares de forma permanente.
 
-###### Artículo 88 Octies.
+*Adicionado P.O. 8692 “D” de fecha 24-Dic-2025*
 
-*ADICIONADO, P.O. 24 DE DICIEMBRE DE 2025*
+###### Artículo 88 Octies.
 
 Las resoluciones que emita la autoridad fiscal derivadas del procedimiento previsto en el artículo anterior tendrán carácter de definitivas, por lo que no podrán ser impugnadas por particulares.
 
-###### Artículo 88 Nonies.
+*Adicionado P.O. 8692 “D” de fecha 24-Dic-2025*
 
-*ADICIONADO, P.O. 24 DE DICIEMBRE DE 2025*
+###### Artículo 88 Nonies.
 
 Por los servicios prestados por la Secretaría de Administración y Finanzas, relacionados con el Registro Estatal de Gestores Vehiculares, se causarán y pagarán los derechos siguientes:
 
@@ -3436,33 +4442,73 @@ II. Por modificación o actualización de datos. 5.0 UMA
 
 III. Refrendo anual. 5.0 UMA
 
-#### Capítulo QUINTO · DE LOS SERVICIOS PRESTADOS POR LA SECRETARÍA DE ADMINISTRACIÓN E INNOVACIÓN GUBERNAMENTAL
+*Derogada P.O. 8586 “L” de fecha 18-Dic-2024*
 
-##### Sección PRIMERA · USO DE BIENES DE DOMINIO PÚBLICO
+*Reformada P.O. 8065 “C” de fecha 21-Dic-2019*
+
+#### CAPÍTULO QUINTO · SE DEROGA
+
+*Derogada P.O. 8586 “L” de fecha 18-Dic-2024*
+
+*Reformada P.O. Extraordinario 196 de fecha 18-Dic-2020*
+
+*Reformada P.O. 8065 “C” de fecha 21-Dic-2019*
+
+##### SECCIÓN PRIMERA · SE DEROGA
+
+*Derogada P.O. 8586 “L” de fecha 18-Dic-2024*
+
+*Reformada P.O. 8065 “C” de fecha 21-Dic-2019*
 
 ###### Artículo 89.
 
-(DEROGADO, P.O. 18 DE DICIEMBRE DE 2024)
+Se deroga.
 
-##### Sección SEGUNDA · REGISTRO DE PROVEEDORES DE BIENES MUEBLES Y SERVICIOS
+*Derogada P.O. 8586 “L” de fecha 18-Dic-2024*
+
+*Reformada P.O. Extraordinario 196 de fecha 18-Dic-2020*
+
+*Reformado P.O. 7753 Spto. C 24-Dic-2016*
+
+##### SECCIÓN SEGUNDA · SE DEROGA
+
+*Derogada P.O. 8586 “L” de fecha 18-Dic-2024*
+
+*Adicionado P.O. Extraordinario 196 de fecha 18-Dic-2020*
+
+*Derogada P.O. 8065 “C” de fecha 21-Dic-2019*
 
 ###### Artículo 90.
 
-(DEROGADO, P.O. 18 DE DICIEMBRE DE 2024)
+Se deroga.
 
-#### Capítulo SEXTO · DE LOS SERVICIOS PRESTADOS POR LA SECRETARÍA DE EDUCACIÓN SUS ÓRGANOS DESCONCENTRADOS Y ORGANISMOS DESCENTRALIZADOS
+#### CAPÍTULO SEXTO · DE LOS SERVICIOS PRESTADOS POR LA SECRETARÍA DE EDUCACIÓN SUS ÓRGANOS DESCONCENTRADOS Y ORGANISMOS DESCENTRALIZADOS
 
 ###### Artículo 91.
 
 Por los servicios prestados por la Secretaría de Educación, sus órganos desconcentrados, así como los organismos descentralizados sectorizados a ésta, se causarán y pagarán los derechos conforme al Anexo Primero de la presente Ley.
 
-#### Capítulo SEXTO BIS · DE LOS SERVICIOS PRESTADOS POR LA SECRETARÍA DE MEDIO AMBIENTE Y DESARROLLO SOSTENIBLE Y SU ÓRGANO DESCONCENTRADO
+*Reformada P.O. 8586 “L” de fecha 18-Dic-2024*
 
-##### Sección PRIMERA · PROTECCIÓN AMBIENTAL, CAMBIO CLIMÁTICO Y RECURSOS NATURALES
+*Adicionada P.O. 8065 “C” de fecha 21-Dic-2019*
+
+#### CAPÍTULO SEXTO BIS · DE LOS SERVICIOS PRESTADOS POR LA SECRETARÍA DE MEDIO AMBIENTE Y DE DESARROLLO SOSTENIBLE Y SU ÓRGANO DESCONCENTRADO
+
+*Reformada P.O. 8586 “L” de fecha 18-Dic-2024*
+
+*Reformado P.O. 8380 “H” de fecha 28-Dic-2022*
+
+*Adicionada P.O. 8065 “C” de fecha 21-Dic-2019*
+
+##### SECCIÓN PRIMERA · PROTECCIÓN AMBIENTAL, CAMBIO CLIMÁTICO Y RECURSOS NATURALES
+
+*Reformado P.O. 8692 “D” de fecha 24-Dic-2025*
+
+*Reformada P.O. 8586 “L” de fecha 18-Dic-2024*
+
+*Adicionada P.O. 8065 “C” de fecha 21-Dic-2019*
 
 ###### Artículo 91-A.
-
-*REFORMADO, P.O. 24 DE DICIEMBRE DE 2025*
 
 Por los servicios prestados por la Secretaría de Medio Ambiente y Desarrollo Sostenible, se causarán y pagarán los derechos siguientes:
 
@@ -3486,45 +4532,115 @@ h) Solicitud de exención de procedimiento de evaluación en materia de impacto 
 
 i) Solicitud de autorización para la elaboración de estudios en materia de impacto y riesgo ambiental. 42.0 UMA
 
-j) Solicitud de revisión y análisis del estudio de evaluación de daños ambientales. 155.0 UMA
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
+
+j) Solicitud de revisión y análisis del estudio de evaluación de daños ambientales. 170.5 UMA
 
 II. Derechos por trámites en materia de manejo integral de residuos de manejo especial:
 
 a) Solicitud de registro como generador de residuos de manejo especial. 42.0 UMA
 
-b) Solicitud de verificación del protocolo de pruebas para el tratamiento de residuos de manejo especial. 62.0 UMA
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
 
-c) Solicitud de prórroga de autorización en materia de residuos de manejo especial. 102.0 UMA
+b) Solicitud de verificación del protocolo de pruebas para el tratamiento de residuos de manejo especial. 68.2 UMA
 
-d) Solicitud de modificación de autorización en materia de residuos de manejo especial. 102.0 UMA
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
+
+c) Renovación de la vigencia de autorizaciones de residuos de manejo especial, adicionalmente, por las unidades destinadas a la prestación del servicio autorizado, se cubrirán los derechos conforme a lo siguiente:
+
+(a) De 6 a 10 unidades. 10.0 UMA
+
+(b) De 11 a 20 unidades. 20.0 UMA
+
+(c) De 21 a 30 unidades. 30.0 UMA
+
+(d) De 31 a 40 unidades. 40.0 UMA
+
+(e) De 41 a 50 unidades. 60.0 UMA
+
+(f) De 51 a 100 unidades. 100.0 UMA
+
+(g) De 101 a 200 uniaddes. 150.0 UMA
+
+(h) De 201 a 300 unidades. 200.0 UMA
+
+(i) De 301 a más unidades. 250.0 UMA
+
+Para efectos del presente inciso se entenderá por unidad cualquier vehículo, tractocamión, remolque, plataforma, caja, tanque, góndola, contenedor o equipo auxiliar utilizado para la prestación del servicio autorizado
+
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
+
+d) Modificación de autorización en materia de residuos de manejo especial, cuando la modificación consista en la inclusión de vehículos o unidades adicionales destinadas a la recolección y transporte de residuos de manejo especial, adicionalmente se cubrirán los derechos conforme a lo siguiente:
+
+(a) De 6 a 10 unidades. 10.0 UMA
+
+(b) De 11 a 20 unidades. 20.0 UMA
+
+(c) De 21 a 30 unidades. 30.0 UMA
+
+(d) De 31 a 40 unidades. 40.0 UMA
+
+(e) De 41 a 50 unidades. 60.0 UMA
+
+(f) De 51 a 100 unidades. 100.0 UMA
+
+(g) De 101 a 200 unidades. 150.0 UMA
+
+(h) De 201 a 300 unidades. 200.0 UMA
+
+(i) De 301 a más unidades. 250.0 UMA
+
+Para efectos del presente inciso, se entenderá por unidad cualquier vehículo, tractocamión, remolque, plataforma, caja, tanque, góndola, contenedor o equipo auxiliar utilizado para la prestación del servicio autorizado
 
 e) Solicitud de autorización de transferencia de derechos y obligaciones derivados de autorizaciones en materia de residuos de manejo especial. 102.0 UMA
 
-f) Solicitud de autorización para la recolección y transporte de residuos de manejo especial. 205.0 UMA
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
 
-g) Solicitud de autorización para el tratamiento de residuos de manejo especial. 152.0 UMA
+Solicitud de autorización para la recolección y transporte de residuos de manejo especial, por las unidades destinadas a la prestación de servicio autorizado, se cubrirán los derechos conforme a lo siguiente:
 
-h) Solicitud de autorización para el acopio de residuos de manejo especial. 102.0 UMA
+(a) De 6 a 10 unidades. 10.0 UMA
 
-i) Solicitud de autorización de ingreso de residuos de manejo especial al Estado de
+(b) De 11 a 20 unidades. 20.0 UMA
 
-Tabasco. 5.0 UMA
+(c) De 21 a 30 unidades. 30.0 UMA
 
-j) Solicitud de autorización para la reutilización de residuos de manejo especial. 102.0 UMA
+(d) De 31 a 40 unidades. 40.0 UMA
 
-k) Solicitud de autorización para el reciclaje de residuos de manejo especial. 102.0 UMA
+(e) De 41 a 50 unidades. 60.0 UMA
 
-l) Solicitud de autorización para la utilización en procesos productivos de residuos de manejo especial. 102.0 UMA
+(f) De 51 a 100 unidades. 100.0 UMA
 
-m) Solicitud de autorización para el almacenamiento de residuos de manejo especial. 170.0 UMA
+(g) De 101 a 200 unidades. 150.0 UMA
 
-n) Solicitud de registro de plan de manejo de residuos de manejo especial. 32.0 UMA
+(h) De 201 a 300 unidades. 200.0 UMA
 
-o) Solicitud de autorización para la disposición final de residuos de manejo especial. 205.0 UMA
+(i) De 301 a más unidades. 250.0 UMA
 
-p) Solicitud de autorización de modificación de registro como generador de residuos de manejo especial. 11.0 UMA
+Para efectos del presente inciso, se entenderá por unidad cualquier vehículo, tractocamión, remolque, plataforma, caja, tanque góndola, contenedor o equipo auxiliar utilizado para la prestación del servicio autorizado.
 
-q) Solicitud de autorización de modificación de plan de manejo de residuos de manejo especial. 11.0 UMA
+f) Solicitud de autorización para el tratamiento de residuos de manejo especial. 152.0 UMA
+
+g) Solicitud de autorización para el acopio de residuos de manejo especial. 102.0 UMA
+
+h) Solicitud de autorización de ingreso de residuos de manejo especial al Estado de Tabasco. 5.0 UMA
+
+i) Solicitud de autorización para la reutilización de residuos de manejo especial. 102.0 UMA
+
+j) Solicitud de autorización para el reciclaje de residuos de manejo especial. 102.0 UMA
+
+k) Solicitud de autorización para la utilización en procesos productivos de residuos de manejo especial. 102.0 UMA
+
+l) Solicitud de autorización para el almacenamiento de residuos de manejo especial. 170.0 UMA
+
+m) Solicitud de registro de plan de manejo de residuos de manejo especial. 32.0 UMA
+
+n) Solicitud de autorización para la disposición final de residuos de manejo especial. 205.0 UMA
+
+o) Solicitud de autorización de modificación de registro como generador de residuos de manejo especial. 11.0 UMA
+
+p) Solicitud de autorización de modificación de plan de manejo de residuos de manejo especial. 11.0 UMA
+
+q) Solicitud por la liberación de residuos de manejo especial provenientes del tratamiento, de competencia estatal, por tonelada, 1.5 UMA
 
 III. Derechos por trámites en materia de prevención y control de la contaminación atmosférica:
 
@@ -3542,37 +4658,29 @@ f) Solicitud de permiso para realizar prácticas contra incendios a cielo abiert
 
 IV. Derechos por actividades dentro de áreas naturales protegidas:
 
-a) Por el otorgamiento o expedición de concesiones para la exploración, explotación o aprovechamiento de recursos en las áreas naturales. 500.0 UMA
+a) Por el otorgamiento o expedición de concesiones para la exploración, explotación o aprovechamiento de recursos en las áreas naturales. 500.0 UMA
 
-b) Por el otorgamiento o expedición de licencias para la exploración, explotación o aprovechamiento de recursos en las áreas naturales protegidas de competencia estatal. 300.0 UMA
+b) Por el otorgamiento o expedición de licencias para la exploración, explotación o aprovechamiento de recursos en las áreas 300.0 UMA naturales protegidas de competencia estatal.
 
-c) Por el otorgamiento o expedición de permisos para la exploración, explotación o aprovechamiento de recursos en las áreas naturales protegidas de competencia estatal. 100.0 UMA
+c) Por el otorgamiento o expedición de permisos para la exploración, explotación o aprovechamiento de recursos en las áreas naturales protegidas de competencia estatal. 100.0 UMA
 
 V. Por los servicios de monitoreo y análisis de una muestra de agua por el laboratorio ambiental. 20.0 UMA
 
-VI. Solicitud de opinión técnica de compatibilidad con el Programa de
-
-Ordenamiento Ecológico Regional del
-
-Estado de Tabasco. 40.0 UMA
+VI. Solicitud de opinión técnica de compatibilidad con el Programa de Ordenamiento Ecológico Regional del Estado de Tabasco. 40.0 UMA
 
 VII. Por expedición de la constancia de reducción de emisiones. 50.0 UMA
 
-VIII. Solicitud de opinión técnica sobre la aplicabilidad de la normatividad ambiental estatal 10.0 UMA
+VIII. Solicitud de opinión técnica sobre la aplicabilidad de la normatividad ambiental estatal. 10.0 UMA
 
 IX. Solicitud de expedición de constancia de no contar con procedimiento administrativo. 12.0 UMA
 
-X. Solicitud de expedición de constancia de cumplimiento a la Norma Ambiental Estatal
+X. Solicitud de expedición de constancia de cumplimiento a la Norma Ambiental Estatal NAETAB- 001-SBSCC-2020, en materia de transformación, modificación, producción de materias primas, fabricación, elaboración, producción o manufactura de bolsas y popotes de plástico. 200.0 UMA
 
-NAETAB-001-SBSCC-2020, en materia de transformación, modificación, producción de materias primas, fabricación, elaboración, producción o manufactura de bolsas y popotes de plástico. 200.0 UMA
+XI. Solicitud de renovación de constancia de cumplimiento a la Norma Ambiental Estatal NAETAB- 001-SBSCC-2020, en materia de transformación, modificación, producción de materias primas, fabricación, elaboración, producción o manufactura de bolsas y popotes de plástico. 150.0 UMA
 
-XI. Solicitud de renovación de constancia de cumplimiento a la Norma Ambiental Estatal
+*Reformada P.O. 8723 “N” 11-Abril-2026*
 
-NAETAB-001-SBSCC-2020, en materia de transformación, modificación, producción de materias primas, fabricación, elaboración, producción o manufactura de bolsas y popotes de plástico. 150.0 UMA
-
-*REFORMADA, P.O. 11 DE ABRIL DE 2026*
-
-XII. Por el uso de los espacios durante el evento “Convención Internacional de Sostenibilidad: Energía y Medio Ambiente”, se pagarán los siguientes conceptos:
+XII. Por el uso de los espacios durante el evento “Convención Internacional de Sostenibilidad: Energía y Medio Ambiente”, se pagarán los siguientes conceptos:
 
 a) Espacio de 3m x 3m en zona comercial:
 
@@ -3592,9 +4700,9 @@ d) Gafete estudiante/docente por día; 2.13 UMA
 
 e) Acceso general por día; 8.53 UMA
 
-Corresponde a la Secretaría de Medio Ambiente y Desarrollo Sostenible expedir los lineamientos o reglas de operación, con los requisitos y mecánica operativa del evento “Convención Internacional de Sostenibilidad: Energía y Medio Ambiente”.
+Corresponde a la Secretaría de Medio Ambiente y Desarrollo Sostenible expedir los lineamientos o reglas de operación, con los requisitos y mecánica operativa del evento “Convención Internacional de Sostenibilidad: Energía y Medio Ambiente”.
 
-*REFORMADA, P.O. 11 DE ABRIL DE 2026*
+*Reformada P.O. 8723 “N” 11-Abril-2026*
 
 XIII. Por los servicios prestados por el Vivero Forestal “El Dorado” en materia de desarrollo forestal, se causarán y pagarán los siguientes derechos:
 
@@ -3606,11 +4714,27 @@ c) Plantas ornamentales. 0.2557 UMA
 
 d) Plantas medicinales. 0.1704 UMA
 
-##### Sección SEGUNDA · COMISIÓN ESTATAL FORESTAL
+*Adicionado P.O. 8793 de fecha 12-Dic-2026*
+
+Se podrán otorgar descuentos en el pago de los derechos establecidos en el presente artículo con motivo de programas sociales, gubernamentales o colectivos, así como específicos de beneficio social, o de inversión para los contribuyentes que realicen actividades económicas productivas al interior de los Polos de Desarrollo Económico para el Bienestar que emprenda el Gobierno del Estado.
+
+*Adicionada P.O. 8586 “L” de fecha 18-Dic-2024*
+
+*Derogado P.O. 8380 “H” de fecha 28-Dic-2022*
+
+*Adicionada P.O. 8065 “C” de fecha 21-Dic-2019*
+
+##### SECCIÓN SEGUNDA · COMISIÓN ESTATAL FORESTAL
+
+*Adicionada P.O. 8586 “L” de fecha 18-Dic-2024*
+
+*Derogado P.O. 8380 “H” de fecha 28-Dic-2022*
+
+*Reformado P.O. Extraordinario 196 de fecha 18-Dic-2020*
+
+*Adicionada P.O. 8065 “C” de fecha 21-Dic-2019*
 
 ###### Artículo 91-B.
-
-*ADICIONADO, P.O. 18 DE DICIEMBRE DE 2024*
 
 Por los servicios prestados por la Comisión Estatal Forestal en materia de desarrollo forestal, se causarán y pagarán los derechos siguientes:
 
@@ -3642,19 +4766,23 @@ c) Plantas para arborización, paisaje, sombra, etc. 0.060 UMA
 
 d) Planta clonada. 0.103 UMA
 
-*ADICIONADO, P.O. 24 DE DICIEMBRE DE 2025*
+*Adicionado P.O. 8692 “D” de fecha 24-Dic-2025*
 
 (a) Con descuento del 20%. 0.082 UMA
 
-*ADICIONADO, P.O. 24 DE DICIEMBRE DE 2025*
+*Adicionado P.O. 8692 “D” de fecha 24-Dic-2025*
 
-(b) Con descuento del 40%: 0.061 UMA
+(b) Con descuento del 40%. 0.061 UMA
 
-II. (DEROGADA, P.O. 24 DE DICIEMBRE DE 2025)
+*Derogado P.O. 8692 “D” de fecha 24-Dic-2025*
 
-III. (DEROGADA, P.O. 24 DE DICIEMBRE DE 2025)
+II. Se deroga.
 
-#### Capítulo SÉPTIMO · DE LOS SERVICIOS PRESTADOS POR LA SECRETARÍA DE SALUD Y SUS ÓRGANOS DESCONCENTRADOS Y ORGANISMOS DESCENTRALIZADOS
+*Derogado P.O. 8692 “D” de fecha 24-Dic-2025*
+
+III. Se deroga.
+
+#### CAPÍTULO SÉPTIMO · DE LOS SERVICIOS PRESTADOS POR LA SECRETARÍA DE SALUD Y SUS ÓRGANOS DESCONCENTRADOS Y ORGANISMOS DESCENTRALIZADOS
 
 ###### Artículo 92.
 
@@ -3662,81 +4790,83 @@ Por los servicios prestados por la Secretaría de Salud, sus órganos desconcent
 
 El paciente cubrirá los derechos a que se refiere esta Ley, de acuerdo al resultado del estudio socioeconómico realizado por el personal autorizado de la Secretaría de Salud, de conformidad con la normatividad aplicable.
 
-#### Capítulo OCTAVO · DE LOS SERVICIOS PRESTADOS POR LA SECRETARÍA DE MOVILIDAD
+*Reformada P.O. 7985 “C” de fecha 16-Marzo-2019*
+
+#### CAPÍTULO OCTAVO · DE LOS SERVICIOS PRESTADOS POR LA SECRETARÍA DE MOVILIDAD
+
+*Reformada P.O. 7985 “C” de fecha 16-Marzo-2019*
 
 ###### Artículo 93.
-
-*REFORMADO PRIMER PÁRRAFO, P.O. 16 DE MARZO DE 2019*
 
 Por los servicios prestados por la Secretaría de Movilidad, relacionados con el transporte público, se causarán y pagarán los derechos siguientes:
 
 I. A solicitud de parte, por realizar los estudios y dictámenes técnicos para la realización de:
 
-*REFORMADO, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 a) Cambio de capacidad de unidad. 10.0 UMA
 
-*REFORMADO, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 b) Cambio de tipo de servicio. 20.0 UMA
 
-*REFORMADO, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 c) Cambio de nombre o razón social. 10.0 UMA
 
-*REFORMADO, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 d) Cambio de diseño de unidad del transporte público. 20.0 UMA
 
-*REFORMADO, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 e) Enrolamiento de unidad entre dos o más agrupaciones en rutas autorizadas. 40.0 UMA
 
-*REFORMADO, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 f) Enrolamiento interno de unidad en rutas autorizadas. 40.0 UMA
 
-*REFORMADO, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 g) Verificación de planos de ruta. 40.0 UMA
 
-*REFORMADO, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 h) Ubicación o reubicación de terminal. 20.0 UMA
 
-*REFORMADO, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 i) Ubicación o reubicación de base de inicio y cierre de Circuito. 20.0 UMA
 
-*REFORMADO, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 j) Ubicación y reubicación de sitio de taxi. 20.0 UMA
 
-*REFORMADO, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 k) Ubicación o reubicación de paradero. 20.0 UMA
 
-*REFORMADO, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 l) Servicio privado de Transporte. 20.0 UMA
 
-*REFORMADO, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 m) Modificación de itinerario. 20.0 UMA
 
-*REFORMADO, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 n) Modificación de horario. 20.0 UMA
 
-*REFORMADO, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 o) Permiso especial de paso o permiso complementario. 40.0 UMA
 
-*REFORMADO, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 p) Nueva ruta. 18.68 UMA
 
-*REFORMADO, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 q) Otros. 20.0 UMA
 
@@ -3744,271 +4874,325 @@ II. A solicitud de parte, para el otorgamiento de concesiones y permisos de tran
 
 a) Por la autorización de nuevo título de concesión o sustitución de permiso de transporte público por título de concesión en términos de lo estipulado en la Ley de Transportes para el Estado de Tabasco vigente, por:
 
-*REFORMADO, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 (a) Vehículo. 60.0 UMA
 
-*REFORMADO, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 (b) Motocarro. 25.0 UMA
 
-*REFORMADO, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 b) Por la prórroga de la concesión, por vehículo. 40.0 UMA
 
 c) Por la prórroga del permiso de transporte público, por:
 
-*REFORMADO, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 (a) Vehículo. 40.0 UMA
 
-*REFORMADO, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
-(b) Motocarro. 40.0 UMA
+(a) Motocarro. 40.0 UMA
 
-*ADICIONADO, P.O. 9 DE DICIEMBRE DE 2017*
+*Adicionada P.O. 7853 “E” de fecha 09-Diciembre-2017*
 
-(c) Vehículo mecánico sin motor 5.0 UMA
+(b) Vehiculo mecanico sin motor 5.0 UMA
 
-*REFORMADO, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 d) Permiso provisional para el servicio público de transporte, por cada vehículo, por mes. 10.0 UMA
 
 e) Por incremento de vehículo dentro de una concesión o nuevo permiso de transporte público, por vehículo para:
 
-*REFORMADO, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 (a) El servicio de transporte público individual. 240.0 UMA
 
-*REFORMADO, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 (b) El servicio de transporte público colectivo. 120.0 UMA
 
-*REFORMADO, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 (c) Permiso de servicio de transporte escolar. 120.0 UMA
 
-*REFORMADO, P.O. 21 DE DICIEMBRE DE 2021*
+*Adicionada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 (d) Permiso de servicio de transporte de personal. 60.0 UMA
 
-*REFORMADO, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
-(e) Permiso (sic) servicio de transporte turístico. 120.0 UMA
+(e) Permiso servicio de transporte turístico. 120.0 UMA
 
-*REFORMADO, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 (f) Servicio de Arrendamiento de vehículos con o sin chofer. 60.0 UMA
 
-*REFORMADO, P.O. 21 DE DICIEMBRE DE 2021*
+*Adicionada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 (g) Permiso de servicio de carga en general. 30.0 UMA
 
-*REFORMADO, P.O. 21 DE DICIEMBRE DE 2021*
+*Adicionada P.O. Extraordinario 232 de fecha 21-Dic-2021*
 
-(h) Servicio de carga de materiales para construcción a granel con vehículo con capacidad de 7 hasta 14 metros cúbicos. 30.0
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
-*REFORMADO, P.O. 21 DE DICIEMBRE DE 2021*
+(h) Servicio de carga de materiales para construcción a granel con vehículo con capacidad de 7 hasta 14 metros cúbicos. 30.0 UMA
 
-(i) Servicio de carga de materiales para construcción a granel con vehículo con capacidad de 14 hasta 30 metros cúbicos. 50.0 UMA
+*Adicionada P.O. Extraordinario 232 de fecha 21-Dic-2021*
 
-*REFORMADO, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
-(j) Permiso (sic) servicio público de grúa o remolque, por Unidad. 240.0 UMA
+(i) Servicio de carga de materiales para construcción a granel con vehículo con 50.0 UMA capacidad de 14 hasta 30 metros cúbicos.
 
-*REFORMADO, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
+
+(j) Permiso servicio público de grúa o remolque, por Unidad. 240.0 UMA
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 (k) Permiso de Depósito de Vehículos. 120.0 UMA
 
-*REFORMADO, P.O. 21 DE DICIEMBRE DE 2021*
+*Adicionada P.O. Extraordinario 232 de fecha 21-Dic-2021*
 
-(l) Permiso servicio de carga especializada. 60.0 UMA
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
-*REFORMADO, P.O. 5 DE JULIO DE 2017*
+(l) Permiso de servicio de carga especializada. 60.0 UMA
 
-(m) Permiso (sic) servicio de transporte mixto, por unidad. 120.0 UMA
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
-*REFORMADO, P.O. 9 DE DICIEMBRE DE 2017*
+(m) Permiso servicio de transporte mixto, por unidad. 120.0 UMA
 
-(n) Permiso para el servicio de transporte con motocarro 80.0 UMA
+*Reformada P.O. 7853 “E” de fecha 09-Diciembre-2017*
 
-*ADICIONADO, P.O. 9 DE DICIEMBRE DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
-(o) Permiso para el servicio de transporte con vehículo mecánico sin motor 10.0 UMA
+(n) Permiso para el servicio de transporte con motocarro. 80.0 UMA
 
-*REFORMADO, P.O. 16 DE MARZO DE 2019*
+*Adicionada P.O. 7853 “E” de fecha 09-Diciembre-2017*
+
+o) Permiso para el servicio de transporte com vehiculo mecânico sin motor. 10.0 UMA
+
+*Reformada P.O. 7985 “C” de fecha 16-Marzo-2019*
 
 Para el otorgamiento de cualquiera de los permisos, autorizaciones y concesiones a que se refiere esta fracción será necesario a juicio de la Secretaría de Movilidad que el interesado presente su inscripción en el Registro Federal de Contribuyentes.
 
 III. A solicitud de parte, para el otorgamiento de constancias y localización de información:
 
-*REFORMADO, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 a) Constancia de explotación de servicio público de transporte. 5.0 UMA
 
-*REFORMADO, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 b) Constancia de no concesión. 5.0 UMA
 
-*REFORMADO, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 c) Constancia de no infracción. 5.0 UMA
 
-*REFORMADO, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 d) Constancia de antigüedad de prestación del servicio público de transporte. 5.0 UMA
 
-*REFORMADO, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
-e) Búsqueda de documentos inscritos en el Registro
+e) Búsqueda de documentos inscritos en el Registro Estatal de Comunicaciones y Transportes. 5.0 UMA
 
-Estatal de Comunicaciones y Transportes. 5.0 UMA
-
-*REFORMADO, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 f) Constancia de designación de beneficiarios para sucesión de derechos. 5.0 UMA
 
-*REFORMADO, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 g) Constancia de historial de chofer. 10.0 UMA
 
 IV. A solicitud de parte, para autorizaciones y trámites adicionados al Transporte Público:
 
-*REFORMADO, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 a) Inscripción de lista de beneficiarios por persona física concesionaria o permisionario en caso de muerte, incapacidad o declaración de ausencia. 10.0 UMA
 
-*REFORMADO, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 b) Pre autorización de cesión de derechos de concesión o permiso de transporte público. 5.0 UMA
 
-*REFORMADO, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 c) Cesión de Derechos. 50.0 UMA
 
-*REFORMADO, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 d) Sucesión de Derechos. 20.0 UMA
 
-*REFORMADO, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 e) Autorizaciones de ampliaciones, modificaciones y nuevas rutas. 100.0 UMA
 
-*REFORMADO, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 f) Autorizaciones para cambio de ruta, cambio de tipo de servicio, y fusión de rutas. 60.0 UMA
 
-*REFORMADO, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
-g) Autorizaciones para Ubicación o reubicación de terminal, cambio de diseño de vehículos de transporte público, ubicación o reubicación de base de inicio y cierre de circuito, ubicación o reubicación de paraderos, modificación de itinerario o modificación de horarios. 40.0 UMA
+g) Autorizaciones para Ubicación o reubicación de terminal, cambio de diseño de vehículos de transporte público, ubicación o reubicación de 40.0 UMA base de inicio y cierre de circuito, ubicación o reubicación de paraderos, modificación de itinerario o modificación de horarios.
 
-*REFORMADO, P.O. 21 DE DICIEMBRE DE 2021*
+*Adicionada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 h) Autorizaciones para permiso especial de paso o permiso complementario. 40.0 UMA
 
-*REFORMADO, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 i) Actualización de oficios de autorización. 5.0 UMA
 
 j) Tarjeta de identificación Gafete:
 
-*REFORMADO, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 (a) Por 1 año. 8.0 UMA
 
-*REFORMADO, P.O. 16 DE MARZO DE 2019*
+*Reformada P.O. 7985 “C” de fecha 16-Marzo-2019*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 (b) Por 2 años 10.65 UMA
 
-*REFORMADO, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 (c) Por 3 años 22.0 UMA
 
-*REFORMADO, P.O. 21 DE DICIEMBRE DE 2021*
+*Adicionada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 k) Permiso de servicio privado de transporte, por año, por vehículo. 30.0 UMA
 
-*REFORMADO, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 l) Autorización de reprogramación para asistir a los cursos de capacitación. 2.0 UMA
 
-*REFORMADO, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 m) Inscripción de Documentación al Padrón de Choferes. 2.0 UMA
 
-*REFORMADO, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 n) Permiso especial de viaje. 5.0 UMA
 
-*REFORMADO, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 o) Otros. 10.0 UMA
 
-*REFORMADA, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 V. Corrección o cancelación de trámite. 5.0 UMA
 
-#### Capítulo NOVENO · DE LOS SERVICIOS PRESTADOS POR LA SECRETARÍA DE TURISMO Y DESARROLLO ECONÓMICO
+*Reformada P.O. 8586 “L” de fecha 18-Dic-2024*
+
+*Reformada P.O. 8065 “C” de fecha 21-Dic-2019*
+
+#### CAPÍTULO NOVENO · DE LOS SERVICIOS PRESTADOS POR LA SECRETARÍA DE TURISMO Y DESARROLLO ECONÓMICO
+
+*Reformada P.O. 8586 “L” de fecha 18-Dic-2024*
+
+*Reformada P.O. 8065 “C” de fecha 21-Dic-2019*
 
 ###### Artículo 94.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 18 DE DICIEMBRE DE 2024*
-
 Por los servicios prestados por la Secretaría de Turismo y Desarrollo Económico, se causarán y pagarán los siguientes derechos:
 
-*REFORMADA, P.O. 21 DE DICIEMBRE DE 2021*
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 I. Por concepto de inscripción o revalidación en el Registro Estatal de Agentes Inmobiliarios del Estado de Tabasco. 6.0 UMA
 
-#### Capítulo DÉCIMO · DE LOS SERVICIOS PRESTADOS POR LA SECRETARÍA DE ORDENAMIENTO TERRITORIAL Y OBRAS PÚBLICAS Y SUS ÓRGANOS DESCONCENTRADOS
+#### CAPÍTULO DÉCIMO · DE LOS SERVICIOS PRESTADOS POR LA SECRETARÍA DE ORDENAMIENTO TERRITORIAL Y OBRAS PÚBLICAS Y SUS ÓRGANOS DESCONCENTRADOS
 
-##### Sección PRIMERA · ORDENAMIENTO TERRITORIAL Y OBRAS PÚBLICAS
+##### SECCIÓN PRIMERA · ORDENAMIENTO TERRITORIAL Y OBRAS PÚBLICAS
+
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
 
 ###### Artículo 95.
 
-*REFORMADO, P.O. 21 DE DICIEMBRE DE 2021*
-
 Por los Servicios prestados por la Secretaría de Ordenamiento Territorial y Obras Públicas, se causarán y pagarán los siguientes derechos:
+
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
 
 I. Derechos por trámites en materia de impacto urbano:
 
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
+
 a) Por la recepción, evaluación y resolución del Dictamen de Impacto Urbano General con una superficie de 5,000 m2 a 50,000 m2. 400.0 UMA
+
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 b) Por la recepción, evaluación y resolución del Dictamen de Impacto Urbano para instalaciones y estaciones de servicio de Gas Licuado de Petróleo y gasolinas. 480.0 UMA
 
-II. (DEROGADA, P.O. 28 DE DICIEMBRE DE 2022)
+*Derogado P.O. 8380 “H” de fecha 28-Dic-2022*
 
-III. Derechos por trámites en materia de Certificación de Predio por Ubicación en Zona de Riesgo.
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
 
-a) Por la Certificación de Predio por Ubicación en Zona de Riesgo:
+II. Se deroga
 
-(a) Por la visita de inspección a predio:
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Adicionada P.O. 8065 “C” de fecha 21-Dic-2019*
+
+III. Derechos por trámites em matéria de Certificacion de Predio por Ubicación en Zona de Riesgo.
+
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Adicionada P.O. 8065 “C” de fecha 21-Dic-2019*
+
+a) Por la Certificacion de Predio por Ubicacion en zona de Riesgo.
 
 (a.1) Centro, Cunduacán, Jalpa de Méndez y Nacajuca. 10.0 UMA
 
-(a.2) Cárdenas, Comalcalco, Jalapa, Macuspana y Teapa. 20.0 UMA
+(a.2.) Cárdenas, Comalcalco, Jalapa, Macuspana y Teapa. 20.0 UMA
 
 (a.3) Centla, Huimanguillo, Paraíso y Tacotalpa. 30.0 UMA
 
 (a.4) Balancán, Emiliano Zapata, Jonuta y Tenosique. 40.0 UMA
 
-(b) Por la recepción, evaluación y emisión de la Certificación de Predio por Ubicación en Zona de Riesgo para predios con una superficie de:
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
 
-(b.1) 1 a 5,000 m2. 30.0 UMA
+*Adicionada P.O. 8065 “C” de fecha 21-Dic-2019*
 
-(b.2) 5,001 a 10,000 m2. 45.0 UMA
+b) Por la recepción, evaluación y emisión de la Certificación de Predio por Ubicación en Zona de Riesgo para prédios con uma superficie de: (b.1.) 1 a 5,000 m2. 30.0 UMA
 
-(b.3) 10,001 a 25,000 m2. 60.0 UMA
+(b.2.) 5,001 a 10,000 m2. 45.0 UMA
 
-(b.4) 25,001 a 50,000 m2. 75.0 UMA
+(b.3.) 10,001 a 25,000 m2. 60.0 UMA
+
+(b.4.) 25,001 a 50,000 m2. 75.0 UMA
 
 (b.5) 50,001 m2 o más. 90.0 UMA
 
+*Adicionada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
 b) Por reconsideración o verificación de Certificación de Predio por Ubicación en Zona de Riesgo ya emitido. 25.00 UMA
+
+*Adicionada P.O. Extraordinario 232 de fecha 21-Dic-2021*
 
 c) Por la recepción, evaluación y emisión de la Certificación de Predio por Ubicación en Zona de Riesgo para predios que soliciten los posesionarios para efectos de regularización. 6.00 UMA
 
+*Adicionada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
 IV. Derechos por trámite de Dictamen de Congruencia y Entrada al Territorio Estatal:
+
+*Adicionada P.O. Extraordinario 232 de fecha 21-Dic-2021*
 
 a) Superficie de afectación hasta 10,000 m2. 5,000 UMA
 
@@ -4016,579 +5200,355 @@ b) Superficie de afectación de 10,001 m2 a 50,000 m2. 10,000 UMA
 
 c) Superficie de afectación de 50,001 m2 a 100,000 m2 15,000 UMA
 
-d) Superficie de afectación mayor a 100,000 m2. 25,000 UMA
+d) Superficie de afectación mayor de 100,000 m2. 25,000 UMA
 
-e) Aquellos que al momento de la visita de inspección al sitio hayan iniciado trabajos relacionados con el mismo, previo a la emisión del Dictamen. 50,000 UMA
+e) Aquellos que al momento de la visita de inspección al sitio hayan iniciado trabajos relacionados com el mismo, prévio a la emisión del Dictamen. 50,000 UMA
 
-##### Sección SEGUNDA · CENTRAL DE MAQUINARIA DE TABASCO
+*Derogado P.O. 8793 de fecha 12-Dic-2026*
+
+##### SECCIÓN SEGUNDA · SE DEROGA
+
+*Derogado P.O. 8793 de fecha 12-Dic-2026*
+
+*Reformado P.O. Extraordinario 196 de fecha 18-Dic-2020*
 
 ###### Artículo 96.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 18 DE DICIEMBRE DE 2020*
+Se deroga.
 
-Por los servicios prestados por la Central de Maquinaria de Tabasco, se causarán y pagarán los derechos siguientes:
+##### SECCIÓN TERCERA · COORDINACIÓN ESTATAL PARA LA REGULARIZACIÓN DE LA TENENCIA DE LA TIERRA
 
-I. Por el uso diario de la maquinaria siguiente:
-
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2020*
-
-a) Motoconformadora línea 120-B, marca Caterpillar. 25.81 UMA
-
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2020*
-
-b) Motoconformadora línea 140-B, marca Caterpillar. 26.58 UMA
-
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2020*
-
-c) Motoconformadora línea 120-G, marca Caterpillar. 27.39 UMA
-
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2020*
-
-d) Motoconformadora línea 12-G, marca Caterpillar. 27.39 UMA
-
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2020*
-
-e) Tractor de orugas línea D5-B, marca Caterpillar. 23.71 UMA
-
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2020*
-
-f) Compactador Vibratorio línea CA-25-DD, marca Dinapac. 15.62 UMA
-
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2020*
-
-g) Compactador pata de cabra línea CP 433C, marca Caterpillar. 16.17 UMA
-
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2020*
-
-h) Duo Pactar/ Compactador Neumático. 12.73 UMA
-
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2020*
-
-i) Retroexcavadora línea 416 CAT, marca Caterpillar. 19.05 UMA
-
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2020*
-
-j) Excavadora línea 320 C, marca Caterpillar. 32.52 UMA
-
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2020*
-
-k) Excavadora marca John Deere. 32.52 UMA
-
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2020*
-
-l) Grúa Hiab TCG-039, marca Kenworth Kenmex. 21.19 UMA
-
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2020*
-
-m) Camión de volteo 7 metros cúbicos, marca
-
-Dodge o Chevrolet. 13.43 UMA
-
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2020*
-
-n) Camión de volteo 14 metros cúbicos, marca
-
-Freightliner. 26.89 UMA
-
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2020*
-
-o) Pipa de agua de 10,000 litros, marca Chevrolet. 14.62 UMA
-
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2020*
-
-p) Petrolizadora Diesel capacidad 8,000 litros, marca Chevrolet. 27.11 UMA
-
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2020*
-
-q) Planta mezcladora en frío línea GOM-10, marca GOMO. 17.92 UMA
-
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2020*
-
-r) Planta mezcladora en caliente, marca ADM SPL-110. 148.23 UMA
-
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2020*
-
-s) Tractocamión con tanque y/o low boy marca Freightliner. 27.78 UMA
-
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2020*
-
-t) Tractocamión marca Freightliner. 19.10 UMA
-
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2020*
-
-u) Pavimentadora con operador y 2 ayudantes en el municipio de Centro, línea BG260,
-
-Barber Greene. 60.92 UMA
-
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2020*
-
-v) Pavimentadora con operador y 2 ayudantes en cualquier otro municipio del Estado, línea BG260, marca Barber Greene. 65.60 UMA
-
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2020*
-
-w) Pavimentadora con operador y 2 ayudantes en otro Estado, línea BG260, marca Barber Greene. 70.19 UMA
-
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2020*
-
-x) Vehículo piloto guía. 14.26 UMA
-
-*ADICIONADO, P.O. 24 DE DICIEMBRE DE 2016*
-
-y) Cargador Frontal de Oruga 953. 29.91 UMA
-
-*ADICIONADO, P.O. 24 DE DICIEMBRE DE 2016*
-
-z) Cargador Frontal de Oruga 9551. 32.90 UMA
-
-*ADICIONADO, P.O. 24 DE DICIEMBRE DE 2016*
-
-aa) Cargador Frontal S/Neumáticos 175-B Clark Michigan. 51.20 UMA
-
-*ADICIONADO, P.O. 24 DE DICIEMBRE DE 2016*
-
-bb) Cargador Frontal S/Neumáticos 950-E Caterpillar. 48.49 UMA
-
-*ADICIONADO, P.O. 24 DE DICIEMBRE DE 2016*
-
-cc) Tractor de Orugas D6-C. 36.08 UMA
-
-*ADICIONADO, P.O. 24 DE DICIEMBRE DE 2016*
-
-dd) Grúa Grove de 10 Toneladas RT-522. 42.00 UMA
-
-*ADICIONADO, P.O. 24 DE DICIEMBRE DE 2016*
-
-ee) Maquila mezcla en frío por metro cúbico GOM 10. 1.67 UMA
-
-*ADICIONADO, P.O. 24 DE DICIEMBRE DE 2016*
-
-ff) Maquila mezcla en caliente por metro cúbico ADM-SPL-110. 4.79 UMA
-
-*ADICIONADO, P.O. 18 DE DICIEMBRE DE 2020*
-
-gg) Draga de cortador y succión con sus accesorios, serie 370 HP. 172.66 UMA
-
-*ADICIONADO, P.O. 28 DE DICIEMBRE DE 2022*
-
-hh) Cargador Frontal Línea 955-L, marca Caterpillar. 29.61 UMA
-
-*ADICIONADO, P.O. 18 DE DICIEMBRE DE 2020*
-
-Cuando el equipo sea excedente de dimensiones como norma preventiva, se cobrará adicionalmente el uso diario de un vehículo piloto guía.
-
-II. Cuando las dependencias, órganos administrativos desconcentrados y entidades de la administración pública estatal, municipal o federal soliciten el uso diario de la maquinaria siguiente:
-
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2020*
-
-a) Motoconformadora línea 120-B, marca Caterpillar. 20.55 UMA
-
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2020*
-
-b) Motoconformadora línea 140-B, marca Caterpillar. 21.16 UMA
-
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2020*
-
-c) Motoconformadora línea 120-G, marca Caterpillar. 21.80 UMA
-
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2020*
-
-d) Motoconformadora línea 12-G, marca Caterpillar. 21.80 UMA
-
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2020*
-
-e) Tractor de orugas línea D5-B, marca Caterpillar. 19.62 UMA
-
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2020*
-
-f) Compactador Vibratorio línea CA-25-DD, marca Dinapac. 14.18 UMA
-
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2020*
-
-g) Compactador pata de cabra línea CP 433C, marca Caterpillar. 15.55 UMA
-
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2020*
-
-h) Duo Pactor/ Compactador Neumático. 12.05 UMA
-
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2020*
-
-i) Retroexcavadora línea 416 CAT, marca Caterpillar. 17.27 UMA
-
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2020*
-
-j) Excavadora línea 320 C, marca Caterpillar. 29.80 UMA
-
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2020*
-
-k) Excavadora marca John Deere. 29.80 UMA
-
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2020*
-
-l) Grúa Hiab TCG-039, marca Kenworth Kenmex. 19.54 UMA
-
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2020*
-
-m) Camión de volteo 7 metros cúbicos, marca
-
-Dodge o Chevrolet. 12.10 UMA
-
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2020*
-
-n) Camión de volteo 14 metros cúbicos, marca
-
-Freightliner. 24.21 UMA
-
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2020*
-
-o) Pipa de agua de 10,000 litros, marca Chevrolet. 13.25 UMA
-
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2020*
-
-p) Petrolizadora Diesel capacidad 8,000 litros, marca Chevrolet. 25.90 UMA
-
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2020*
-
-q) Planta mezcladora en frío línea GOM-10, marca GOMO. 13.08 UMA
-
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2020*
-
-r) Planta mezcladora en caliente, marca ADM SPL-110. 135.50 UMA
-
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2020*
-
-s) Tractocamión con tanque y/o low boy marca Freightliner. 25.14 UMA
-
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2020*
-
-t) Tractocamión marca Freightliner. 15.54 UMA
-
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2020*
-
-u) Pavimentadora con operador y 2 ayudantes en el municipio de Centro, línea BG260,
-
-Barber Greene. 60.07 UMA
-
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2020*
-
-v) Pavimentadora con operador y 2 ayudantes en cualquier otro municipio del Estado, línea BG260, marca Barber Greene. 64.68 UMA
-
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2020*
-
-w) Pavimentadora con operador y 2 ayudantes en otro Estado, línea BG260, marca Barber Greene. 69.30 UMA
-
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2020*
-
-x) Vehículo piloto guía. 14.26 UMA
-
-*ADICIONADO, P.O. 24 DE DICIEMBRE DE 2016*
-
-y) Cargador Frontal de Oruga 953. 25.0 UMA
-
-*ADICIONADO, P.O. 24 DE DICIEMBRE DE 2016*
-
-z) Cargador Frontal de Oruga 9551. 27.50 UMA
-
-*ADICIONADO, P.O. 24 DE DICIEMBRE DE 2016*
-
-aa) Cargador Frontal S/Neumáticos
-
-175-B Clark Michigan. 38.87 UMA
-
-*ADICIONADO, P.O. 24 DE DICIEMBRE DE 2016*
-
-bb) Cargador Frontal S/Neumáticos
-
-950-E Caterpillar 35.33 UMA
-
-*ADICIONADO, P.O. 24 DE DICIEMBRE DE 2016*
-
-cc) Tractor de Orugas D6-C. 38.0 UMA
-
-*ADICIONADO, P.O. 24 DE DICIEMBRE DE 2016*
-
-dd) Grúa Grove de 10 Toneladas RT-522. 37.67 UMA
-
-*ADICIONADO, P.O. 24 DE DICIEMBRE DE 2016*
-
-ee) Maquila mezcla en frío por metro cúbico GOM-10. 1.67 UMA
-
-*ADICIONADO, P.O. 24 DE DICIEMBRE DE 2016*
-
-ff) Maquila mezcla en caliente por metro cúbico ADM-SPL-110. 3.63 UMA
-
-*ADICIONADO, P.O. 18 DE DICIEMBRE DE 2020*
-
-gg) Draga de cortador y succión con sus accesorios, serie 370 HP marca, Ellicott. 153.47 UMA
-
-*ADICIONADO, P.O. 28 DE DICIEMBRE DE 2022*
-
-hh) Cargador Frontal Línea 955-L, marca Caterpillar. 27.50 UMA
-
-*ADICIONADO, P.O. 18 DE DICIEMBRE DE 2020*
-
-Cuando el equipo sea excedente de dimensiones como norma preventiva, se cobrará adicionalmente el uso diario de un vehículo piloto guía.
-
-*REFORMADA [N. DE E. DEL ANÁLISIS AL DECRETO 033, PUBLICADO EN EL P.O. DE 24 DE DICIEMBRE DE 2016, SE ADVIERTE QUE DE ESTA FRACCIÓN, SE MODIFICÓ SU ESTRUCTURA DE FORMA SUSTANCIAL.], P.O. 24 DE DICIEMBRE DE 2016*
-
-III. Cuando se adquiera el servicio de una maquinaria De 11.99 hasta 60 toneladas, en un radio de 1 a 10 Kilómetros alrededor de la Central de Maquinaria de Tabasco se deberá cubrir:
-
-a) Flete. 30.73 UMA
-
-b) Kilometro adicional fuera del perímetro señalado en la presente fracción. 0.55 UMA
-
-c) Kilómetro de vacío. 0.21 UMA
-
-d) Máquinas con medidas excedentes de la cama hasta 1 metro de ancho y 3 metros de largo. 0.10 UMA
-
-e) Por cada kilómetro adicional en rodado en terracería. 0.10 UMA
-
-En caso de que se requiera pagar peaje por cuotas de carreteras o autopistas, derivado de la distancia donde deba prestarse el servicio, el costo estará a cargo de quien lo solicite.
-
-*REFORMADO, P.O. 24 DE DICIEMBRE DE 2016*
-
-Si derivado del flete de la maquinaria solicitada, es necesario emplear maniobras complejas y equipo adicional para su traslado, se aumentará el costo de los servicios establecidos en los incisos a), b), c), d) y e) de la fracción III del presente artículo en un 10 por ciento.
-
-##### Sección TERCERA · COORDINACIÓN ESTATAL PARA LA REGULARIZACIÓN DE LA TENENCIA DE LA TIERRA
+*Reformado P.O. Extraordinario 196 de fecha 18-Dic-2020*
 
 ###### Artículo 97.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 18 DE DICIEMBRE DE 2020*
-
-Por los servicios prestados por la Coordinación Estatal para la Regularización de la Tenencia de la Tierra, se causarán y pagarán los derechos siguientes:
+Por los servicios prestados por la Coordinación Estatal para la Regularización de la Tenencia de la Tierra, se causará y pagará los derechos siguientes:
 
 I. Por la expedición de Títulos de Propiedad:
 
-*REFORMADO, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 a) 105.00 metros cuadrados a 500.00 metros cuadrados. 5.0 UMA
 
-*REFORMADO, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 b) 501.00 metros cuadrados a 1000.00 metros cuadrados. 7.0 UMA
 
-*REFORMADO, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 c) 1001.00 metros cuadrados a 1500.00 metros cuadrados. 10.0 UMA
 
-*REFORMADO, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 d) 1501.00 metros cuadrados a 2000.00 metros cuadrados. 12.0 UMA
 
-*REFORMADO, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 e) 2001.00 metros cuadrados a 2500.00 metros cuadrados. 14.0 UMA
 
-*REFORMADO, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 f) 2501.00 metros cuadrados a 3000.00 metros cuadrados. 17.0 UMA
 
-*REFORMADO, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 g) 3001.00 metros cuadrados a 6000.00 metros cuadrados. 20.0 UMA
 
-*REFORMADO, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 h) 6001.00 metros cuadrados a 1 hectárea. 22.0 UMA
 
-*REFORMADO, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 i) 1 hectárea a 5 hectáreas. 25.0 UMA
 
-*REFORMADO, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 j) 5 hectáreas a 10 hectáreas. 27.0 UMA
 
-*REFORMADO, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 k) 10 hectáreas a 15 hectáreas. 30.0 UMA
 
-*REFORMADO, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
-l) 15 hectáreas a 20 hectáreas. 32.0 UMA
+l) 15 hectáreas a 20 hectáreas. 32.0 DSMGV
 
 II. Por la asistencia técnica consistente en asesoría y servicio topográfico y cartográfico:
 
-*REFORMADO, P.O. 21 DE DICIEMBRE DE 2019*
+*Reformada P.O. 8065 “C” de fecha 21-Dic-2019*
 
-a) 105.00 metros cuadrados a 500.00 metros cuadrados. 5.0 UMA
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
-*REFORMADO, P.O. 21 DE DICIEMBRE DE 2019*
+a) 105.00 metros cuadrados a 500.00 metros cuadrados 5.0 UMA
+
+*Reformada P.O. 8065 “C” de fecha 21-Dic-2019*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 b) 501.00 metros cuadrados a 1000.00 metros cuadrados. 7.0 UMA
 
-*REFORMADO, P.O. 21 DE DICIEMBRE DE 2019*
+*Reformada P.O. 8065 “C” de fecha 21-Dic-2019*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 c) 1001.00 metros cuadrados a 1500.00 metros cuadrados. 9.0 UMA
 
-*REFORMADO, P.O. 21 DE DICIEMBRE DE 2019*
+*Reformada P.O. 8065 “C” de fecha 21-Dic-2019*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 d) 1501.00 metros cuadrados a 2000.00 metros cuadrados. 11.0 UMA
 
-*REFORMADO, P.O. 21 DE DICIEMBRE DE 2019*
+*Reformada P.O. 8065 “C” de fecha 21-Dic-2019*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 e) 2001.00 metros cuadrados a 2500.00 metros cuadrados. 13.0 UMA
 
-*REFORMADO, P.O. 21 DE DICIEMBRE DE 2019*
+*Reformada P.O. 8065 “C” de fecha 21-Dic-2019*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 f) 2501.00 metros cuadrados a 3000.00 metros cuadrados. 15.0 UMA
 
-*REFORMADO, P.O. 21 DE DICIEMBRE DE 2019*
+*Reformada P.O. 8065 “C” de fecha 21-Dic-2019*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 g) 3001.00 metros cuadrados a 6000.00 metros cuadrados. 17.0 UMA
 
-*REFORMADO, P.O. 21 DE DICIEMBRE DE 2019*
+*Reformada P.O. 8065 “C” de fecha 21-Dic-2019*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 h) 6001.00 metros cuadrados a 1 hectárea. 19.0 UMA
 
-*REFORMADO, P.O. 21 DE DICIEMBRE DE 2019*
+*Reformada P.O. 8065 “C” de fecha 21-Dic-2019*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 i) Mayor a 1 hectárea a 5 hectáreas. 42.0 UMA
 
-*REFORMADO, P.O. 21 DE DICIEMBRE DE 2019*
+*Reformada P.O. 8065 “C” de fecha 21-Dic-2019*
 
-j) Mayor a 5 hectáreas a 10 hectáreas. 67.0 UMA
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
-*REFORMADO, P.O. 21 DE DICIEMBRE DE 2019*
+j) Mayor a 5 hectáreas a 10 hectáreas . 67.0 UMA
+
+*Reformada P.O. 8065 “C” de fecha 21-Dic-2019*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 k) Mayor de 10 hectáreas a 15 hectáreas. 75.0 UMA
 
-*REFORMADO, P.O. 21 DE DICIEMBRE DE 2019*
+*Reformada P.O. 8065 “C” de fecha 21-Dic-2019*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 l) Mayor a 15 hectáreas a 20 hectáreas. 83.0 UMA
 
-##### Sección CUARTA · JUNTA ESTATAL DE CAMINOS
+*Derogado P.O. 8793 de fecha 12-Dic-2026*
+
+##### SECCIÓN CUARTA · SE DEROGA
+
+*Derogado P.O. 8793 de fecha 12-Dic-2026*
+
+*Reformado P.O. Extraordinario 196 de fecha 18-Dic-2020*
+
+*Reformada P.O. 8065 “C” de fecha 21-Dic-2019*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 ###### Artículo 98.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 18 DE DICIEMBRE DE 2020*
+Se deroga.
 
-Por los servicios prestados por la Junta Estatal de Caminos, se causará y pagará el derecho siguiente:
+*Reformada P.O. 8586 “L” de fecha 18-Dic-2024*
 
-I. Permiso carretero 585.83 UMA
+*Adicionada P.O. 8065 “C” de fecha 21-Dic-2019*
 
-#### Capítulo DÉCIMO BIS · DE LOS SERVICIOS PRESTADOS POR LA SECRETARÍA DE DESARROLLO AGROPECUARIO Y PESCA
+#### CAPÍTULO DÉCIMO BIS · DE LOS SERVICIOS PRESTADOS POR LA SECRETARÍA DE DESARROLLO AGROPECUARIO Y PESCA
 
-##### Sección ÚNICA · DESARROLLO AGROPECUARIO Y PESCA
+*Reformada P.O. 8586 “L” de fecha 18-Dic-2024*
+
+*Adicionada P.O. 8065 “C” de fecha 21-Dic-2019*
+
+##### SECCIÓN ÚNICA · DESARROLLO AGROPECUARIO Y PESCA
+
+*Reformada P.O. 8586 “L” de fecha 18-Dic-2024*
+
+*Adicionada P.O. 8065 “C” de fecha 21-Dic-2019*
 
 ###### Artículo 98-A.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 18 DE DICIEMBRE DE 2024*
-
 Por los servicios prestados por la Secretaría de Desarrollo Agropecuario y Pesca, se causarán y pagarán los derechos siguientes:
 
-*ADICIONADA, P.O. 21 DE DICIEMBRE DE 2019*
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
 
-I. Por la producción de plantas y semillas:
+I. Por la producción de plantas.
 
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2020*
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
 
-a) Plantas frutales en peligro de extinción. 0.230 UMA
+*Reformado P.O. Extraordinario 196 de fecha 18-Dic-2020*
 
-*ADICIONADO, P.O. 18 DE DICIEMBRE DE 2020*
+a) Plantas frutales en peligro de extinción. 0.171 UMA
 
-(a) Con descuento del 20%. 0.184 UMA
+*Derogado P.O. 8793 de fecha 12-Dic-2026*
 
-*ADICIONADO, P.O. 18 DE DICIEMBRE DE 2020*
+*Adicionado P.O. Extraordinario 196 de fecha 18-Dic-2020*
 
-(b) Con descuento del 35%. 0.149 UMA
+(a) Se deroga.
 
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2020*
+*Derogado P.O. 8793 de fecha 12-Dic-2026*
+
+*Adicionado P.O. Extraordinario 196 de fecha 18-Dic-2020*
+
+(b) Se deroga.
+
+*Reformado P.O. Extraordinario 196 de fecha 18-Dic-2020*
 
 b) Plantas tropicales de frutales varios. 0.230 UMA
 
-*ADICIONADO, P.O. 18 DE DICIEMBRE DE 2020*
+*Derogado P.O. 8793 de fecha 12-Dic-2026*
 
-(a) Con descuento del 20%. 0.184 UMA
+*Adicionado P.O. Extraordinario 196 de fecha 18-Dic-2020*
 
-*ADICIONADO, P.O. 18 DE DICIEMBRE DE 2020*
+(a) Se deroga
 
-(b) Con descuento del 35%. 0.149 UMA
+*Derogado P.O. 8793 de fecha 12-Dic-2026*
 
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2020*
+*Adicionado P.O. Extraordinario 196 de fecha 18-Dic-2020*
+
+(b) Se deroga
+
+*Reformado P.O. Extraordinario 196 de fecha 18-Dic-2020*
 
 c) Plantas tropicales de frutales varios injertos. 0.345 UMA
 
-*ADICIONADO, P.O. 18 DE DICIEMBRE DE 2020*
+*Derogado P.O. 8793 de fecha 12-Dic-2026*
 
-(a) Con descuento del 20%. 0.276 UMA
+*Adicionado P.O. Extraordinario 196 de fecha 18-Dic-2020*
 
-*ADICIONADO, P.O. 18 DE DICIEMBRE DE 2020*
+(a) Se deroga.
 
-(b) Con descuento del 35%. 0.224 UMA
+*Derogado P.O. 8793 de fecha 12-Dic-2026*
 
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2020*
+*Adicionado P.O. Extraordinario 196 de fecha 18-Dic-2020*
+
+(b) Se deroga.
+
+*Reformado P.O. Extraordinario 196 de fecha 18-Dic-2020*
 
 d) Plantas de cultivos no tradicionales. 0.230 UMA
 
-*ADICIONADO, P.O. 18 DE DICIEMBRE DE 2020*
+*Derogado P.O. 8793 de fecha 12-Dic-2026*
 
-(a) Con descuento del 20%. 0.184 UMA
+*Adicionado P.O. Extraordinario 196 de fecha 18-Dic-2020*
 
-*ADICIONADO, P.O. 18 DE DICIEMBRE DE 2020*
+(a) Se deroga.
 
-(b) Con descuento del 35%. 0.149 UMA
+*Derogado P.O. 8793 de fecha 12-Dic-2026*
 
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2020*
+*Adicionado P.O. Extraordinario 196 de fecha 18-Dic-2020*
+
+(b) Se deroga.
+
+*Reformado P.O. Extraordinario 196 de fecha 18-Dic-2020*
 
 e) Plantas de cultivos agroindustriales. 0.230 UMA
 
-*ADICIONADO, P.O. 18 DE DICIEMBRE DE 2020*
+*Derogado P.O. 8793 de fecha 12-Dic-2026*
 
-(a) Con descuento del 20%. 0.184 UMA
+*Adicionado P.O. Extraordinario 196 de fecha 18-Dic-2020*
 
-*ADICIONADO, P.O. 18 DE DICIEMBRE DE 2020*
+(a) Se deroga.
 
-(b) Con descuento del 35%. 0.149 UMA
+*Derogado P.O. 8793 de fecha 12-Dic-2026*
 
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2020*
+*Adicionado P.O. Extraordinario 196 de fecha 18-Dic-2020*
+
+(b) Se deroga.
+
+*Reformado P.O. Extraordinario 196 de fecha 18-Dic-2020*
 
 f) Plantas de ornato. 0.184 UMA
 
-*ADICIONADO, P.O. 18 DE DICIEMBRE DE 2020*
+*Derogado P.O. 8793 de fecha 12-Dic-2026*
 
-(a) Con descuento del 20%. 0.147 UMA
+*Adicionado P.O. Extraordinario 196 de fecha 18-Dic-2020*
 
-*ADICIONADO, P.O. 18 DE DICIEMBRE DE 2020*
+(a) Se deroga.
 
-(b) Con descuento del 35%. 0.119 UMA
+*Derogado P.O. 8793 de fecha 12-Dic-2026*
 
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2020*
+*Adicionado P.O. Extraordinario 196 de fecha 18-Dic-2020*
+
+(b) Se deroga.
+
+*Reformado P.O. Extraordinario 196 de fecha 18-Dic-2020*
 
 g) Nuez de semilla de coco enano malayo. 0.115 UMA
 
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2020*
+*Reformado P.O. Extraordinario 196 de fecha 18-Dic-2020*
 
 h) Mazorca de cacao para semilla. 0.115 UMA
 
-*REFORMADO, P.O. 28 DE DICIEMBRE DE 2022*
+*Derogado P.O. 8793 de fecha 12-Dic-2026*
 
-i) Vareta terminal madura para injertación de diferentes especies. 0.057 UMA
+*Reformado P.O. 8380 “H” de fecha 28-Dic-2022*
 
-*REFORMADA, P.O. 21 DE DICIEMBRE DE 2021*
+*Reformado P.O. Extraordinario 196 de fecha 18-Dic-2020*
 
-II. Servicio de asesoría técnica para la injertación de diversas especies de plantas y semillas. 34.00 UMA
+i) Se deroga.
 
-*REFORMADA [N. DE E. CON SUS INCISOS], P.O. 21 DE DICIEMBRE DE 2021*
+*Derogado P.O. 8793 de fecha 12-Dic-2026*
+
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+II. Se deroga.
+
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
 
 III. El costo por el uso de maquinaria agrícola, por los productores agropecuarios:
 
-*REFORMADO, P.O. 28 DE DICIEMBRE DE 2022*
+*Reformado P.O. 8380 “H” de fecha 28-Dic-2022*
+
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
 
 a) Uso de tractor (capacidad hasta 90 hp) para actividades de mecanización por mes. 155.89 UMA
 
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
 b) Uso de tractor (capacidad mayor a 90 hp) para actividades de mecanización por mes. 390.54 UMA
+
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
 
 c) Uso de implementos agrícolas para mecanización. 33.47 UMA
 
-d) Uso de maquinaria agrícola especializada por mes. 390.54 UMA
+*Derogado P.O. 8793 de fecha 12-Dic-2026*
 
-*REFORMADA, P.O. 18 DE DICIEMBRE DE 2020*
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
 
-IV. Servicio de asesoría para el desarrollo de imagen empresarial para la comercialización de productos agropecuarios, forestales, pesqueros, acuícolas y agroindustriales. 46.04 UMA
+d) Se deroga.
 
-a) Costo de asesoría técnica por hora. 34.00 UMA
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
 
-*ADICIONADA, P.O. 21 DE DICIEMBRE DE 2019*
+*Reformado P.O. Extraordinario 196 de fecha 18-Dic-2020*
+
+IV. El costo por el servicio de preparación de tierras por hectárea:
+
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
+
+a) Servicio por la actividad de chapeo (un pase). 11.50 UMA
+
+*Adicionado P.O. 8793 de fecha 12-Dic-2026*
+
+b) Servicio por la actividad de arado o barbecho (un pase). 11.50 UMA
+
+*Adicionado P.O. 8793 de fecha 12-Dic-2026*
+
+c) Servicio por la actividad de rastra (un pase). 11.50 UMA
 
 V. Los costos para la autorización en materia de acopio, distribución, tránsito y movilización de ganado, se cobrarán de acuerdo al cuadro siguiente:
 
@@ -4597,8 +5557,6 @@ a) Folio de guía de transito asignado al organismo expedidor (de Guías de Tran
 b) Alta de usuario autorizado para emisión de guías de tránsito. 10.00 UMA
 
 c) Clave de autorización de prestadores de servicios ganaderos (PSG) de centros de acopio o centro de distribución. 10.00 UMA
-
-*ADICIONADA, P.O. 21 DE DICIEMBRE DE 2019*
 
 VI. El CECAREM, expenderá al público en general sus productos, bajo el siguiente esquema:
 
@@ -4610,7 +5568,7 @@ c) Miel (lt). 1.18 UMA
 
 d) Polen (kg). 0.41 UMA
 
-e) Propóleo (kg). 3.55 UMA
+e) Propoleo (kg). 3.55 UMA
 
 f) Cera en marqueta (kg). 0.59 UMA
 
@@ -4654,29 +5612,131 @@ x) Huevo fértil de pavo (pz). 0.35 UMA
 
 y) Ganso de desecho (pz). 1.18 UMA
 
-z) Ganso gordo (pz). 1.89 UMA aa) Ganso de 30 días (pz). 2.01 UMA bb) Huevo fértil de ganso (pz). 0.32 UMA cc) Ganso mixto de 1 día (pz). 2.36 UMA dd) Pato Pekín de 30 días (pz). 0.59 UMA ee) Codorniz de desecho (pz). 0.23 UMA ff) Codorniz Gorda (pz). 0.47 UMA gg) Codorniz de 3 semanas (pz). 0.29 UMA hh) Huevo fértil de Codorniz (pz). 0.06 UMA ii) Caprinos: macho de destete (pz). 17.75 UMA jj) Semental de registro (pz). 71.01 UMA kk) Semental sin registro (pz). 35.50 UMA ll) Hembra para pie de cría (pz). 17.75 UMA mm) Hembra de desecho (kg). 0.35 UMA nn) Semental adulto de desecho (kg). 0.41 UMA
+z) Ganso gordo (pz). 1.89 UMA
 
-*REFORMADO, P.O. 24 DE DICIEMBRE DE 2025*
+aa) Ganso de 30 días (pz). 2.01 UMA
 
-ññ) Ovinos: macho de destete (pz). 11.49 UMA oo) Semental con registro (pz). 59.17 UMA pp) Semental sin registro (pz). 35.50 UMA
+bb) Huevo fértil de ganso (pz). 0.32 UMA
 
-*REFORMADO, P.O. 24 DE DICIEMBRE DE 2025*
+cc) Ganso mixto de 1 día (pz). 2.36 UMA
 
-qq) Borrega primala sin montar (pz). 11.49 UMA rr) Hembra de desecho (kg). 0.33 UMA ss) Semental adulto de desecho (kg). 0.33 UMA tt) Porcinos: lechón de destete (pz). 8.87 UMA uu) Lechón entero (pz). 11.83 UMA vv) Cerda seleccionada para pie de cría (pz). 35.50 UMA ww) Cerdo macho semental para pie de cría (pz). 35.50 UMA xx) Cerda de desecho (kg). 0.17 UMA yy) Lechón hembra para pie de cría (pz). 11.83 UMA zz) Cerdo Gordo (pz). 0.47 UMA
+dd) Pato Pekín de 30 días (pz). 0.59 UMA
 
-*ADICIONADO, P.O. 21 DE DICIEMBRE DE 2021*
+ee) Codorniz de desecho (pz). 0.23 UMA
 
-aaa) Pollo de engorda de 1 día (pz). 0.11 UMA
+ff) Codorniz Gorda (pz). 0.47 UMA
 
-*ADICIONADO, P.O. 21 DE DICIEMBRE DE 2021*
+gg) Codorniz de 3 semanas (pz). 0.29 UMA
 
-bbb) Pollita de 60 días (pz). 0.39 UMA
+hh) Huevo fértil de Codorniz (pz). 0.06 UMA
 
-*ADICIONADO, P.O. 21 DE DICIEMBRE DE 2021*
+ii) Caprinos: macho de destete (pz). 17.75 UMA
 
-ccc) Cayuco: de fibra de vidrio de 5 mts. de dos puntas (pz). 66.95 UMA ddd) (DEROGADO, P.O. 11 DE ABRIL DE 2026)
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
 
-*ADICIONADA, P.O. 21 DE DICIEMBRE DE 2019*
+jj) Caprinos: Semental de registro (pz). 71.01 UMA
+
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
+
+kk) Caprinos: Semental sin registro (pz). 35.50 UMA
+
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
+
+ll) Caprinos: Hembra para pie de cría (pz). 17.75 UMA
+
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
+
+mm) Caprinos: Hembra de desecho (kg). 0.35 UMA
+
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
+
+nn) Caprinos: Semental adulto de desecho (kg). 0.41 UMA
+
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
+
+*Reformado P.O. 8692 “D” de fecha 24-Dic-2025*
+
+ññ) Ovinos: Macho de destete (pz). 11.49 UMA
+
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
+
+oo) Ovino: Semental con registro (pz). 59.17 UMA
+
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
+
+pp) Ovino: Semental sin registro (pz). 35.50 UMA
+
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
+
+*Reformado P.O. 8692 “D” de fecha 24-Dic-2025*
+
+qq) Ovino: Borrega primala sin montar (pz). 11.49 UMA
+
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
+
+rr) Ovino: Hembra de desecho (kg). 0.33 UMA
+
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
+
+ss) Ovino: Semental adulto de desecho (kg). 0.33 UMA
+
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
+
+tt) Porcino: lechón de destete de 14 kg (pz). 8.87 UMA
+
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
+
+uu) Porcino: Lechón entero (pz). 11.83 UMA
+
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
+
+vv) Porcino: Cerda seleccionada para pie de cría (pz). 35.50 UMA
+
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
+
+ww) Porcino: Cerdo macho semental para pie de cría (pz). 35.50 UMA
+
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
+
+xx) Porcino: Cerda de desecho (kg). 0.17 UMA
+
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
+
+yy) Porcino: Lechón hembra para pie de cría (pz). 11.83 UMA
+
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
+
+zz) Porcino: Cerdo Gordo de 25 kg en adelante (kg). 0.47 UMA
+
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
+
+*Adicionada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+aaa) Porcino: Lechón no apto para reproducción (kg.) 0.25 UMA
+
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
+
+*Adicionada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+bbb) Porcino: Semental de desecho (kg) 0.17 UMA
+
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
+
+*Adicionada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+ccc) Pollo de engorfa de 1 día (pz) 0.11 UMA
+
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
+
+*Derogada P.O. 8723 “N” 11-Abril-2026*
+
+*Adicionada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+ddd) Pollita de 60 días (pz) 0.39 UMA
+
+*Adicionado P.O. 8793 de fecha 12-Dic-2026*
+
+eee) Cayuco: de fibra de vidrio de 5 mts. de dos puntas (pz) 66.95 UMA
 
 VII. En materia de acuacultura, la comercialización de productos se realizará de la forma siguiente:
 
@@ -4684,39 +5744,65 @@ a) Paq. de 100 alevines sin hormonar. 1.00 UMA
 
 b) Paq. de 100 alevines hormonado. 1.5 UMA
 
-c) Paq. de 100 crías de 2" sin hormonar. 3.00 UMA
+c) Paq. de 100 crías de 2” sin hormonar. 3.00 UMA
 
-d) Paq. de 100 crías de 2" hormonado. 4.00 UMA
+d) Paq. de 100 crías de 2” hormonado. 4.00 UMA
 
-e) Paq. de 100 juveniles de 4" sin hormonar. 6.00 UMA
+e) Paq. de 100 juveniles de 4” sin hormonar. 6.00 UMA
 
-f) Paq. de 100 juveniles de 4" hormonado. 8.00 UMA
+f) Paq. de 100 juveniles de 4” hormonado. 8.00 UMA
 
-*ADICIONADO, P.O. 11 DE ABRIL DE 2026*
+*Adicionada P.O. 8723 “N” 11-Abril-2026*
 
 g) Cayuco: de fibra de vidrio de 4.99 metros con espejo para motor. 102.5 UMA
 
-*ADICIONADO, P.O. 11 DE ABRIL DE 2026*
+*Adicionada P.O. 8723 “N” 11-Abril-2026*
 
 h) Cayuco: de fibra de vidrio de 6 metros con espejo para motor. 115.0 UMA
 
-*ADICIONADA [N. DE E. REUBICADA], P.O. 18 DE DICIEMBRE DE 2020*
+*Adicionado P.O. Extraordinario 196 de fecha 18-Dic-2020*
 
-VIII. Asesoría técnica por hora (incluye traslado). 5.75 UMA
+VIII. Asesoria técnica por hora (incluye traslado) 5.75 UMA
 
-IX. (DEROGADA, P.O. 18 DE DICIEMBRE DE 2020)
+*Adicionado P.O. 8793 de fecha 12-Dic-2026*
 
-##### Sección SEGUNDA · COMISIÓN ESTATAL FORESTAL
+*Derogado P.O. Extraordinario 196 de fecha 18-Dic-2020*
+
+IX. El costo por la comercialización de Composta Orgánica (biofertilizante).
+
+a) Por tonelada a granel (1000 kg). 42.62 UMA
+
+b) Bolsa /costal fino de 20 kg. 1.03 UMA
+
+c) Bolsa/costal fino de 5 kg. 0.30 UMA
+
+*Adicionado P.O. 8793 de fecha 12-Dic-2026*
+
+La Secretaría de Desarrollo Agropecuario y Pesca, podrá otorgar descuentos o, en su caso, reducir el pago de los derechos establecidos en el presente artículo con motivo de programas sociales, gubernamentales o colectivos, así como específicos de beneficio social que emprenda el Gobierno del Estado
+
+*Derogada P.O. 8586 “L” de fecha 18-Dic-2024*
+
+*Adicionada P.O. 8065 “C” de fecha 21-Dic-2019*
+
+##### SECCIÓN SEGUNDA · SE DEROGA
+
+*Derogada P.O. 8586 “L” de fecha 18-Dic-2024*
+
+*Reformado P.O. Extraordinario 196 de fecha 18-Dic-2020*
+
+*Adicionada P.O. 8065 “C” de fecha 21-Dic-2019*
 
 ###### Artículo 98-B.
 
-(DEROGADO, P.O. 18 DE DICIEMBRE DE 2024)
+Se deroga.
 
-#### Capítulo DÉCIMO TER · DE LOS SERVICIOS PRESTADOS POR LA SECRETARÍA DE CULTURA
+*Adicionada P.O. 8065 “C” de fecha 21-Dic-2019*
+
+#### CAPITULO DÉCIMO TER · DE LOS SERVICIOS PRESTADOS POR LA SECRETARÍA DE CULTURA
+
+*Adicionada P.O. 8065 “C” de fecha 21-Dic-2019*
 
 ###### Artículo 98-C.
-
-*ADICIONADO, P.O. 21 DE DICIEMBRE DE 2019*
 
 Por los servicios prestados por la Secretaría de Cultura, se causarán y pagarán los siguientes derechos:
 
@@ -4734,95 +5820,69 @@ e) Entrada de Estudiante a Proyección de Película. 0.30 UMA
 
 f) Entrada de Adulto Mayor a Proyección de Película. 0.30 UMA
 
-g) Uso de la Explanada por día. 23.67 UMA
+g) Uso de la Explanada por Día. 23.67 UMA
 
 h) Uso del Auditorio por día: 109.53 UMA
 
 Con la finalidad de promover el esparcimiento cultural en el Estado de Tabasco, se fijan las siguientes tarifas siempre que las instalaciones del Auditorio del Centro Cultural Planetario Tabasco 2000 sean solicitadas para su uso por:
 
-(a) Escuelas privadas o Asociaciones
-
-Religiosas debidamente constituidas y registradas ante la autoridad competente. 82.15 UMA
+(a) Escuelas privadas o Asociaciones Religiosas debidamente constituidas y registradas ante la autoridad competente. 82.15 UMA
 
 (b) Academias o Instituciones de Arte. 54.76 UMA
 
-(c) Escuelas públicas o Instituciones
-
-Gubernamentales. 41.07 UMA
+(c) Escuelas públicas o Instituciones Gubernamentales. 41.07 UMA
 
 i) Uso del Auditorio para ensayo por día: 41.07 UMA
 
 Con la finalidad de promover el esparcimiento cultural en el Estado de Tabasco, se fijan las siguientes tarifas siempre que las instalaciones del Auditorio del Centro Cultural Planetario Tabasco 2000 sean solicitadas para su uso por:
 
-(a) Escuelas privadas o Asociaciones
-
-Religiosas debidamente constituidas y registradas ante la autoridad competente. 34.23 UMA
+(a) Escuelas privadas o Asociaciones Religiosas debidamente constituidas y registradas ante la 34.23 UMA autoridad competente.
 
 (b) Academias o Instituciones de Arte. 27.38 UMA
 
-(c) Escuelas públicas o Instituciones
-
-Gubernamental. 20.54 UMA
+(c) Escuelas públicas o Instituciones Gubernamental. 20.54 UMA
 
 j) Uso del Lobby por día: 54.76 UMA
 
 Con la finalidad de promover el esparcimiento cultural en el Estado de Tabasco, se fijan las siguientes tarifas siempre que las instalaciones del Lobby del Centro Cultural Planetario Tabasco 2000 sean solicitadas para su uso por:
 
-(a) Escuelas privadas o Asociaciones
-
-Religiosa debidamente constituidas y registradas ante la autoridad competente. 41.07 UMA
+(a) Escuelas privadas o Asociaciones Religiosa debidamente constituidas y registradas ante la autoridad competente. 41.07 UMA
 
 (b) Academias o Instituciones de Arte. 34.23 UMA
 
-(c) Escuelas públicas o Instituciones
-
-Gubernamentales. 27.38 UMA
+(c) Escuelas públicas o Instituciones Gubernamentales. 27.38 UMA
 
 k) Uso de la Sala de usos múltiples por día: 27.38 UMA
 
 Con la finalidad de promover el esparcimiento cultural en el Estado de Tabasco, se fijan las siguientes tarifas siempre que las instalaciones de la Sala de Usos múltiples del Centro Cultural Planetario Tabasco 2000 sean solicitadas para su uso por:
 
-(a) Escuelas privadas o Asociaciones
-
-Religiosas debidamente constituidas y registradas ante la autoridad competente. 20.54 UMA
+(a) Escuelas privadas o Asociaciones Religiosas debidamente constituidas y registradas ante la autoridad competente. 20.54 UMA
 
 (b) Academias o Instituciones de Arte. 13.69 UMA
 
-(c) Escuelas públicas o Instituciones
+(c) Escuelas públicas o Instituciones Gubernamentales. 13.69 UMA
 
-Gubernamentales. 13.69 UMA
+II. Por los servicios prestados en la Casa de Artes “José Gorostiza”:
 
-II. Por los servicios prestados en la Casa de Artes "José Gorostiza":
+a) Uso del Auditorio denominado “Carmen Vázquez de Mora” por día: 95.84 UMA
 
-a) Uso del Auditorio denominado "Carmen
+Con la finalidad de promover el esparcimiento cultural en el Estado de Tabasco, se fijan las siguientes tarifas siempre que las instalaciones del Auditorio denominado “Carmen Vázquez de Mora” sean solicitadas para su uso por:
 
-Vázquez de Mora" por día: 95.84 UMA
-
-Con la finalidad de promover el esparcimiento cultural en el Estado de Tabasco, se fijan las siguientes tarifas siempre que las instalaciones del Auditorio denominado "Carmen Vázquez de Mora" sean solicitadas para su uso por:
-
-(a) Escuelas privadas o Asociaciones
-
-Religiosas debidamente constituidas y registradas ante la autoridad competente. 68.46 UMA
+(a) Escuelas privadas o Asociaciones Religiosas debidamente constituidas y registradas ante la autoridad competente. 68.46 UMA
 
 (b) Academias o Instituciones de Arte. 47.92 UMA
 
-(c) Escuelas públicas o Instituciones
+(c) Escuelas públicas o Instituciones Gubernamentales. 41.07 UMA
 
-Gubernamentales. 41.07 UMA
+b) Uso del Auditorio “Carmen Vázquez de Mora” para ensayo por día: 34.23 UMA
 
-b) Uso del Auditorio "Carmen Vázquez de Mora" para ensayo por día: 34.23 UMA
+Con la finalidad de promover el esparcimiento cultural en el Estado de Tabasco, se fijan las siguientes tarifas siempre que las instalaciones del Auditorio denominado “Carmen Vázquez de Mora” sean solicitadas para su uso por:
 
-Con la finalidad de promover el esparcimiento cultural en el Estado de Tabasco, se fijan las siguientes tarifas siempre que las instalaciones del Auditorio denominado "Carmen Vázquez de Mora" sean solicitadas para su uso por:
-
-(a) Escuelas privadas o Asociaciones
-
-Religiosas debidamente constituidas y registradas ante la autoridad competente. 27.38 UMA
+(a) Escuelas privadas o Asociaciones Religiosas debidamente constituidas y registradas ante la autoridad competente. 27.38 UMA
 
 (b) Academias o Instituciones de Arte. 20.54 UMA
 
-(c) Escuelas públicas o Instituciones
-
-Gubernamentales. 13.69 UMA
+(c) Escuelas públicas o Instituciones Gubernamentales. 13.69 UMA
 
 c) Escuela de Iniciación Artística Asociada al Instituto Nacional de Bellas Artes:
 
@@ -4830,33 +5890,55 @@ c) Escuela de Iniciación Artística Asociada al Instituto Nacional de Bellas Ar
 
 (b) Cuota mensual. 2.74 UMA
 
-(b.1) (DEROGADO, P.O. 24 DE DICIEMBRE DE 2025)
+*Derogado P.O. 8692 “D” de fecha 24-Dic-2025*
 
-(b.2) (DEROGADO, P.O. 24 DE DICIEMBRE DE 2025)
+*Adicionado P.O. Extraordinario 196 de fecha 18-Dic-2020*
 
-d) Talleres Libres Artísticos:
+(b.1) Se deroga
+
+*Derogado P.O. 8692 “D” de fecha 24-Dic-2025*
+
+*Adicionado P.O. Extraordinario 196 de fecha 18-Dic-2020*
+
+(B.2) Se deroga
+
+d) Talleres Libres Artísticos.
 
 (a) Inscripción semestral por taller. 4.11 UMA
 
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2020*
+*Reformado P.O. Extraordinario 196 de fecha 18-Dic-2020*
 
 (b) Curso de verano por taller. 2.74 UMA
 
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2020*
+*Reformado P.O. Extraordinario 196 de fecha 18-Dic-2020*
 
 (c) Cuota mensual por taller. 2.74 UMA
 
-(c.1) (DEROGADO, P.O. 24 DE DICIEMBRE DE 2025)
+*Derogado P.O. 8692 “D” de fecha 24-Dic-2025*
 
-(c.2) (DEROGADO, P.O. 24 DE DICIEMBRE DE 2025)
+*Adicionado P.O. Extraordinario 196 de fecha 18-Dic-2020*
 
-e) (DEROGADO, P.O. 18 DE DICIEMBRE DE 2020)
+(c.1) Se deroga
 
-f) (DEROGADO, P.O. 18 DE DICIEMBRE DE 2020)
+*Derogado P.O. 8692 “D” de fecha 24-Dic-2025*
+
+*Adicionado P.O. Extraordinario 196 de fecha 18-Dic-2020*
+
+(C.2) Se deroga
+
+*Derogado P.O. Extraordinario 196 de fecha 18-Dic-2020*
+
+e) Se deroga
+
+*Derogado P.O. Extraordinario 196 de fecha 18-Dic-2020*
+
+f) Se deroga
+
+(a) Cuota mensual por cada taller. 8.21 UMA
 
 g) Uso de espacio para cafetería por mes. 13.69 UMA
 
-*ADICIONADO [N. DE E. CON SUS SUBINCISOS], P.O. 24 DE DICIEMBRE DE 2025*
+*Adicionado P.O. 8692 “D” de fecha 24-Dic-2025*
 
 h) Propedéutico en Danza Clásica.
 
@@ -4864,7 +5946,7 @@ h) Propedéutico en Danza Clásica.
 
 (b) Inscripción semestral. 5.48 UMA
 
-*ADICIONADO [N. DE E. CON SUS SUBINCISOS], P.O. 24 DE DICIEMBRE DE 2025*
+*Adicionado P.O. 8692 “D” de fecha 24-Dic-2025*
 
 i) Licenciatura en Danza Clásica.
 
@@ -4890,7 +5972,7 @@ i) Licenciatura en Danza Clásica.
 
 (k) Acta de certificación de documentos oficiales. 10.27 UMA
 
-*ADICIONADO [N. DE E. CON SUS SUBINCISOS], P.O. 24 DE DICIEMBRE DE 2025*
+*Adicionado P.O. 8692 “D” de fecha 24-Dic-2025*
 
 j) Propedéutico en Música.
 
@@ -4906,11 +5988,11 @@ j) Propedéutico en Música.
 
 (f) Constancia con calificaciones. 0.68 UMA
 
-*ADICIONADO [N. DE E. CON SUS SUBINCISOS], P.O. 24 DE DICIEMBRE DE 2025*
+*Adicionado P.O. 8692 “D” de fecha 24-Dic-2025*
 
 k) Iniciación Musical.
 
-(a) inscripción semestral. 3.43 UMA
+(a) Inscripción semestral. 3.43 UMA
 
 (b) Cuota mensual. 8.21 UMA
 
@@ -4924,7 +6006,7 @@ k) Iniciación Musical.
 
 (g) Examen de posicionamiento o ubicación. 3.43 UMA
 
-*ADICIONADO [N. DE E. CON SUS SUBINCISOS], P.O. 24 DE DICIEMBRE DE 2025*
+*Adicionado P.O. 8692 “D” de fecha 24-Dic-2025*
 
 l) Técnico Superior Universitario en Música.
 
@@ -4940,7 +6022,7 @@ l) Técnico Superior Universitario en Música.
 
 (f) Constancia con calificaciones. 0.68 UMA
 
-(g) Examen de posicionamiento ubicación. 2.74 UMA
+(g) Examen de posicionamiento o ubicación. 2.74 UMA
 
 (h) Certificado de estudios. 4.11 UMA
 
@@ -4950,7 +6032,7 @@ l) Técnico Superior Universitario en Música.
 
 (k) Notas al programa. 68.46 UMA
 
-*ADICIONADO [N. DE E. CON SUS SUBINCISOS], P.O. 24 DE DICIEMBRE DE 2025*
+*Adicionado P.O. 8692 “D” de fecha 24-Dic-2025*
 
 m) Licenciatura en Música.
 
@@ -4976,65 +6058,59 @@ m) Licenciatura en Música.
 
 (k) Notas al programa. 68.46 UMA
 
-III. Por los servicios prestados en la Biblioteca Pública del Estado "José María Pino Suárez":
+III. Por los servicios prestados en la Biblioteca Pública del Estado “José María Pino Suárez”:
 
-a) Uso del Auditorio denominado "Jesús Ezequiel de Dios" por día: 95.84 UMA
+a) Uso del Auditorio denominado “Jesús Ezequiel de Dios” por día: 95.84 UMA
 
-Con la finalidad de promover el esparcimiento cultural en el Estado de Tabasco, se fijan las siguientes tarifas siempre que las instalaciones del Auditorio denominado "Jesús Ezequiel de Dios" sean solicitadas para su uso por:
+Con la finalidad de promover el esparcimiento cultural en el Estado de Tabasco, se fijan las siguientes tarifas siempre que las instalaciones del Auditorio denominado “Jesús Ezequiel de Dios” sean solicitadas para su uso por:
 
-(a) Escuelas privadas o Asociaciones
-
-Religiosas debidamente constituidas y registradas ante la autoridad competente. 68.46 UMA
+(a) Escuelas privadas o Asociaciones Religiosas debidamente constituidas y registradas ante la autoridad competente. 68.46 UMA
 
 (b) Academias o Instituciones de Arte. 47.92 UMA
 
-(c) Escuelas públicas o Instituciones
+(c) Escuelas públicas o Instituciones Gubernamentales. 41.07 UMA
 
-Gubernamentales. 41.07 UMA
+b) Uso del Auditorio denominado “Jesús Ezequiel de Dios” para ensayo por día: 34.23 UMA
 
-b) Uso del Auditorio denominado "Jesús
+Con la finalidad de promover el esparcimiento cultural en el Estado de Tabasco, se fijan las siguientes tarifas siempre que las instalaciones del Auditorio denominado “Jesús Ezequiel de Dios” sean solicitadas para su uso por:
 
-Ezequiel de Dios" para ensayo por día: 34.23 UMA
-
-Con la finalidad de promover el esparcimiento cultural en el Estado de Tabasco, se fijan las siguientes tarifas siempre que las instalaciones del Auditorio denominado "Jesús Ezequiel de Dios" sean solicitadas para su uso por:
-
-(a) Escuelas privadas o Asociaciones
-
-Religiosas debidamente constituidas y registradas ante la autoridad competente. 27.38 UMA
+(a) Escuelas privadas o Asociaciones Religiosas debidamente constituidas y registradas ante la autoridad competente. 27.38 UMA
 
 (b) Academias o Instituciones de Arte. 20.54 UMA
 
-(c) Escuelas públicas o Instituciones
-
-Gubernamentales. 13.69 UMA
+(c) Escuelas públicas o Instituciones Gubernamentales. 13.69 UMA
 
 c) Uso de la Sala de usos múltiples por día: 27.38 UMA
 
-Con la finalidad de promover el esparcimiento cultural en el Estado de Tabasco, se fijan las siguientes tarifas siempre que las instalaciones de la Sala de usos múltiples de la Biblioteca Pública del Estado "José María Pino Suárez" sean solicitadas para su uso por:
+Con la finalidad de promover el esparcimiento cultural en el Estado de Tabasco, se fijan las siguientes tarifas siempre que las instalaciones de la Sala de usos múltiples de la Biblioteca Pública del Estado “José María Pino Suárez” sean solicitadas para su uso por:
 
-(a) Escuelas privadas o Asociaciones
-
-Religiosas debidamente constituidas y registradas ante la autoridad competente. 20.54 UMA
+(a) Escuelas privadas o Asociaciones Religiosas debidamente constituidas y registradas ante la autoridad competente. 20.54 UMA
 
 (b) Academias o Instituciones de Arte. 13.69 UMA
 
-(c) Escuelas públicas o Instituciones
-
-Gubernamentales. 13.69 UMA
+(c) Escuelas públicas o Instituciones Gubernamentales. 13.69 UMA
 
 d) Uso de espacio para cafetería por mes. 47.92 UMA
 
 IV. Por los servicios prestados en el Centro de Estudios e Investigación de las Bellas Artes:
 
-a) Licenciatura en Promotor Cultural en Educación Artística:
+a) Licenciatura en Promotor Cultural en Educación Artística.
 
 (a) Inscripción anual. 6.85 UMA
 
 (b) Cuota mensual. 6.85 UMA
 
-(b.1) (DEROGADO, P.O. 24 DE DICIEMBRE DE 2025)
+*Derogado P.O. 8692 “D” de fecha 24-Dic-2025*
 
-(b.2) (DEROGADO, P.O. 24 DE DICIEMBRE DE 2025)
+*Adicionado P.O. Extraordinario 196 de fecha 18-Dic-2020*
+
+(b.1) Se deroga
+
+*Derogado P.O. 8692 “D” de fecha 24-Dic-2025*
+
+*Adicionado P.O. Extraordinario 196 de fecha 18-Dic-2020*
+
+(b.2) Se deroga
 
 (c) Ficha de pre-inscripción anual. 2.05 UMA
 
@@ -5046,25 +6122,41 @@ a) Licenciatura en Promotor Cultural en Educación Artística:
 
 (g) Constancia con calificaciones. 0.68 UMA
 
-(h) (DEROGADO, P.O. 18 DE DICIEMBRE DE 2020)
+*Derogado P.O. Extraordinario 196 de fecha 18-Dic-2020*
 
-(i) (DEROGADO, P.O. 18 DE DICIEMBRE DE 2020)
+(h) Se deroga.
 
-(j) (DEROGADO, P.O. 18 DE DICIEMBRE DE 2020)
+*Derogado P.O. Extraordinario 196 de fecha 18-Dic-2020*
 
-(k) (DEROGADO, P.O. 18 DE DICIEMBRE DE 2020)
+(i) Se deroga.
+
+*Derogado P.O. Extraordinario 196 de fecha 18-Dic-2020*
+
+(j) Se deroga.
+
+*Derogado P.O. Extraordinario 196 de fecha 18-Dic-2020*
+
+(k) Se deroga.
 
 (l) Titulación por diplomado. 106.52 UMA
 
-b) Licenciatura en Educación Artística:
+b) Licenciatura en Educación Artística.
 
 (a) Inscripción anual. 6.85 UMA
 
 (b) Cuota mensual. 11.01 UMA
 
-(b.1) (DEROGADO, P.O. 24 DE DICIEMBRE DE 2025)
+*Derogado P.O. 8692 “D” de fecha 24-Dic-2025*
 
-(b.2) (DEROGADO, P.O. 24 DE DICIEMBRE DE 2025)
+*Adicionado P.O. Extraordinario 196 de fecha 18-Dic-2020*
+
+(b.1) Se deroga
+
+*Derogado P.O. 8692 “D” de fecha 24-Dic-2025*
+
+*Adicionado P.O. Extraordinario 196 de fecha 18-Dic-2020*
+
+(b.2) Se deroga
 
 (c) Ficha de pre-inscripción anual. 2.05 UMA
 
@@ -5076,13 +6168,21 @@ b) Licenciatura en Educación Artística:
 
 (g) Constancia con calificaciones. 0.68 UMA
 
-(h) (DEROGADO, P.O. 18 DE DICIEMBRE DE 2020)
+*Derogado P.O. Extraordinario 196 de fecha 18-Dic-2020*
 
-(i) (DEROGADO, P.O. 18 DE DICIEMBRE DE 2020)
+(h) Se deroga.
 
-(j) (DEROGADO, P.O. 18 DE DICIEMBRE DE 2020)
+*Derogado P.O. Extraordinario 196 de fecha 18-Dic-2020*
 
-(k) (DEROGADO, P.O. 18 DE DICIEMBRE DE 2020)
+(i) Se deroga.
+
+*Derogado P.O. Extraordinario 196 de fecha 18-Dic-2020*
+
+(j) Se deroga.
+
+*Derogado P.O. Extraordinario 196 de fecha 18-Dic-2020*
+
+(k) Se deroga.
 
 (l) Titulación por diplomado. 106.52 UMA
 
@@ -5094,15 +6194,13 @@ a) Entrada General. 0.55 UMA
 
 (b) Estudiante con credencial vigente que lo acredite como tal. 0.14 UMA
 
-(c) Adulto mayor con la tarjeta expedida por el Instituto Nacional de las Personas
-
-Adultas Mayores. 0.14 UMA
+(c) Adulto mayor con la tarjeta expedida por el Instituto Nacional de las Personas Adultas Mayores. 0.14 UMA
 
 b) Uso de espacio para cafetería por mes. 20.54 UMA
 
 c) Uso de espacio de la tienda de artesanías por mes. 68.46 UMA
 
-VI. Espectáculo de luz y sonido del Parque Museo La Venta:
+VI. Espectáculo de luz y sonido del Parque Museo La Venta
 
 a) Entrada General. 1.37 UMA
 
@@ -5110,81 +6208,59 @@ a) Entrada General. 1.37 UMA
 
 (b) Estudiante con credencial vigente que lo acredite como tal. 0.69 UMA
 
-(c) Adulto mayor con la tarjeta expedida por el Instituto Nacional de las Personas
+(c) Adulto mayor con la tarjeta expedida por el Instituto Nacional de las Personas Adultas Mayores. 0.69 UMA
 
-Adultas Mayores. 0.69 UMA
+*Derogado P.O. 8692 “D” de fecha 24-Dic-2025*
 
-VII. (DEROGADA, P.O. 24 DE DICIEMBRE DE 2025)
+VII. Se deroga
 
-VIII. Por los servicios prestados en el Museo de Historia Natural "José Narciso Rovirosa Andrade"
+VIII. Por los servicios prestados en el Museo de Historia Natural “José Narciso Rovirosa Andrade”
 
-a) Entrada General.
+a) Entrada General. 0.27 UMA
 
-(a) Estudiante con credencial vigente que lo acredite como tal. 0.27 UMA
+(a) Estudiante con credencial vigente que lo acredite como tal. 0.14 UMA
 
-(b) Adulto mayor con tarjeta expedida por el Instituto Nacional de las Personas Adultas
-
-Mayores. 0.14 UMA
+(b) Adulto mayor con tarjeta expedida por el Instituto Nacional de las Personas Adultas Mayores. 0.14 UMA
 
 b) Uso de la Sala de usos múltiples por día: 13.69 UMA
 
-IX. Por los servicios prestados en el Museo Regional de Antropología "Carlos Pellicer Cámara":
+IX. Por los servicios prestados en el Museo Regional de Antropología “Carlos Pellicer Cámara”:
 
 a) Entrada General. 0.27 UMA
 
 (a) Estudiante con credencial. 0.14 UMA
 
-(b) Adulto Mayor con credencial expedida por el Instituto Nacional de las Personas Adultas
+(b) Adulto Mayor con credencial expedida por el Instituto Nacional de las Personas Adultas Mayores (INAPAM). 0.14 UMA
 
-Mayores (INAPAM). 0.14 UMA
+b) Uso del Auditorio denominado “Carlos Pellicer Cámara” por día: 27.38 UMA
 
-b) Uso del Auditorio denominado "Carlos Pellicer
+Con la finalidad de promover el esparcimiento cultural en el Estado de Tabasco, se fijan las siguientes tarifas siempre que las instalaciones del Auditorio denominado “Carlos Pellicer Cámara” sean solicitadas para su uso por:
 
-Cámara" por día: 27.38 UMA
-
-Con la finalidad de promover el esparcimiento cultural en el Estado de Tabasco, se fijan las siguientes tarifas siempre que las instalaciones del Auditorio denominado "Carlos Pellicer Cámara" sean solicitadas para su uso por:
-
-(a) Escuelas privadas o Asociaciones
-
-Religiosas debidamente constituidas y registradas ante la autoridad competente. 20.54 UMA
+(a) Escuelas privadas o Asociaciones Religiosas debidamente constituidas y registradas ante la autoridad competente. 20.54 UMA
 
 (b) Academias o Instituciones de Arte. 13.69 UMA
 
-(c) Escuelas públicas o Instituciones
+(c) Escuelas públicas o Instituciones Gubernamentales. 13.69 UMA
 
-Gubernamentales. 13.69 UMA
+c) Uso del Auditorio denominado “Carlos Pellicer Cámara” para ensayo por día. 6.85 UMA
 
-c) Uso del Auditorio denominado "Carlos
+d) Uso de Terraza por día: 54.76 UMA Con la finalidad de promover el esparcimiento cultural en el Estado de Tabasco, se fijan las siguientes tarifas siempre que las instalaciones de la Terraza del Museo Regional de Antropología sean solicitadas para su uso por:
 
-Pellicer Cámara" para ensayo por día. 6.85 UMA
-
-d) Uso de Terraza por día: 54.76 UMA
-
-Con la finalidad de promover el esparcimiento cultural en el Estado de Tabasco, se fijan las siguientes tarifas siempre que las instalaciones de la Terraza del Museo Regional de Antropología sean solicitadas para su uso por:
-
-(a) Escuelas privadas o Asociaciones
-
-Religiosas debidamente constituidas y registradas ante la autoridad competente. 41.07 UMA
+(a) Escuelas privadas o Asociaciones Religiosas debidamente constituidas y registradas ante la autoridad competente. 41.07 UMA
 
 (b) Academias o Instituciones de Arte. 34.23 UMA
 
-(c) Escuelas públicas o Instituciones
-
-Gubernamentales. 27.38 UMA
+(c) Escuelas públicas o Instituciones Gubernamentales. 27.38 UMA
 
 e) Uso de Mezzanine por día: 27.38 UMA
 
 Con la finalidad de promover el esparcimiento cultural en el Estado de Tabasco, se fijan las siguientes tarifas siempre que las instalaciones del Mezzanine del Museo Regional de Antropología sean solicitadas para su uso por:
 
-(a) Escuelas privadas o Asociaciones
-
-Religiosas debidamente constituidas y registradas ante la autoridad competente. 20.54 UMA
+(a) Escuelas privadas o Asociaciones Religiosas debidamente constituidas y registradas ante la autoridad competente. 20.54 UMA
 
 (b) Academias o Instituciones de Arte. 13.69 UMA
 
-(c) Escuelas públicas o Instituciones
-
-Gubernamentales. 13.69 UMA
+(c) Escuelas públicas o Instituciones Gubernamentales. 13.69 UMA
 
 f) Uso de la explanada central. 29.59 UMA
 
@@ -5194,17 +6270,77 @@ a) Uso de las instalaciones por día:
 
 Con la finalidad de promover el esparcimiento cultural en el Estado de Tabasco, se fijan las siguientes tarifas siempre que las instalaciones del Teatro Esperanza Iris sean solicitadas para su uso por:
 
-*REFORMADO, P.O. 28 DE DICIEMBRE DE 2022*
+*Reformado P.O. 8380 “H” de fecha 28-Dic-2022*
 
 (a) Con fines lucrativos o no lucrativos, para personas físicas o jurídico colectivas (morales), y escuelas e instituciones de educación privada, cubrirán un costo general de: 780.92 UMA
 
-*REFORMADO, P.O. 28 DE DICIEMBRE DE 2022*
+*Adicionado P.O. 8793 de fecha 12-Dic-2026*
+
+(a.1).- Anticipo del 20% 156.18 UMA
+
+*Adicionado P.O. 8793 de fecha 12-Dic-2026*
+
+(a.2).- Finiquito del 80% 621.0 UMA
+
+*Adicionado P.O. 8793 de fecha 12-Dic-2026*
+
+(a.3).- Anticipo del 50% 390.46 UMA
+
+*Adicionado P.O. 8793 de fecha 12-Dic-2026*
+
+(a.4).- Finiquito del 50% 390.46 UMA
+
+*Adicionado P.O. 8793 de fecha 12-Dic-2026*
+
+(a.5).- Costo del 100% 780.92 UMA
+
+*Reformado P.O. 8380 “H” de fecha 28-Dic-2022*
 
 (b) Escuelas e instituciones de educación pública, instituciones, academias, y agrupaciones de arte legalmente constituidas y registradas ante autoridad competente que acrediten tener dentro de sus objetivos fines culturales, recreativos, científicos y tecnológicos. 295.89 UMA
 
-*REFORMADO, P.O. 28 DE DICIEMBRE DE 2022*
+*Adicionado P.O. 8793 de fecha 12-Dic-2026*
 
-(c) Entes Públicos distintos a los previstos en los sub-incisos (a) y (b) de este inciso. 205.37 UMA
+(b.1).- Anticipo del 20% 59.17 UMA
+
+*Adicionado P.O. 8793 de fecha 12-Dic-2026*
+
+(b.2).- Finiquito del 80% 236.71 UMA
+
+*Adicionado P.O. 8793 de fecha 12-Dic-2026*
+
+(b.3).- Anticipo del 50% 147.94 UMA
+
+*Adicionado P.O. 8793 de fecha 12-Dic-2026*
+
+(b.4).- Finiquito del 50% 147.94 UMA
+
+*Adicionado P.O. 8793 de fecha 12-Dic-2026*
+
+(b.5).- Costo del 100% 295.89 UMA
+
+*Reformado P.O. 8380 “H” de fecha 28-Dic-2022*
+
+(c) Entes Públicos distintos a los previstos en los Subincisos (a) y (b) de este inciso. 205.37 UMA
+
+*Adicionado P.O. 8793 de fecha 12-Dic-2026*
+
+(c.1).- Anticipo del 20% 59.17 UMA
+
+*Adicionado P.O. 8793 de fecha 12-Dic-2026*
+
+(c.2).- Finiquito del 80% 236.71 UMA
+
+*Adicionado P.O. 8793 de fecha 12-Dic-2026*
+
+(c.3).- Anticipo del 50% 147.94 UMA
+
+*Adicionado P.O. 8793 de fecha 12-Dic-2026*
+
+(c.4).- Finiquito del 50% 147.94 UMA
+
+*Adicionado P.O. 8793 de fecha 12-Dic-2026*
+
+(c.5).- Costo del 100% 295.89 UMA
 
 b) Uso de las instalaciones para ensayo por día. 136.91 UMA
 
@@ -5212,49 +6348,41 @@ c) Uso del piano dentro de las instalaciones por evento, por día (No incluye af
 
 d) Uso de espacio para cafetería por mes. 47.92 UMA
 
-El contribuyente que solicite el uso de las instalaciones del Teatro Esperanza Iris, deberá efectuar un depósito en efectivo equivalente al 20 por ciento del costo total del derecho correspondiente ante las cajas autorizadas por la Secretaría de Finanzas, y deberá pagarse en la fecha en que el servicio sea solicitado, mismo que servirá para reservar la fecha en que se llevará a cabo el evento.
+*Derogado P.O. 8793 de fecha 12-Dic-2026*
 
-El costo total del derecho deberá estar cubierto cinco días previos a la fecha en que las instalaciones del Teatro Esperanza Iris sean utilizadas. En caso de cancelación del evento o incumplimiento de pago, el depósito en efectivo se tomará como compensación para cubrir los daños o perjuicios.
+Se deroga.
 
-XI. Por los servicios prestados en la Sala de Arte denominada "Antonio Ocampo Ramírez":
+*Derogado P.O. 8793 de fecha 12-Dic-2026*
+
+Se deroga.
+
+XI. Por los servicios prestados en la Sala de Arte denominada “Antonio Ocampo Ramírez”:
 
 a) Uso del Auditorio por día. 88.99 UMA
 
-Con la finalidad de promover el esparcimiento cultural en el Estado de Tabasco, se fijan las siguientes tarifas siempre que las instalaciones del Auditorio de la Sala de Arte denominada "Antonio Ocampo Ramírez" sean solicitadas para su uso por:
+Con la finalidad de promover el esparcimiento cultural en el Estado de Tabasco, se fijan las siguientes tarifas siempre que las instalaciones del Auditorio de la Sala de Arte denominada “Antonio Ocampo Ramírez” sean solicitadas para su uso por:
 
-(a) Escuelas privadas o Asociaciones
-
-Religiosas debidamente constituidas y registradas ante la autoridad competente. 61.61 UMA
+(a) Escuelas privadas o Asociaciones Religiosas debidamente constituidas y registradas ante la autoridad competente. 61.61 UMA
 
 (b) Academias o Instituciones de Arte. 47.92 UMA
 
-(c) Escuelas públicas o Instituciones
+(c) Escuelas públicas o Instituciones Gubernamentales. 34.23 UMA
 
-Gubernamentales. 34.23 UMA
-
-(d) Personas morales con fines no lucrativos a las que se refiere la fracción VI del artículo
-
-79 de la Ley del Impuesto sobre la Renta. 47.92 UMA
+(d) Personas morales con fines no lucrativos a las que se refiere la fracción VI del artículo 79 de la Ley del Impuesto sobre la Renta. 47.92 UMA
 
 b) Uso del Auditorio para ensayo por día: 34.23 UMA
 
-Con la finalidad de promover el esparcimiento cultural en el Estado de Tabasco, se fijan las siguientes tarifas siempre que las instalaciones del Auditorio de la Sala de Arte denominada "Antonio Ocampo Ramírez" sean solicitadas para su uso por:
+Con la finalidad de promover el esparcimiento cultural en el Estado de Tabasco, se fijan las siguientes tarifas siempre que las instalaciones del Auditorio de la Sala de Arte denominada “Antonio Ocampo Ramírez” sean solicitadas para su uso por:
 
-(a) Escuelas privadas o Asociaciones
-
-Religiosas debidamente constituidas y registradas ante la autoridad competente. 27.38 UMA
+(a) Escuelas privadas o Asociaciones Religiosas debidamente constituidas y registradas ante la autoridad competente. 27.38 UMA
 
 (b) Academias o Instituciones de Arte. 20.54 UMA
 
-(c) Escuelas públicas o Instituciones
+(c) Escuelas públicas o Instituciones Gubernamentales. 13.69 UMA
 
-Gubernamentales. 13.69 UMA
+(d) Personas morales con fines no lucrativos a las que se refiere la fracción VI del artículo 79 de la Ley del Impuesto sobre la Renta. 20.54 UMA
 
-(d) Personas morales con fines no lucrativos a las que se refiere la fracción VI del artículo
-
-79 de la Ley del Impuesto sobre la Renta. 20.54 UMA
-
-XII. Por los servicios prestados en el Museo de Historia de Tabasco "Casa de los Azulejos":
+XII. Por los servicios prestados en el Museo de Historia de Tabasco “Casa de los Azulejos”:
 
 a) Entrada general. 0.41 UMA
 
@@ -5262,15 +6390,9 @@ a) Entrada general. 0.41 UMA
 
 (b) Estudiante con credencial vigente que lo acredite como tal. 0.14 UMA
 
-(c) Adulto mayor con tarjeta expedida por el
+(c) Adulto mayor con tarjeta expedida por el Instituto Nacional de las Personas Adultas Mayores. 0.14 UMA
 
-Instituto Nacional de las Personas Adultas
-
-Mayores. 0.14 UMA
-
-XIII. Por el uso de espacio para cafetería ubicado en la Galería de Artes "El Jaguar
-
-Despertado" por mes. 27.38 UMA
+XIII. Por el uso de espacio para cafetería ubicado en la Galería de Artes “El Jaguar Despertado” por mes. 27.38 UMA
 
 a) Uso del espacio con mesas y sillas ubicadas en la planta baja, por día. 23.67 UMA
 
@@ -5278,29 +6400,21 @@ XIV. Por el uso de espacio para cafetería ubicado en la Casa de la Trova Tabasq
 
 a) Uso del espacio con mesas y sillas, por día. 23.67 UMA
 
-XV. Por el uso del espacio del Local 8 ubicado en el Centro de Investigaciones de la Cultura
+XV. Por el uso del espacio del Local 8 ubicado en el Centro de Investigaciones de la Cultura Olmeca y Maya por mes. 95.84 UMA
 
-Olmeca y Maya por mes. 95.84 UMA
+XVI. Por el uso del espacio de “Casa Mora” casa del escritor. Salón para ofrecer talleres literarios o de educación específica sobre letras, autores y libros, por día. 23.67 UMA
 
-XVI. Por el uso del espacio de "Casa Mora" casa del escritor. Salón para ofrecer talleres literarios o de educación específica sobre letras, autores y libros, por día. 23.67 UMA
+XVII. Uso de la plaza de la librería del Fondo de Cultura Económica “José Carlos Becerra”. 47.34 UMA
 
-XVII. Uso de la plaza de la librería del Fondo de
+*Reformada P.O. 8586 “L” de fecha 18-Dic-2024*
 
-Cultura Económica "José Carlos Becerra". 47.34 UMA
+XVIII. Por el uso del espacio del local 9 ubicado en el Centro de Investigaciones de la Cultura Olmeca y Maya, por mes. 598.69 UMA
 
-*REFORMADA, P.O. 18 DE DICIEMBRE DE 2024*
+*Reformada P.O. 8586 “L” de fecha 18-Dic-2024*
 
-XVIII. Por el uso del espacio del local 9 ubicado en el Centro de Investigaciones de la Cultura
+XIX. Por el uso del espacio del local 10 ubicado en el Centro de Investigaciones de la Cultura Olmeca y Maya, por mes. 138.19 UMA
 
-Olmeca y Maya, por mes. 598.69 UMA
-
-*REFORMADA, P.O. 18 DE DICIEMBRE DE 2024*
-
-XIX. Por el uso del espacio del local 10 ubicado en el Centro de Investigaciones de la Cultura
-
-Olmeca y Maya, por mes. 138.19 UMA
-
-*ADICIONADA, P.O. 25 DE OCTUBRE DE 2023*
+*Adicionado P.O. 8466 de fecha 25-Oct-2023*
 
 XX. Con la finalidad de promover el Registro correspondiente, se fijan las siguientes tarifas:
 
@@ -5312,687 +6426,1583 @@ Para el caso en que existan daños, deterioros o detrimentos distintos a los cau
 
 Con motivo de programas de promoción cultural, que emprenda el Gobierno del Estado, la Secretaría podrá exentar o en su caso reducir el pago de los derechos establecidos en el presente numeral.
 
-#### Capítulo DÉCIMO PRIMERO · DE LOS SERVICIOS PRESTADOS POR LA SECRETARÍA ANTICORRUPCIÓN Y BUEN GOBIERNO
+*Reformado P.O. 8692 “D” de fecha 24-Dic-2025*
+
+*Reformada P.O. 8065 “C” de fecha 21-Dic-2019*
+
+#### CAPÍTULO DÉCIMO PRIMERO · DE LOS SERVICIOS PRESTADOS POR LA SECRETARÍA ANTICORRUPCIÓN Y BUEN GOBIERNO
+
+*Reformado P.O. 8692 “D” de fecha 24-Dic-2025*
+
+*Reformada P.O. 8065 “C” de fecha 21-Dic-2019*
 
 ###### Artículo 99.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 24 DE DICIEMBRE DE 2025*
+Por los servicios prestados por la Secretaría Anticorrupción y Buen Gobierno, se causarán y pagarán los derechos siguientes:
 
-Por los servicios prestados por la Secretaría Anticorrupción y Buen Gobierno, se causarán y pagarán los derechos siguientes:
+*Reformado P.O. 8692 “D” de fecha 24-Dic-2025*
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 24 DE DICIEMBRE DE 2025*
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
 
-I. Por los trámites relacionados con el Registro Único de Contratistas del Estado de Tabasco:
+I. Por los trámites relacionados con el Registro Único de Contratistas del Estado de Tabasco:
 
-*REFORMADO, P.O. 21 DE DICIEMBRE DE 2021*
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
 
-a) Por inscripción:
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2024*
+a) Inscripción:
+
+*Reformada P.O. 8586 “L” de fecha 18-Dic-2024*
+
+*Adicionada P.O. Extraordinario 232 de fecha 21-Dic-2021*
 
 (a) Vigencia de 1 año. 40.0 UMA
 
-(b) (DEROGADO, P.O. 18 DE DICIEMBRE DE 2024)
+*Derogada P.O. 8586 “L” de fecha 18-Dic-2024*
 
-*REFORMADO, P.O. 21 DE DICIEMBRE DE 2021*
+*Adicionada P.O. Extraordinario 232 de fecha 21-Dic-2021*
 
-b) Por revalidación:
+(b) Se deroga.
 
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2024*
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
+
+b) Revalidación:
+
+*Reformada P.O. 8586 “L” de fecha 18-Dic-2024*
+
+*Adicionada P.O. Extraordinario 232 de fecha 21-Dic-2021*
 
 (a) Vigencia de 1 año. 35.0 UMA
 
-(b) (DEROGADO, P.O. 18 DE DICIEMBRE DE 2024)
+*Derogada P.O. 8586 “L” de fecha 18-Dic-2024*
 
-*REFORMADO, P.O. 21 DE DICIEMBRE DE 2021*
+*Adicionada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+(b) Se deroga.
+
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 c) Por aumento de capital o especialidades. 15.00 UMA
 
-*REFORMADO, P.O. 21 DE DICIEMBRE DE 2021*
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
 
-d) ) (sic) Por modificación menor 10.00 UMA
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
-*REFORMADO, P.O. 21 DE DICIEMBRE DE 2021*
+d) Por modificación menor. 10.00 UMA
 
-e) Por reposición de cédula. 2.00 UMA
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 24 DE DICIEMBRE DE 2025*
+*Adicionada P.O. 8065 “C” de fecha 21-Dic-2019*
+
+e) Por reposicion de cédula 2.0 UMA
+
+*Reformado P.O. 8692 “D” de fecha 24-Dic-2025*
 
 II. Por los trámites relacionados con la constancia de no inhabilitación:
 
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2024*
+*Reformada P.O. 8586 “L” de fecha 18-Dic-2024*
+
+*Reformado P.O. 7753 Spto. C 24-Dic-2016*
 
 a) Expedición. 5.0 UMA
 
-*REFORMADO, P.O. 24 DE DICIEMBRE DE 2016*
+*Reformado P.O. 7753 Spto. C 24-Dic-2016*
 
 b) Por reimpresión de constancia, siempre que se solicite en el mismo año calendario en la que se haya expedido. 1.50 UMA
 
-#### Capítulo DÉCIMO SEGUNDO · DE LOS SERVICIOS PRESTADOS POR LA SECRETARÍA DE ENERGÍA, RECURSOS NATURALES Y PROTECCIÓN AMBIENTAL Y SUS ÓRGANOS DESCONCENTRADOS
+*Derogado P.O. 8065 “C” de fecha 21-Dic-2019*
 
-##### Sección PRIMERA · Sección PRIMERA
+#### CAPÍTULO DÉCIMO SEGUNDO · Se deroga
+
+*Derogado P.O. 8065 “C” de fecha 21-Dic-2019*
+
+##### SECCIÓN PRIMERA · Se deroga
+
+*Derogado P.O. 8065 “C” de fecha 21-Dic-2019*
 
 ###### Artículo 100.
 
-(DEROGADO, P.O. 21 DE DICIEMBRE DE 2019)
+Se deroga
 
-##### Sección SEGUNDA · Sección SEGUNDA
+*Derogado P.O. 8065 “C” de fecha 21-Dic-2019*
+
+##### SECCIÓN SEGUNDA · Se deroga
+
+*Derogado P.O. 8065 “C” de fecha 21-Dic-2019*
 
 ###### Artículo 101.
 
-(DEROGADO, P.O. 21 DE DICIEMBRE DE 2019)
+Se deroga
 
-#### Capítulo DÉCIMO TERCERO · DE LOS SERVICIOS PRESTADOS POR LA CONSEJERÍA JURÍDICA DEL PODER EJECUTIVO DEL ESTADO
+*Reformada P.O. 8586 “L” de fecha 18-Dic-2024*
 
-##### Sección ÚNICA · CONSEJERÍA JURÍDICA DEL PODER EJECUTIVO DEL ESTADO
+#### CAPÍTULO DÉCIMO TERCERO · DE LOS SERVICIOS PRESTADOS POR LA CONSEJERÍA JURÍDICA DEL PODER EJECUTIVO DEL ESTADO
+
+*Reformada P.O. 8586 “L” de fecha 18-Dic-2024*
+
+##### SECCIÓN ÚNICA · CONSEJERÍA JURÍDICA DEL PODER EJECUTIVO DEL ESTADO
+
+*Reformado P.O. 8692 “D” de fecha 24-Dic-2025*
+
+*Reformada P.O. 8586 “L” de fecha 18-Dic-2024*
 
 ###### Artículo 102.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 24 DE DICIEMBRE DE 2025*
-
 Por los servicios prestados por la Consejería Jurídica del Poder Ejecutivo del Estado, se causará y pagará el derecho siguiente:
 
-*REFORMADA, P.O. 24 DE DICIEMBRE DE 2025*
+*Reformado P.O. 8692 “D” de fecha 24-Dic-2025*
 
-I. Por el trámite de la opinión favorable expedida por la persona Titular del Poder Ejecutivo señalada en el artículo 39 de la Ley Federal de Armas de Fuego y Explosivos, relacionada con las actividades, operaciones industriales y comerciales previstas en el artículo 41 de la referida ley, y vinculadas al permiso otorgado por la Secretaría de la Defensa
+*Reformado P.O. Extraordinario 196 de fecha 18-Dic-2020*
 
-Nacional. 97.0 UMA
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
-II. (DEROGADA, P.O. 24 DE DICIEMBRE DE 2025)
+I. Por el trámite de la opinión favorable expedida por la persona Titular del Poder Ejecutivo señalada en el artículo 39 de la Ley Federal de Armas de Fuego y Explosivos, relacionada con las actividades, operaciones industriales y comerciales previstas en el artículo 41 de la referida ley, y vinculadas al permiso otorgado por la Secretaría de la Defensa Nacional. 97.0 UMA
 
-#### Capítulo DÉCIMO CUARTO · ORGANISMOS DESCENTRALIZADOS
+*Derogado P.O. 8692 “D” de fecha 24-Dic-2025*
 
-##### Sección PRIMERA · INSTITUTO DE SEGURIDAD SOCIAL DEL ESTADO DE TABASCO
+*Reformado P.O. Extraordinario 196 de fecha 18-Dic-2020*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
+
+II. Se deroga.
+
+#### CAPÍTULO DÉCIMO CUARTO · ORGANISMOS DESCENTRALIZADOS
+
+*Reformado P.O. 7753 Spto. C 24-Dic-2016*
+
+##### SECCIÓN PRIMERA · INSTITUTO DE SEGURIDAD SOCIAL DEL ESTADO DE TABASCO
+
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Reformado P.O. 7753 Spto. C 24-Dic-2016*
 
 ###### Artículo 103.
 
-*REFORMADO, P.O. 21 DE DICIEMBRE DE 2021*
-
 Por los servicios prestados por el Instituto de Seguridad Social del Estado de Tabasco, organismo descentralizado del Gobierno del Estado, se causarán y pagarán los derechos siguientes:
+
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Reformado P.O. 8065 “C” de fecha 21-Dic-2019*
+
+*Reformado P.O. 7753 Spto. C 24-Dic-2016*
 
 I. Uso de la sala velatoria. 66.33 UMA
 
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Reformado P.O. 8065 “C” de fecha 21-Dic-2019*
+
+*Reformado P.O. 7753 Spto. C 24-Dic-2016*
+
 II. Contratación únicamente de sala velatoria. 91.73 UMA
+
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Reformado P.O. 8065 “C” de fecha 21-Dic-2019*
+
+*Reformado P.O. 7753 Spto. C 24-Dic-2016*
 
 III. Uso de la sala velatoria con sala de descanso. 118.36 UMA
 
-IV. Embalsamamiento de cadáveres de personas. 29.59 UMA
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
 
-V. Embalsamamiento de cadáveres de personas provenientes del Servicio Médico Forense del Estado. 37.88 UMA
+*Reformado P.O. 8065 “C” de fecha 21-Dic-2019*
+
+*Reformado P.O. 7753 Spto. C 24-Dic-2016*
+
+IV. Embalsamamiento de cadáveres de personas. 29.56 UMA
+
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Reformado P.O. 8065 “C” de fecha 21-Dic-2019*
+
+*Reformado P.O. 7753 Spto. C 24-Dic-2016*
+
+V. Embalsamamiento de cadáveres de personas provientes del Servicio Médico Forense del Estado. 37.88 UMA
+
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Reformado P.O. 8065 “C” de fecha 21-Dic-2019*
+
+*Reformado P.O. 7753 Spto. C 24-Dic-2016*
 
 VI. Servicio de cremación de cadáveres de personas (público en general). 100.61 UMA
 
-VII. Servicio de cremación de cadáveres de personas (derechohabiente). 94.69 UMA
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Reformado P.O. 8065 “C” de fecha 21-Dic-2019*
+
+*Reformado P.O. 7753 Spto. C 24-Dic-2016*
+
+VII. Servicio de cremación de cadáveres de personas (público en general). 94.69 UMA
+
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Reformado P.O. 8065 “C” de fecha 21-Dic-2019*
+
+*Reformado P.O. 7753 Spto. C 24-Dic-2016*
 
 VIII. Servicio de cremación a funeraria particular. 106.53 UMA
 
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Reformado P.O. 8065 “C” de fecha 21-Dic-2019*
+
+*Reformado P.O. 7753 Spto. C 24-Dic-2016*
+
 IX. Servicio de carroza para cortejo fúnebre. 10.66 UMA
+
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Reformado P.O. 8065 “C” de fecha 21-Dic-2019*
+
+*Reformado P.O. 7753 Spto. C 24-Dic-2016*
 
 X. Uso de equipo de velación en domicilio. 7.70 UMA
 
-XI. Servicio de traslados de cadáveres de personas (costo por kilómetro). 0.27 UMA
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
 
-XII. Ingreso al Centro de Cuidado del Adulto Mayor (CECUIDAM) para el público en general con dos alimentos por mes. 21.31 UMA
+*Adicionado P.O. 8065 “C” de fecha 21-Dic-2019*
 
-XIII. Ingreso al Centro de Cuidado del Adulto Mayor (CECUIDAM) para el público en general con un alimento por mes. 10.65 UMA
+XI. Servicio de traslado de cadáveres de personas (costo por kilómetro). 0.27 UMA
+
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Adicionado P.O. 8065 “C” de fecha 21-Dic-2019*
+
+XII. Ingreso al Centro Ciudadano del Adulto Mayor (CECUIDAM) para el público en general con dos alimentos al mes. 21.31 UMA
+
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Adicionado P.O. 8065 “C” de fecha 21-Dic-2019*
+
+XIII. Ingreso al Centro Ciudadano del Adulto Mayor (CECUIDAM) para el público em general con un alimento por mes. 10.65 UMA
+
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Adicionado P.O. 8065 “C” de fecha 21-Dic-2019*
 
 XIV. Talleres para adultos mayores del CECUIDAM, se cobrará el derecho al mes. 2.36 UMA
 
-*ADICIONADA, P.O. 28 DE DICIEMBRE DE 2022*
+*Adicionado P.O. 8380 “H” de fecha 28-Dic-2022*
 
 XV. Inscripción Anual Centro de Atención Infantil (CAI) ISSET. 15.59 UMA
 
-*REFORMADA, P.O. 20 DE DICIEMBRE DE 2023*
+*Reformado P.O. 8482 “J” de fecha 20-Dic-2023*
+
+*Adicionado P.O. 8380 “H” de fecha 28-Dic-2022*
 
 XVI. Servicio mensual Centro de Atención Infantil (CAI) Particular. 31.81 UMA
 
-*ADICIONADA, P.O. 28 DE DICIEMBRE DE 2022*
+*Adicionado P.O. 8380 “H” de fecha 28-Dic-2022*
 
-XVII. Servicio mensual Centro de Atención Infantil (CAI) lista de raya, contratos o supernumerarios ISSET. 10.92 UMA
+XVII. Servicio mensual Centro de Atención Infantil (CAI) lista de reya, contratos o supernumerarios ISSET. 10.92 UMA
 
-*ADICIONADA, P.O. 11 DE ABRIL DE 2026*
+*Adicionada P.O. 8723 “N” 11-Abril-2026*
 
-XVIII. Constancia de vigencia de derechos (afiliación-no afiliación). 1.022 UMA
+XVIII. Constancia de vigência de derechos (afiliación-no afiliación) 1.022 UMA
+
+*Derogado P.O. 7753 Spto. C 24-Dic-2016*
 
 ###### Artículo 104.
 
-(DEROGADO, P.O. 24 DE DICIEMBRE DE 2016)
+Se deroga.
+
+*Derogado P.O. 7753 Spto. C 24-Dic-2016*
 
 ###### Artículo 105.
 
-(DEROGADO, P.O. 24 DE DICIEMBRE DE 2016)
+Se deroga.
+
+*Derogado P.O. 7753 Spto. C 24-Dic-2016*
 
 ###### Artículo 106.
 
-(DEROGADO, P.O. 24 DE DICIEMBRE DE 2016)
+Se deroga
+
+*Derogado P.O. 7753 Spto. C 24-Dic-2016*
 
 ###### Artículo 107.
 
-(DEROGADO, P.O. 24 DE DICIEMBRE DE 2016)
+Se deroga.
+
+*Derogado P.O. 7753 Spto. C 24-Dic-2016*
 
 ###### Artículo 108.
 
-(DEROGADO, P.O. 24 DE DICIEMBRE DE 2016)
+Se deroga.
+
+*Derogado P.O. 7753 Spto. C 24-Dic-2016*
 
 ###### Artículo 109.
 
-(DEROGADO, P.O. 24 DE DICIEMBRE DE 2016)
+Se deroga.
 
-##### Sección SEGUNDA · INSTITUTO DE PROTECCIÓN CIVIL
+##### SECCIÓN SEGUNDA · INSTITUTO DE PROTECCIÓN CIVIL
+
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Reformado P.O. Extraordinario 196 de fecha 18-Dic-2020*
 
 ###### Artículo 110.
 
-*REFORMADO, P.O. 21 DE DICIEMBRE DE 2021*
-
 Por los servicios prestados por el Instituto de Protección Civil del Estado de Tabasco, se causarán y pagarán los derechos siguientes:
+
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Reformado P.O. Extraordinario 196 de fecha 18-Dic-2020*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 I. Dictamen y autorización de programas internos de protección civil:
 
-a) Edificaciones de 10 a 20,000 metros cuadrados. 100.00 UMA
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
 
-b) Edificaciones de 20,001 a 60,000 metros cuadrados. 110.00 UMA
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
 
-c) Edificaciones de 60,001 a 100,000 metros cuadrados. 120.00 UMA
+a) Edificaciones de 0,01 a 100 metros cuadrados construidos. 30.00 UMA
 
-d) Edificaciones de 100,001 metros cuadrados en adelante. 130.00 UMA
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
 
-II. Renovación de dictamen y autorización de programas internos de protección civil. 50.00 UMA
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Adicionado P.O. Extraordinario 196 de fecha 18-Dic-2020*
+
+b) Edificaciones de 100.01 a 600 metros cuadrados construidos. 50.00 UMA
+
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
+
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Adicionado P.O. Extraordinario 196 de fecha 18-Dic-2020*
+
+c) Edificaciones de 600.01 a 1,000 metros cuadrados construidos. 70.00 UMA
+
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
+
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Adicionado P.O. Extraordinario 196 de fecha 18-Dic-2020*
+
+d) Edificaciones de 1,000.01 a 1,500 metros cuadrados construidos. 90.00 UMA
+
+*Adicionado P.O. 8793 de fecha 12-Dic-2026*
+
+e) Edificaciones de 1,500.01 a 3,000 metros cuadrados construidos. 100.00 UMA
+
+*Adicionado P.O. 8793 de fecha 12-Dic-2026*
+
+f) Edificaciones de 3,000.00 metros cuadrados construidos en adelante. 120.00 UMA
+
+*Derogado P.O. 8793 de fecha 12-Dic-2026*
+
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Reformado P.O. Extraordinario 196 de fecha 18-Dic-2020*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
+
+II. Se deroga.
+
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Reformado P.O. Extraordinario 196 de fecha 18-Dic-2020*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 III. Dictamen y autorización de planes de contingencia. 50.00 UMA
 
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Reformado P.O. Extraordinario 196 de fecha 18-Dic-2020*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
+
 IV. Dictamen y autorización de programas de prevención de accidentes. 50.00 UMA
+
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Reformado P.O. Extraordinario 196 de fecha 18-Dic-2020*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 V. Dictamen y autorización de plan de respuesta a emergencias. 20.00 UMA
 
-VI. Constancias de afectaciones en el ámbito de competencia del Instituto:
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
 
-a) De dos a tres meses posterior a la emergencia. 1.00 UMA
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
 
-b) De tres meses en adelante. 5.00 UMA
+*Reformado P.O. Extraordinario 196 de fecha 18-Dic-2020*
 
-No se cobrará por emisión de las constancias de afectaciones a que se refiere la presente fracción durante la vigencia de la Declaratoria de Emergencia y hasta un mes posterior al cierre de la misma.
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
-VII. Estudio de prefactibilidad de análisis de riesgo. 100.00 UMA
+VI. Constancias de afectaciones en el ámbito de competencia del Instituto a partir de dos meses posterior a la emergencia. 3.0 UMA
 
-*REFORMADA, P.O. 28 DE DICIEMBRE DE 2022*
+*Derogado P.O. 8793 de fecha 12-Dic-2026*
+
+*Adicionada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+a) Se deroga.
+
+*Derogado P.O. 8793 de fecha 12-Dic-2026*
+
+*Adicionada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+b) Se deroga.
+
+*Adicionada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+No se cobrará por emisión de las constâncias de afectaciones a que se refiere la presente fracción durante la vigência de la Declaratoria de Emergencia y hasta um mês posterior al cierre de la misma.
+
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
+
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Reformado P.O. Extraordinario 196 de fecha 18-Dic-2020*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
+
+VII. Estudio de prefactibilidad de análisis de riesgo: 100.00 UMA
+
+a) Habitacional. 150.00 UMA
+
+b) Comercio y servicios. 175.00 UMA
+
+c) Industriales y agroindustriales. 200.00 UMA
+
+d) Equipamiento urbano y rural. 150.00 UMA
+
+e) Desarrollo de usos mixtos. 250.00 UMA
+
+*Reformado P.O. 8380 “H” de fecha 28-Dic-2022*
+
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Reformado P.O. Extraordinario 196 de fecha 18-Dic-2020*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 VIII. Dictamen de seguridad e inspección en edificaciones:
 
-a) Edificaciones de 0.01 a 50 metros cuadrados. 60.00 UMA
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
 
-b) Edificaciones de 50.01 a 100 metros cuadrados. 100.00 UMA
+a) Inmuebles de 0.01 a 100 metros cuadrados. 30.00 UMA
 
-c) Edificaciones de 100.01 a 150 metros cuadrados. 125.00 UMA
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
 
-d) Edificaciones de 150.01 a 200 metros cuadrados. 150.00 UMA
+b) Inmuebles de 100.01 a 300 metros cuadrados. 60.00 UMA
 
-e) Edificaciones de 200.01 a 250 metros cuadrados. 200.00 UMA
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
 
-f) Edificaciones de 250.01 a 300 metros cuadrados. 250.00 UMA
+c) Inmuebles de 300.01 a 600 metros cuadrados. 90.00 UMA
 
-g) Edificaciones de 300.01 a 500 metros cuadrados. 300.00 UMA
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
 
-h) Edificaciones de 500.01 en adelante 350.00 UMA
+d) Inmuebles de 600.01 a 800 metros cuadrados. 150.00 UMA
 
-IX. (DEROGADA, P.O. 28 DE DICIEMBRE DE 2022)
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
 
-X. (DEROGADA, P.O. 28 DE DICIEMBRE DE 2022)
+e) Inmuebles de 800.01 a 1000 metros cuadrados. 200.00 UMA
 
-XI. (DEROGADA, P.O. 28 DE DICIEMBRE DE 2022)
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
 
-XII. (DEROGADA, P.O. 28 DE DICIEMBRE DE 2022)
+f) Inmuebles de 1000.01 a 1,500 metros cuadrados. 250.00 UMA
 
-XIII. (DEROGADA, P.O. 28 DE DICIEMBRE DE 2022)
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
 
-XIV. (DEROGADA, P.O. 28 DE DICIEMBRE DE 2022)
+g) Inmuebles de 1,500.01 a 3,000 metros cuadrados. 300.00 UMA
 
-XV. (DEROGADA, P.O. 28 DE DICIEMBRE DE 2022)
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
 
-XVI. Renovación del dictamen de seguridad e inspección en edificaciones sin modificaciones que se encuentren operando. 50.00 UMA
+h) Inmuebles de 3,000 metros cuadrados en adelante. 350.0 UMA
 
-*REFORMADA, P.O. 28 DE DICIEMBRE DE 2022*
+*Derogado P.O. 8380 “H” de fecha 28-Dic-2022*
 
-XVII. Dictamen de riesgo en predios:
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
 
-a) Predios de 0.01 a 1.00 hectárea. 60.00 UMA
+*Reformado P.O. Extraordinario 196 de fecha 18-Dic-2020*
 
-b) Predios de 1.01 a 5.00 hectáreas. 100.00 UMA
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
-c) Predios de 5.01 a 10.00 hectáreas. 150.00 UMA
+IX. Se deroga.
 
-d) Predios de 10.01 a 20.00 hectáreas. 200.00 UMA
+*Derogado P.O. 8380 “H” de fecha 28-Dic-2022*
 
-e) Predios de 20.01 a 50.00 hectáreas. 300.00 UMA
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
 
-f) Predios de 50.01 a 100.00 hectáreas. 400.00 UMA
+*Reformado P.O. Extraordinario 196 de fecha 18-Dic-2020*
 
-g) Predios de 100.01 a 200.00 hectáreas. 500.00 UMA
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
-h) Predios de 200.01 a 300.00 hectáreas. 600.00 UMA
+X. Se deroga.
 
-i) Predios de 300.01 a 400.00 hectáreas. 700.00 UMA
+*Derogado P.O. 8380 “H” de fecha 28-Dic-2022*
 
-j) Predios de 400.01 a 500.00 hectáreas. 800.00 UMA
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
 
-k) Predios de 500.01 a 600.00 hectáreas. 900.00 UMA
+*Reformado P.O. Extraordinario 196 de fecha 18-Dic-2020*
 
-l) Predios de 600.01 a 700.00 hectáreas. 1,000.00 UMA
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
-m) Predios de 700.01 a 800.00 hectáreas. 1,100.00 UMA
+XI. Se deroga.
 
-n) Predios de 800.01 a 900.00 hectáreas. 1,200.00 UMA
+*DerogadoP.O. 8380 “H” de fecha 28-Dic-2022*
 
-o) Predios de 900,01 a 1,000 hectáreas. 1,300.00 UMA
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
 
-En predios con más de 1,000 hectáreas, por cada 50 hectáreas adicionales se cobrará 450.00 UMA.
+*Reformado P.O. Extraordinario 196 de fecha 18-Dic-2020*
 
-XVIII. (DEROGADA, P.O. 28 DE DICIEMBRE DE 2022)
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
-XIX. (DEROGADA, P.O. 28 DE DICIEMBRE DE 2022)
+XII. Se deroga.
 
-XX. (DEROGADA, P.O. 28 DE DICIEMBRE DE 2022)
+*Derogado P.O. 8380 “H” de fecha 28-Dic-2022*
 
-XXI. (DEROGADA, P.O. 28 DE DICIEMBRE DE 2022)
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
 
-XXII. (DEROGADA, P.O. 28 DE DICIEMBRE DE 2022)
+*Reformado P.O. Extraordinario 196 de fecha 18-Dic-2020*
 
-XXIII. (DEROGADA, P.O. 28 DE DICIEMBRE DE 2022)
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
-XXIV. (DEROGADA, P.O. 28 DE DICIEMBRE DE 2022)
+XIII. Se deroga.
 
-XXV. (DEROGADA, P.O. 28 DE DICIEMBRE DE 2022)
+*Derogado P.O. 8380 “H” de fecha 28-Dic-2022*
 
-XXVI. (DEROGADA, P.O. 28 DE DICIEMBRE DE 2022)
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
 
-XXVII. (DEROGADA, P.O. 28 DE DICIEMBRE DE 2022)
+*Reformado P.O. Extraordinario 196 de fecha 18-Dic-2020*
 
-XXVIII. (DEROGADA, P.O. 28 DE DICIEMBRE DE 2022)
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
-XXIX. (DEROGADA, P.O. 28 DE DICIEMBRE DE 2022)
+XIV. Se deroga.
 
-XXX. (DEROGADA, P.O. 28 DE DICIEMBRE DE 2022)
+*Derogado P.O. 8380 “H” de fecha 28-Dic-2022*
 
-XXXI. (DEROGADA, P.O. 28 DE DICIEMBRE DE 2022)
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Reformado P.O. Extraordinario 196 de fecha 18-Dic-2020*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
+
+XV. Se deroga.
+
+*Derogado P.O. 8793 de fecha 12-Dic-2026*
+
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Reformado P.O. Extraordinario 196 de fecha 18-Dic-2020*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
+
+XVI. Se deroga.
+
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
+
+*Reformado P.O. 8380 “H” de fecha 28-Dic-2022*
+
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Reformado P.O. Extraordinario 196 de fecha 18-Dic-2020*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
+
+XVII. Dictamen de Riesgo en Predios:
+
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
+
+a) Predios de 0.01 a 1,000.00 metros cuadrados. 50.00 UMA
+
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
+
+b) Predios de 1,000.01 a 5,000.00 metros cuadrados. 150.00 UMA
+
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
+
+c) Predios de 5,000.01 metros cuadrados a 1.00 hectáreas. 250.00 UMA
+
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
+
+d) Predios de 1.01 a 10.00 hectáreas. 350.00 UMA
+
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
+
+e) Predios de 10.01 a 100.00 hectáreas. 500.00 UMA
+
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
+
+f) Predios de 100.01 a 1,000.00 hectáreas. 1,000.00 UMA
+
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
+
+g) Predios de más de 1,000 hectáreas. 1,200.00 UMA
+
+*Derogado P.O. 8793 de fecha 12-Dic-2026*
+
+h) Se deroga.
+
+*Derogado P.O. 8793 de fecha 12-Dic-2026*
+
+i) Se deroga.
+
+*Derogado P.O. 8793 de fecha 12-Dic-2026*
+
+j) Se deroga.
+
+*Derogado P.O. 8793 de fecha 12-Dic-2026*
+
+k) Se deroga.
+
+*Derogado P.O. 8793 de fecha 12-Dic-2026*
+
+l) Se deroga.
+
+*Derogado P.O. 8793 de fecha 12-Dic-2026*
+
+m) Se deroga.
+
+*Derogado P.O. 8793 de fecha 12-Dic-2026*
+
+n) Se deroga.
+
+*Derogado P.O. 8793 de fecha 12-Dic-2026*
+
+o) Se deroga.
+
+*Derogado P.O. 8793 de fecha 12-Dic-2026*
+
+Se deroga.
+
+*Derogado P.O. 8380 “H” de fecha 28-Dic-2022*
+
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Reformado P.O. Extraordinario 196 de fecha 18-Dic-2020*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
+
+XVIII. Se deroga.
+
+*Derogado P.O. 8380 “H” de fecha 28-Dic-2022*
+
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Reformado P.O. Extraordinario 196 de fecha 18-Dic-2020*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
+
+XIX. Se deroga.
+
+*Derogado P.O. 8380 “H” de fecha 28-Dic-2022*
+
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Reformado P.O. Extraordinario 196 de fecha 18-Dic-2020*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
+
+XX. Se deroga.
+
+*Derogado P.O. 8380 “H” de fecha 28-Dic-2022*
+
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Reformado P.O. Extraordinario 196 de fecha 18-Dic-2020*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
+
+XXI. Se deroga.
+
+*Derogado P.O. 8380 “H” de fecha 28-Dic-2022*
+
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Reformado P.O. Extraordinario 196 de fecha 18-Dic-2020*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
+
+XXII. Se deroga.
+
+*Derogado P.O. 8380 “H” de fecha 28-Dic-2022*
+
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Reformado P.O. Extraordinario 196 de fecha 18-Dic-2020*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
+
+XXIII. Se deroga.
+
+*Derogado P.O. 8380 “H” de fecha 28-Dic-2022*
+
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Reformado P.O. Extraordinario 196 de fecha 18-Dic-2020*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
+
+XXIV. Se deroga.
+
+*Derogado P.O. 8380 “H” de fecha 28-Dic-2022*
+
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Reformado P.O. Extraordinario 196 de fecha 18-Dic-2020*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
+
+XXV. Se deroga.
+
+*Derogado P.O. 8380 “H” de fecha 28-Dic-2022*
+
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Reformado P.O. Extraordinario 196 de fecha 18-Dic-2020*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
+
+XXVI. Se deroga.
+
+*Derogado P.O. 8380 “H” de fecha 28-Dic-2022*
+
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Reformado P.O. Extraordinario 196 de fecha 18-Dic-2020*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
+
+XXVII. Se deroga.
+
+*Derogado P.O. 8380 “H” de fecha 28-Dic-2022*
+
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Reformado P.O. Extraordinario 196 de fecha 18-Dic-2020*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
+
+XXVIII. Se deroga.
+
+*Derogado P.O. 8380 “H” de fecha 28-Dic-2022*
+
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Reformado P.O. Extraordinario 196 de fecha 18-Dic-2020*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
+
+XXIX. Se deroga.
+
+*Derogado P.O. 8380 “H” de fecha 28-Dic-2022*
+
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Reformado P.O. Extraordinario 196 de fecha 18-Dic-2020*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
+
+XXX. Se deroga.
+
+*Derogado P.O. 8380 “H” de fecha 28-Dic-2022*
+
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Reformado P.O. Extraordinario 196 de fecha 18-Dic-2020*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
+
+XXXI. Se deroga.
+
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Reformado P.O. Extraordinario 196 de fecha 18-Dic-2020*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 XXXII. Resguardo de eventos socio-organizativos por un tiempo máximo de 8 horas:
 
-a) De 80 a 1,000 personas. 50.00 UMA
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
 
-b) De 1,001 a 3,000 personas. 100.00 UMA
+*Adicionada P.O. Extraordinario 232 de fecha 21-Dic-2021*
 
-c) De 3,001 a 5,000 personas. 150.00 UMA
+a) De 80 a 1,000 personas. 60.00 UMA
 
-d) De 5,001 a 7,000 personas. 200.00 UMA
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
 
-d) (sic) De 7,001 a 9,000 personas. 400.00 UMA
+*Adicionada P.O. Extraordinario 232 de fecha 21-Dic-2021*
 
-XXXIII. Autorización de registro como terceros acreditados a organizaciones civiles, empresas, capacitadoras e instructores independientes en materia de protección civil 100.00 UMA
+b) De 1,001 a 3,000 personas. 120.00 UMA
 
-XXXIV. Renovación de registro como terceros acreditados a organizaciones civiles, empresas, capacitadoras e instructores independientes en materia de protección civil. 50.00 UMA
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
+
+*Adicionada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+c) De 3,001 a 5,000 personas. 170.00 UMA
+
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
+
+*Adicionada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+d) De 5,001 a 7,000 personas. 220.00 UMA
+
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
+
+*Adicionada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+e) De 7,001 a 9,000 personas. 450.00 UMA
+
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Reformado P.O. Extraordinario 196 de fecha 18-Dic-2020*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
+
+XXXIII. Autorización de registro como terceros acreditados a organizaciones civiles, empresas, capacitadoras e instructores independientes en materia de protección civil. 100.00 UMA
+
+*Derogado P.O. 8793 de fecha 12-Dic-2026*
+
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Reformado P.O. Extraordinario 196 de fecha 18-Dic-2020*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
+
+XXXIV. Se deroga.
+
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Reformado P.O. Extraordinario 196 de fecha 18-Dic-2020*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 XXXV. Cursos de capacitación, adiestramiento y actualización que se imparten al personal de los establecimientos de nueva creación o que se encuentren operando, sean estos públicos o privados, por persona:
 
-a) Curso básico de primeros auxilios. 5.00 UMA
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
 
-b) Curso avanzado de primeros auxilios. 7.00 UMA
+*Adicionada P.O. Extraordinario 232 de fecha 21-Dic-2021*
 
-c) Curso de prevención y control de incendios. 5.00 UMA
+a) Curso básico de primeiros auxílios. 10.00 UMA
 
-d) Curso avanzado de prevención y control de incendios. 7.00 UMA
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
 
-e) Curso de simulacro de evacuación. 5.00 UMA
+*Adicionada P.O. Extraordinario 232 de fecha 21-Dic-2021*
 
-f) Curso de brigadas internas de protección civil. 5.00 UMA
+b) Curso avanzado de primeiros auxílios. 10.00 UMA
 
-g) Curso de señales y avisos para la protección civil. 5.00 UMA
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
 
-h) Curso de antecedentes del Sistema Nacional de Protección Civil. 5.00 UMA
+*Adicionada P.O. Extraordinario 232 de fecha 21-Dic-2021*
 
-i) Curso de tipos de riesgos que afectan a la población. 5.00 UMA
+c) Curso de prevención y control de incendios. 10.00 UMA
 
-j) Curso en elaboración de programas internos de protección civil. 5.00 UMA
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
 
-k) Curso de búsqueda y rescate. 5.00 UMA
+*Adicionada P.O. Extraordinario 232 de fecha 21-Dic-2021*
 
-l) Curso en Atlas de Riesgos. 5.00 UMA
+d) Curso avanzado de prevención y control de incêndios. 10.00 UMA
 
-m) Curso de evacuación de inmuebles. 5.00 UMA
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
 
-n) Curso en sistema de alerta temprana 5.00 UMA
+*Adicionada P.O. Extraordinario 232 de fecha 21-Dic-2021*
 
-ñ) Curso de identificación de fallas estructurales. 5.00 UMA
+e) Curso de simulacro de evacuación. 10.00 UMA
 
-o) Curso de primeros auxilios psicológicos en emergencia y desastre. 5.00 UMA
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
 
-*ADICIONADO, P.O. 28 DE DICIEMBRE DE 2022*
+*Adicionada P.O. Extraordinario 232 de fecha 21-Dic-2021*
 
-p) Curso para el manejo de motores fuera de borda. 5.00 UMA
+f) Curso de brigadas internas de protección civil. 10.00 UMA
 
-*ADICIONADO, P.O. 28 DE DICIEMBRE DE 2022*
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
 
-q) Cursos especiales de protección civil. 18.00 UMA
+*Adicionada P.O. Extraordinario 232 de fecha 21-Dic-2021*
 
-En caso de agrupar un número mínimo de 10 personas hasta un máximo de 50, se cobrará 4.00 UMA por persona.
+g) Curso de señales y avisos para la protección civil. 10.00 UMA
+
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
+
+*Adicionada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+h) Curso de antecedentes del Sistema Nacional de Protección Civil. 10.00 UMA
+
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
+
+*Adicionada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+i) Curso de tipos de riesgos que afectan a la población. 10.00 UMA
+
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
+
+*Adicionada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+j) Curso en elaboración de programas internos de protección civil. 10.00 UMA
+
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
+
+*Adicionada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+k) Curso de búsqueda y rescate. 10.00 UMA
+
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
+
+*Adicionada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+l) Curso en Atlas de Riesgos. 10.00 UMA
+
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
+
+*Adicionada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+m) Curso de evacuación de inmuebles. 10.00 UMA
+
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
+
+*Adicionada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+n) Curso em sistema de alerta temprana. 10.00 UMA
+
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
+
+*Adicionada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+ñ) Curso de identificación de fallas estructurales. 10.00 UMA
+
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
+
+*Adicionada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+o) Curso de primeiros auxílios psicológicos em emergência y desastre. 10.00 UMA
+
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
+
+*Adicionado P.O. 8380 “H” de fecha 28-Dic-2022*
+
+p) Curso para el manejo de motores fuera de borda. 10.00 UMA
+
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
+
+*Adicionado P.O. 8380 “H” de fecha 28-Dic-2022*
+
+q) Cursos especiales de protección civil. 10.00 UMA
+
+*Derogado P.O. 8793 de fecha 12-Dic-2026*
+
+*Adicionada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+Se deroga.
+
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Reformado P.O. Extraordinario 196 de fecha 18-Dic-2020*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 XXXVI. Dictamen para la emisión de opinión por parte del Gobernador Constitucional del Estado, para el uso de sustancias explosivas en la industria y en los centros artesanales, como requisito para que la Secretaría de la Defensa Nacional otorgue el permiso correspondiente:
 
-*REFORMADO, P.O. 28 DE DICIEMBRE DE 2022*
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
 
-a) Sobre predios de 10 a 200 metros cuadrados. 15.00 UMA
+*Reformado P.O. 8380 “H” de fecha 28-Dic-2022*
 
-*REFORMADO, P.O. 28 DE DICIEMBRE DE 2022*
+a) Sobre predios de 0.01 a 100 metros cuadrados. 50.00 UMA
 
-b) Sobre predios de 201 a 500 metros cuadrados. 100.00 UMA
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
 
-*REFORMADO, P.O. 28 DE DICIEMBRE DE 2022*
+*Reformado P.O. 8380 “H” de fecha 28-Dic-2022*
 
-c) Sobre predios de 501 a 1,000 metros cuadrados. 125.00 UMA
+b) Sobre predios de 101 a 1,000 metros cuadrados. 100.00 UMA
 
-*REFORMADO, P.O. 28 DE DICIEMBRE DE 2022*
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
 
-d) Sobre predios de 1,001 a 10,000 metros cuadrados. 150.00 UMA
+*Reformado P.O. 8380 “H” de fecha 28-Dic-2022*
 
-*REFORMADO, P.O. 28 DE DICIEMBRE DE 2022*
+c) Sobre predios de 1,001 a 5,000 metros cuadrados. 200.00 UMA
 
-e) Sobre predios de 10,001 a 50,000 metros cuadrados. 200.00 UMA
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
 
-*REFORMADO, P.O. 28 DE DICIEMBRE DE 2022*
+*Reformado P.O. 8380 “H” de fecha 28-Dic-2022*
 
-f) Sobre predios con más de 50,000 metros cuadrados. 250.00 UMA
+d) Sobre predios de 1,001 a 10,000 metros cuadrados. 300.00 UMA
 
-XXXVII. Poda de árbol en domicilio o establecimientos particulares. 20.00 UMA
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
 
-XXXVIII. Tala de árbol en domicilio o establecimientos particulares. 40.00 UMA
+*Reformado P.O. 8380 “H” de fecha 28-Dic-2022*
 
-*REFORMADA, P.O. 28 DE DICIEMBRE DE 2022*
+e) Sobre predios de 10,001 a 50,000 metros cuadrados. 400.00 UMA
 
-XXXIX. Atención de sistemas de suministro a empresas privadas o centros comerciales, cisternas y tinacos por cada uno de ellos y hasta un total de 10,000 litros. 15.00 UMA
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
 
-XL. Resguardos de eventos acuáticos particulares como competencias de pesca deportiva, carreras de lanchas, eventos religiosos y similares por un tiempo máximo de 8 horas:
+*Reformado P.O. 8380 “H” de fecha 28-Dic-2022*
 
-a) De 300 a 1,000 personas. 75.00 UMA
+f) Sobre predios com más de 50,000 metros cuadrados. 500.00 UMA
 
-b) De 1,001 a 3,000 personas 125.00 UMA
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
 
-c) De 3,001 a 5,000 personas. 175.00 UMA
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
 
-d) De 5,001 a 7,000 personas. 225.00 UMA
+*Reformado P.O. Extraordinario 196 de fecha 18-Dic-2020*
 
-e) De 7,001 a 9,000 personas. 275.00 UMA
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
-f) De 9,001 personas en adelante. 325.00 UMA
+XXXVII. Poda de árbol en domicilio o establecimientos particulares, siempre que no haya obstáculos en un radio de 10 metros y que no representen un peligro a la población, así como a estructuras aledañas. 35.00 UMA
 
-XLI. Retiro de espectaculares en propiedad privada. 20.00 UMA
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
 
-*REFORMADA, P.O. 28 DE DICIEMBRE DE 2022*
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
 
-XLII. Recorridos y arrastres de lanchas y chalanas en medio acuático en un radio de 15 km a particulares. 45.00 UMA
+*Reformado P.O. Extraordinario 196 de fecha 18-Dic-2020*
 
-XLIII. Rescate de vehículos particulares en aguas profundas. 100.00 UMA
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
-XLIV. Inspección previa de eventos socio-organizativos particulares. 50.00 UMA
+XXXVIII. Tala de árbol en domicilio o establecimientos particulares, siempre que no haya obstáculos en un radio de 10 metros y que no representen un peligro a la población, así como a estructuras aledañas. 60.00 UMA
+
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
+
+*Reformado P.O. 8380 “H” de fecha 28-Dic-2022*
+
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Reformado P.O. Extraordinario 196 de fecha 18-Dic-2020*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
+
+XXXIX. Atención de sistemas de suministro a empresas privadas o centros comerciales, cisternas y tinacos por cada uno de ellos y hasta un total de 10,000 litros, dentro de la ciudad. 20.00 UMA
+
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
+
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Reformado P.O. Extraordinario 196 de fecha 18-Dic-2020*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
+
+XL. Resguardos de eventos socio-organizativos terrestres y acuáticos por un tiempo máximo de 8 horas:
+
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
+
+*Adicionada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+a) De 1 a 100 personas. 20.00 UMA
+
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
+
+*Adicionada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+b) De 101 a 500 personas. 50.00 UMA
+
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
+
+*Adicionada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+c) De 501 a 1,000 personas. 80.00 UMA
+
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
+
+*Adicionada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+d) De 1,001 a 1,500 personas. 110.00 UMA
+
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
+
+*Adicionada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+e) De 1,501 a 2,000 personas. 130.00 UMA
+
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
+
+*Adicionada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+f) De 2,001 personas en adelante. 160.00 UMA
+
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
+
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Reformado P.O. Extraordinario 196 de fecha 18-Dic-2020*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
+
+XLI. Retiro de espectaculares caídos en propiedad privada. 20.00 UMA
+
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
+
+*Reformado P.O. 8380 “H” de fecha 28-Dic-2022*
+
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Reformado P.O. Extraordinario 196 de fecha 18-Dic-2020*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
+
+XLII. Recorridos y arrastres de lanchas y chalanas en medio acuático en un radio de 15 km a particulares, dentro de un horario de 08:00 a 17:00 horas. 75.00 UMA
+
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
+
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Reformado P.O. Extraordinario 196 de fecha 18-Dic-2020*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
+
+XLIII. Rescate de vehículos particulares en aguas profundas, hasta por 6 horas. 130.00 UMA
+
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
+
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Reformado P.O. Extraordinario 196 de fecha 18-Dic-2020*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
+
+XLIV. Inspección previa de eventos socio-organizativos particulares: 50.00 UMA
+
+a) De 1 a 100 personas. 30.0 UMA
+
+b) De 101 a 300 personas. 60.0 UMA
+
+c) De 301 em adelante. 100.0 UMA
+
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
 
 XLV. Traslado a particulares en ambulancia:
 
 a) Dentro del municipio:
 
-(a) Paciente estable que va de alta a su casa o a estudios especiales. 8.00 UMA
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
 
-(b) Paciente no estable que va de alta a su casa o a estudios especiales. 10.00 UMA
+(a) Dentro del municipio a paciente estable que va de alta a su casa. 10.00 UMA
 
-b) Fuera del municipio:
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
+
+(b) Dentro del municipio a paciente estable que va a estudios especiales. 17.00 UMA
+
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
+
+b) Fuera del município para paciente estable:
 
 (a) Para paciente estable:
 
 (a.1) Hasta 20 kilómetros. 15.00 UMA
 
-(a.2) Hasta 30 kilómetros. 18.00 UMA
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
 
-(a.3) Hasta 50 kilómetros. 20.00 UMA
+(a.2) De 21 a 60 kilómetros. 25.00 UMA
 
-(a.4) Hasta 100 kilómetros 40.00 UMA
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
 
-(a.5) Hasta 150 kilómetros 60.00 UMA
+(a.3) De 61 a 100 kilómetros. 50.00 UMA
 
-(a.6) Hasta 200 kilómetros. 80.00 UMA
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
 
-(a.7) Hasta 250 kilómetros. 100.00 UMA
+(a.4) De 101 a 150 kilómetros. 90.00 UMA
 
-(a.8) Hasta 300 kilómetros. 120.00 UMA
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
 
-(a.9) Hasta 350 kilómetros. 140.00 UMA
+(a.5) De 151 a 200 kilómetros. 110.00 UMA
 
-(a.10) Hasta 400 kilómetros. 160.00 UMA
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
 
-(b) Para paciente no estable:
+(a.6) De 201 a 250 kilómetros. 150.00 UMA
 
-(b.1) Hasta 20 kilómetros. 20.00 UMA
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
 
-(b.2) Hasta 30 kilómetros. 25.00 UMA
+(a.7) De 251 a 300 kilómetros. 170.00 UMA
 
-(b.3) Hasta 50 kilómetros. 30.00 UMA
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
 
-(b.4) Hasta 100 kilómetros. 60.00 UMA
+(a.8) De 300 kilómetros en adelante. 180.00 UMA
 
-(b.5) Hasta 150 kilómetros. 80.00 UMA
+*Derogado P.O. 8793 de fecha 12-Dic-2026*
 
-(b.6) Hasta 200 kilómetros. 100.00 UMA
+(a.9) Se deroga.
 
-(b.7) Hasta 250 kilómetros 120.00 UMA
+*Derogado P.O. 8793 de fecha 12-Dic-2026*
 
-(b.8) Hasta 300 kilómetros. 140.00 UMA
+(a.10) Se deroga.
 
-(b.9) Hasta 350 kilómetros. 160.00 UMA
+*Derogado de fecha 12-Dic-2026*
 
-(b.10) Hasta 400 kilómetros. 180.00 UMA
+(b) Se deroga.
+
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Adicionado P.O. Extraordinario 196 de fecha 18-Dic-2020*
 
 XLVI. Resguardo de eventos socio-organizativos de servicio de ambulancia y un tiempo máximo de 8 horas:
 
-a) De 80, a 1,000 personas. 25.00 UMA
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
 
-b) De 1,001 a 3,000 personas. 50.00 UMA
+a) De 1 a 100 personas. 25.00 UMA
 
-c) De 3,001 a 5,000 personas. 100.00 UMA
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
 
-d) De 5,001 a 7,000 personas. 150.00 UMA
+b) De 101 a 300 personas. 50.00 UMA
 
-e) De 7,001 a 9,000 personas 200.00 UMA
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
+
+c) De 301 a 500 personas. 75.00 UMA
+
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
+
+d) De 501 a 1,000 personas. 100.00 UMA
+
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
+
+e) De más de 1,001 personas en adelante. 150.00 UMA
+
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Adicionado P.O. Extraordinario 196 de fecha 18-Dic-2020*
 
 XLVII. Arrendamiento de aulas:
 
-a) Por 4 horas. 15.00 UMA
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
 
-b) Por 8 horas. 30.00 UMA
+a) Por 4 horas. 25.00 UMA
 
-XLVIII. (DEROGADA, P.O. 28 DE DICIEMBRE DE 2022)
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
 
-##### Sección TERCERA · CENTRAL DE ABASTO DE VILLAHERMOSA
+b) Por 8 horas. 50.00 UMA
+
+*Adicionado P.O. 8793 de fecha 12-Dic-2026*
+
+*Derogado P.O. 8380 “H” de fecha 28-Dic-2022*
+
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Adicionado P.O. Extraordinario 196 de fecha 18-Dic-2020*
+
+XLVIII. Dictamen de seguridad e inspección en edificaciones destinadas al sector educativo público con convenio, sin modificaciones que se encuentren operando 15.0 UMA
+
+*Adicionado P.O. 8793 de fecha 12-Dic-2026*
+
+Se podrán otorgar descuentos en el pago de los derechos establecidos en el presente artículo con motivo de programas sociales, gubernamentales o colectivos, así como específicos de beneficio social, o de inversión para los contribuyentes que realicen actividades económicas productivas al interior de los Polos de Desarrollo Económico para el Bienestar que emprenda el Gobierno del Estado.
+
+##### SECCIÓN TERCERA · CENTRAL DE ABASTO DE VILLAHERMOSA
 
 ###### Artículo 111.
 
 Por los servicios prestados por la Central de Abasto de Villahermosa, organismo público descentralizado del Gobierno del Estado, se causarán y pagarán los siguientes derechos:
 
-*REFORMADA, P.O. 21 DE DICIEMBRE DE 2019*
+*Reformado P.O. 8065 “C” de fecha 21-Dic-2019*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 I. Por el uso anual de espacio para publicidad en espectacular A. 452.22 UMA
 
-*REFORMADA, P.O. 21 DE DICIEMBRE DE 2019*
+*Reformado P.O. 8065 “C” de fecha 21-Dic-2019*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 II. Por el uso anual de espacio para publicidad en espectacular B. 636.95 UMA
 
-*ADICIONADA, P.O. 21 DE DICIEMBRE DE 2019*
+*Adicionado P.O. 8065 “C” de fecha 21-Dic-2019*
 
-II Bis. Por el uso anual de espacio para publicidad en espectacular C. 588.13 UMA
+II Bis. Por el uso anual de espacio para publicidade en espectacular C. 588.13 UMA
 
-*ADICIONADA, P.O. 21 DE DICIEMBRE DE 2019*
+*Adicionado P.O. 8065 “C” de fecha 21-Dic-2019*
 
-II Ter. Por el uso anual de espacio para publicidad en espectacular D. 633.70 UMA
+II Ter. Por el uso anual de espacio para publicidade en espectacular D. 633.70 UMA
 
-*REFORMADA, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 III. Servicio de Báscula I. 0.5 UMA
 
-*REFORMADA, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 IV. Servicio de Báscula II. 1.0 UMA
 
-*REFORMADA, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 V. Servicio de Báscula III. 1.25 UMA
 
-*REFORMADA, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 VI. Servicio de Báscula IV. 1.5 UMA
 
-*REFORMADA, P.O. 21 DE DICIEMBRE DE 2021*
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
 
-VII. Por el uso mensual del suelo en la zona de comercio de Tianguis. 3.35 UMA
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
 
-*REFORMADA, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
-VIII. Servicio de mantenimiento I. 2.14 UMA
+VII. Por el uso mensual del suelo en la zona de comercio de Tianguis. 5.35 UMA
 
-*REFORMADA, P.O. 5 DE JULIO DE 2017*
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
 
-IX. Servicio de mantenimiento II. 3.57 UMA
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
-*REFORMADA, P.O. 5 DE JULIO DE 2017*
+VIII. Servicio de mantenimiento I. 3.14 UMA
+
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
+
+IX. Servicio de mantenimiento II. 4.57 UMA
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 X. Por la autorización de cesión de derechos a familiares. 570.61 UMA
 
-*REFORMADA, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 XI. Por la autorización de cesión de derecho a terceros. 855.92 UMA
 
-XII. (DEROGADA, P.O. 21 DE DICIEMBRE DE 2019)
+*Derogado P.O. 8065 “C” de fecha 21-Dic-2019*
 
-XIII. (DEROGADA, P.O. 21 DE DICIEMBRE DE 2019)
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
-XIV. (DEROGADA, P.O. 21 DE DICIEMBRE DE 2019)
+XII. Se deroga.
 
-XV. (DEROGADA, P.O. 21 DE DICIEMBRE DE 2019)
+*Derogado P.O. 8065 “C” de fecha 21-Dic-2019*
 
-XVI. (DEROGADA, P.O. 21 DE DICIEMBRE DE 2019)
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
-XVII. (DEROGADA, P.O. 21 DE DICIEMBRE DE 2019)
+XIII. Se deroga.
 
-*REFORMADA, P.O. 21 DE DICIEMBRE DE 2021*
+*Derogado P.O. 8065 “C” de fecha 21-Dic-2019*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
+
+XIV. Se deroga.
+
+*Derogado P.O. 8065 “C” de fecha 21-Dic-2019*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
+
+XV. Se deroga.
+
+*Derogado P.O. 8065 “C” de fecha 21-Dic-2019*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
+
+XVI. Se deroga.
+
+*Derogado P.O. 8065 “C” de fecha 21-Dic-2019*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
+
+XVII. Se deroga.
+
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 XVIII. Por el derecho de expedición de constancia de no adeudo. 10.58 UMA
 
-*REFORMADA, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 XIX. Por el derecho de transbordo de tráiler a camioneta. 7.13 UMA
 
-*REFORMADA, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 XX. Por el derecho de transbordo de torton a otro vehículo. 5.0 UMA
 
-*REFORMADA, P.O. 21 DE DICIEMBRE DE 2021*
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 XXI. Por el derecho de uso diario del suelo para exhibición de autos. 3.35 UMA
 
-*REFORMADA [N. DE E. CON SUS INCISOS], P.O. 21 DE DICIEMBRE DE 2021*
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
 
 XXII. Por el uso mensual de los siguientes bienes:
 
-a) Bodega por metro cuadrado de la nave I:
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
 
-(a) Parte delantera 22.22 UMA
+*Reformada P.O. 8065 “C” de fecha 21-Dic-2019*
 
-(b) Parte trasera 1.48 UMA
+*Reformada P.O. 7853 “E” de fecha 09-Diciembre-2017*
 
-b) Bodega por metro cuadrado de las naves II y III. 3.52 UMA
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
+
+a) Bodega por metro cuadrado de la nave I.
+
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
+
+(a) Parte delantera 2.34 UMA
+
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
+
+(b) Parte trasera 1.60 UMA
+
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
+
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Reformada P.O. 7853 “E” de fecha 09-Diciembre-2017*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
+
+b) Bodega por metro cuadrado de las naves IV y V. 3.52 UMA
+
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Reformada P.O. 7853 “E” de fecha 09-Diciembre-2017*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 c) Bodega en área común por metro cuadrado. 2.23 UMA
 
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Reformada P.O. 7853 “E” de fecha 09-Diciembre-2017*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
+
 d) Comedor 01 por metro cuadrado. 1.79 UMA
+
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Adicionadaa P.O. 8065 “C” de fecha 21-Dic-2019*
+
+*Derogada P.O. 7853 “E” de fecha 09-Diciembre-2017*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 e) Comedor 02 por metro cuadrado. 2.57 UMA
 
+*Adicionada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Derogada P.O. 7853 “E” de fecha 09-Diciembre-2017*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
+
 f) Local 01 por metro cuadrado. 2.90 UMA
+
+*Adicionada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Derogada P.O. 7853 “E” de fecha 09-Diciembre-2017*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 g) Local 02 por metro cuadrado. 3.24 UMA
 
+*Adicionada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Derogada P.O. 7853 “E” de fecha 09-Diciembre-2017*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
+
 h) Local 03 por metro cuadrado. 3.64 UMA
 
-i) Local 04 por metro cuadrado. 4.37 UMA
+*Adicionada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Derogada P.O. 7853 “E” de fecha 09-Diciembre-2017*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
+
+i) Local 04 por mtro cuadrado. 4.37 UMA
+
+*Adicionada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Derogada P.O. 7853 “E” de fecha 09-Diciembre-2017*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 j) Local 05 por metro cuadrado. 5.10 UMA
 
+*Adicionada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Derogada P.O. 7853 “E” de fecha 09-Diciembre-2017*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
+
 k) Local por metro cuadrado de mercabasto. 5.58 UMA
+
+*Adicionada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Derogada P.O. 7853 “E” de fecha 09-Diciembre-2017*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 l) Sanitario 01 por metro cuadrado. 2.22 UMA
 
+*Adicionada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+*Derogada P.O. 7853 “E” de fecha 09-Diciembre-2017*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
+
 m) Sanitario 02 por metro cuadrado. 2.90 UMA
 
-*ADICIONADA, P.O. 21 DE DICIEMBRE DE 2021*
+*Adicionada P.O. Extraordinario 232 de fecha 21-Dic-2021*
 
 XXIII. Cuota de acceso camioneta hasta 5 toneladas. 0.56 UMA
 
-*ADICIONADA, P.O. 21 DE DICIEMBRE DE 2021*
+*Adicionada P.O. Extraordinario 232 de fecha 21-Dic-2021*
 
 XXIV. Cuota de acceso camión rabón. 0.89 UMA
 
-*ADICIONADA, P.O. 21 DE DICIEMBRE DE 2021*
+*Adicionada P.O. Extraordinario 232 de fecha 21-Dic-2021*
 
 XXV. Cuota de acceso camión torton. 1.12 UMA
 
-*ADICIONADA, P.O. 21 DE DICIEMBRE DE 2021*
+*Adicionada P.O. Extraordinario 232 de fecha 21-Dic-2021*
 
 XXVI. Cuota de acceso tráiler. 1.67 UMA
 
-*ADICIONADA, P.O. 21 DE DICIEMBRE DE 2021*
+*Adicionada P.O. Extraordinario 232 de fecha 21-Dic-2021*
 
 XXVII. Cuota de acceso tráiler full. 3.35 UMA
 
-*ADICIONADA, P.O. 21 DE DICIEMBRE DE 2021*
+*Adicionada P.O. Extraordinario 232 de fecha 21-Dic-2021*
 
 XXVIII. Por el uso mensual de espacio publicitario en barda A. 9.48 UMA
 
-*ADICIONADA, P.O. 21 DE DICIEMBRE DE 2021*
+*Adicionada P.O. Extraordinario 232 de fecha 21-Dic-2021*
 
-XXIX. Por el uso mensual de espacio publicitario en barda B. 13.95
+XXIX. Por eluso mensual de espacio publicitario en barda B. 13.95 UMA
 
-*ADICIONADA, P.O. 21 DE DICIEMBRE DE 2021*
+*Adicionada P.O. Extraordinario 232 de fecha 21-Dic-2021*
 
 XXX. Por el uso anual de espacio publicitario en barda C. 111.58 UMA
 
-*ADICIONADA, P.O. 21 DE DICIEMBRE DE 2021*
+*Adicionada P.O. Extraordinario 232 de fecha 21-Dic-2021*
 
 XXXI. Por el uso anual de espacio publicitario en barda D. 167.37 UMA
 
-*ADICIONADA, P.O. 21 DE DICIEMBRE DE 2021*
+*Adicionada P.O. Extraordinario 232 de fecha 21-Dic-2021*
 
-XXXII. Por el uso anual de espacio para publicidad en espectacular E. 223.16 UMA
+XXXII. Por el uso anual de espacio publicitario en barda E. 223.16 UMA
 
-*ADICIONADA, P.O. 21 DE DICIEMBRE DE 2021*
+*Adicionada P.O. Extraordinario 232 de fecha 21-Dic-2021*
 
-XXXIII. Por el uso anual de espacio para publicidad en espectacular F. 133.90 UMA
+XXXIII. Por el uso anual de espacio publicitario en barda F. 133.90 UMA
 
-##### Sección CUARTA · INSTITUTO DE VIVIENDA DE TABASCO
+##### SECCIÓN CUARTA · INSTITUTO DE VIVIENDA DE TABASCO
 
 ###### Artículo 112.
 
 Por los servicios relacionados al Instituto de Vivienda de Tabasco, organismo público descentralizado del Gobierno del Estado, se causarán y pagarán los derechos siguientes:
 
-*REFORMADA, P.O. 5 DE JULIO DE 2017*
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
 
-I. Por el trámite de Escrituración. 14.64 UMA
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
-*REFORMADA, P.O. 5 DE JULIO DE 2017*
+I. Por el trámite de Escrituración. 19.31 UMA
 
-II. Por la cesión de derechos de propiedades, celebrada entre personas con vínculo familiar. 7.32 UMA
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
 
-*REFORMADA, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
-III. Por la cesión de derechos de propiedades, celebrada entre personas sin vínculo familiar. 14.64 UMA
+II. Por la cesión de derechos de propiedades, celebrada entre personas con vínculo familiar. 10.32 UMA
 
-*REFORMADA, P.O. 5 DE JULIO DE 2017*
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
 
-IV. Certificación a particulares de documentos relacionados con la venta de lotes y viviendas. 2.80 UMA
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
-*ADICIONADA [N. DE E. CON SUS INCISOS], P.O. 18 DE DICIEMBRE DE 2024*
+III. Por la cesión de derechos de propiedades, celebrada entre personas sin vínculo familiar. 21.31 UMA
+
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
+
+IV. Certificación a particulares de documentos relacionados con la venta de lotes y viviendas. 3.80 UMA
+
+*Adicionada P.O. 8586 “L” de fecha 18-Dic-2024*
 
 V. Por el uso del estacionamiento ubicado en Avenida Los Ríos Tabasco 2000, por vehículo:
 
@@ -6000,11 +8010,11 @@ a) Por hora o fracción. 0.14 UMA
 
 b) Por mes (pensión). 4.60 UMA
 
-c) Por boleto perdido de 0.92 UMA estacionamiento.
+c) Por boleto perdido de estacionamiento. 0.92 UMA
 
 d) Por el uso de la explanada por día. 23.02 UMA
 
-*ADICIONADA [N. DE E. CON SUS INCISOS], P.O. 24 DE DICIEMBRE DE 2025*
+*Adicionado P.O. 8692 “D” de fecha 24-Dic-2025*
 
 VI. Por el uso del predio ubicado en Boulevard Adolfo Ruiz Cortínes S/N, colonia Casa Blanca, con superficie de 360.00 m2.
 
@@ -6012,273 +8022,479 @@ a) Costo mensual por contratación semestral. 883.86 UMA
 
 b) Costo mensual por contratación anual. 707.09 UMA
 
-*ADICIONADA [N. DE E. CON SUS INCISOS], P.O. 24 DE DICIEMBRE DE 2025*
+*Adicionado P.O. 8692 “D” de fecha 24-Dic-2025*
 
 VII. Por el uso del estacionamiento ubicado en Prolongación Avenida 27 de Febrero número 4003, colonia Tabasco 2000.
 
-a) Costo mensual por contratación semestral. 1,149.0 UMA
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
 
-b) Costo mensual por contratación anual. 883.86 UMA
+a) Costo mensual por contratación semestral. 213.12 UMA
 
-##### Sección QUINTA · COMISIÓN ESTATAL DE AGUA Y SANEAMIENTO
+*Reformado P.O. 8793 de fecha 12-Dic-2026*
+
+b) Costo mensual por contratación anual. 187.54 UMA
+
+*Adicionado P.O. 8793 de fecha 12-Dic-2026*
+
+VIII. Por levantamiento topográfico y trazo de lotes:
+
+a) Levantamiento topográfico en lotes y/o viviendas de interés social constituidos por el INVITAB, sólo municipio de Centro. 3.0 UMA
+
+b) Levantamiento topográfico en lotes y/o viviendas de interés social constituidos por el INVITAB, en municipios de más de 40 a 100 KM. 8.0 UMA
+
+c) Levantamiento topográfico en lotes y/o viviendas de interés social constituidos por el INVITAB, en municipios de más de 100 a 400 KM. 34.0 UMA
+
+d) Trazo en lotes y/o viviendas de interés social constituidos por el INVITAB, solo para el municipio de Centro. 3.0 UMA
+
+e) Trazo en lotes y/o viviendas de interés social constituidos por el INVITAB, en diferentes municipios de 40 a 100 KM de distancia. 8.0 UMA
+
+f) Trazo en lotes y/o viviendas de interés social constituidos por el INVITAB, en diferentes municipios de 100 a 400 KM de distancia. 14.0 UMA
+
+g) Trazo en lotes y/o viviendas de interés social constituidos por el INVITAB, en diferentes municipios de 100 a 400 KM de distancia. 3.0 UMA
+
+*Adicionado P.O. 8793 de fecha 12-Dic-2026*
+
+IX. Reimpresión de escritura privada relacionada con la venta de lotes y viviendas a particulares. 1.0 UMA
+
+*Adicionado P.O. 8793 de fecha 12-Dic-2026*
+
+X. Reimpresión de recibo de pago y/o estado de cuenta de crédito otorgado. 2.0 UMA
+
+*Adicionado P.O. 8793 de fecha 12-Dic-2026*
+
+XI. Por el uso mensual de predios ubicados en distintos fraccionamientos del INVITAB:
+
+a) En zona urbana:
+
+(a) De 1 a 50 metros cuadrados. 34.10 UMA
+
+(b) De 51 a 100 metros cuadrados. 68.20 UMA
+
+(c) De 101 a 200 metros cuadrados. 110.82 UMA
+
+(d) De 201 a 300 metros cuadrados. 153.44 UMA
+
+(e) De 301 a 400 metros cuadrados. 204.59 UMA
+
+b) En zona sub urbana:
+
+(a) De 1 a 50 metros cuadrados. 25.58 UMA
+
+(b) De 51 a 100 metros cuadrados. 51.15 UMA
+
+(c) De 101 a 200 metros cuadrados. 85.25 UMA
+
+(d) De 201 a 300 metros cuadrados. 123.61 UMA
+
+(e) De 301 a 400 metros cuadrados. 161.97 UMA
+
+c) En zona rural:
+
+(a) De 1 a 100 metros cuadrados. 34.10 UMA
+
+(b) De 101 a 200 metros cuadrados. 59.68 UMA
+
+(c) De 201 a 300 metros cuadrados. 93.77 UMA
+
+(d) De 301 a 400 metros cuadrados. 127.87 UMA
+
+##### SECCIÓN QUINTA · COMISIÓN ESTATAL DE AGUA Y SANEAMIENTO
+
+*Reformado P.O. 8380 “H” de fecha 28-Dic-2022*
+
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
 
 ###### Artículo 113.
 
-*REFORMADO, P.O. 28 DE DICIEMBRE DE 2022*
-
 Por los servicios prestados por la Comisión Estatal de Agua y Saneamiento, organismo público descentralizado del Gobierno del Estado, se causarán y pagarán los derechos siguientes abajo descritos.
+
+*Reformado P.O. 8380 “H” de fecha 28-Dic-2022*
+
+*Adicionada P.O. Extraordinario 232 de fecha 21-Dic-2021*
 
 Cuando no se tenga instalado un aparato de medición que determine el volumen de agua por causas no imputables al usuario, la tarifa de agua se pagará únicamente la cuota mínima en el rango de consumo establecido.
 
+*Reformado P.O. 8380 “H” de fecha 28-Dic-2022*
+
+*Reformada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
 I. USO DOMÉSTICO. Por la recaudación de los Derechos de Agua Uso Doméstico, mensual por inmueble:
 
-A) Popular:
+*Reformado P.O. 8380 “H” de fecha 28-Dic-2022*
 
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2024*
+*Reformada P.O. Extraordinario 232 de fecha21-Dic-2021*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
+
+a) Popular.
+
+*Reformada P.O. 8586 “L” de fecha 18-Dic-2024*
 
 (a) De 0 hasta 25 m3 (Cuota mínima). 0.92 UMA
 
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2024*
+*Reformada P.O. 8586 “L” de fecha 18-Dic-2024*
 
 (b) De 26 m3 en adelante precio por m3. 0.08 UMA
 
-B) Medio:
+*Reformado P.O. 8380 “H” de fecha 28-Dic-2022*
 
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2024*
+*Reformada P.O. Extraordinario 232 de fecha21-Dic-2021*
 
-(a) De 0 hasta 25 m3 (Cuota mínima). 1.15 UMA
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2024*
+b) Medio.
 
-(b) De 26 m3 en adelante precio por m3. 0.10 UMA
+*Reformada P.O. 8586 “L” de fecha 18-Dic-2024*
 
-C) Múltiple:
+a) De 0 hasta 25 m3 (Cuota mínima) 1.15 UMA
 
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2024*
+*Reformada P.O. 8586 “L” de fecha 18-Dic-2024*
 
-(a) De 0 hasta 25 m3 (Cuota mínima). 1.73 UMA
+b) De 26 m3 en adelante precio por m3. 0.10 UMA
 
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2024*
+*Reformado P.O. 8380 “H” de fecha 28-Dic-2022*
+
+*Reformada P.O. Extraordinario 232 de fecha21-Dic-2021*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
+
+c) Múltiple.
+
+*Reformada P.O. 8586 “L” de fecha 18-Dic-2024*
+
+(a) De 0 hasta 25 m3 (Cuota mínima) 1.73 UMA
+
+*Reformada P.O. 8586 “L” de fecha 18-Dic-2024*
 
 (b) De 26 m3 en adelante precio por m3. 0.15 UMA
 
-D) Residencial sin alberca:
+*Reformado P.O. 8380 “H” de fecha 28-Dic-2022*
 
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2024*
+*Reformada P.O. Extraordinario 232 de fecha21-Dic-2021*
 
-(a) De 0 hasta 25 m3 (Cuota mínima). 2.68 UMA
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2024*
+d) Residencial sin alberca:
+
+*Reformada P.O. 8586 “L” de fecha 18-Dic-2024*
+
+(a) De 0 hasta 25 m3 (Cuota mínima) 2.68 UMA
+
+*Reformada P.O. 8586 “L” de fecha 18-Dic-2024*
 
 (b) De 26 m3 en adelante precio por m3. 0.23 UMA
 
-E) Residencial alberca uso común:
+*Reformado P.O. 8380 “H” de fecha 28-Dic-2022*
 
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2024*
+*Reformado P.O. 8380 “H” de fecha 28-Dic-2022*
+
+*Reformada P.O. Extraordinario 232 de fecha21-Dic-2021*
+
+*Reformada P.O. Extraordinario 196 de fecha 18-Dic-2020*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
+
+e) Residencial alberca uso común:
+
+*Reformada P.O. 8586 “L” de fecha 18-Dic-2024*
 
 (a) De 0 hasta 25 m3 (Cuota mínima). 3.71 UMA
 
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2024*
+*Reformada P.O. 8586 “L” de fecha 18-Dic-2024*
 
 (b) De 26 m3 en adelante precio por m3. 0.31 UMA
 
-F) Residencial alberca uso privado:
+*Reformado P.O. 8380 “H” de fecha 28-Dic-2022*
 
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2024*
+*Reformada P.O. Extraordinario 232 de fecha21-Dic-2021*
+
+*Adicionado P.O. Extraordinario 196 de fecha 18-Dic-2020*
+
+f) Residencial alberca uso privado:
+
+*Reformada P.O. 8586 “L” de fecha 18-Dic-2024*
 
 (a) De 0 hasta 25 m3 (Cuota mínima). 3.90 UMA
 
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2024*
+*Reformada P.O. 8586 “L” de fecha 18-Dic-2024*
 
 (b) De 26 m3 en adelante precio por m3. 0.33 UMA
 
-G) Comercial:
+*Reformado P.O. 8380 “H” de fecha 28-Dic-2022*
 
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2024*
+*Reformada P.O. Extraordinario 232 de fecha21-Dic-2021*
+
+*Adicionado P.O. Extraordinario 196 de fecha 18-Dic-2020*
+
+g) Comercial:
+
+*Reformada P.O. 8586 “L” de fecha 18-Dic-2024*
 
 (a) De 0 hasta 25 m3 (Cuota mínima). 5.90 UMA
 
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2024*
+*Reformada P.O. 8586 “L” de fecha 18-Dic-2024*
 
 (b) De 26 m3 en adelante precio por m3. 0.49 UMA
 
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2024*
+*Reformada P.O. 8586 “L” de fecha 18-Dic-2024*
 
-H) Viviendas abandonadas. 0.46 UMA
+*Reformado P.O. 8380 “H” de fecha 28-Dic-2022*
 
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2024*
+*Adicionada P.O. Extraordinario 232 de fecha21-Dic-2021*
 
-I) Solo drenaje 0.46 UMA
+h) Viviendas abandonadas. 0.46 UMA
 
-Los usuarios a que se refiere el artículo 4, fracción LVII de la Ley de Usos de Agua del Estado de Tabasco, que sean personas de la tercera edad, propietarios de un inmueble con toma de uso de agua doméstico, y que se encuentren afiliados al Instituto Nacional de las Personas Adultas Mayores, recibirán un descuento del 50% sobre el adeudo total a pagar al presentar la credencial del INAPAM vigente.
+*Reformada P.O. 8586 “L” de fecha 18-Dic-2024*
 
-II. USO COMERCIAL. Por la recaudación de los Derechos de Agua Uso Comercial, mensual por inmueble:
+*Adicionado P.O. 8380 “H” de fecha 28-Dic-2022*
 
-A) Básico:
+i) Solo drenaje 0.46 UMA
 
-(a) De 0 hasta 25 m3 (Cuota mínima). 3.22 UMA
+*Reformado P.O. 8380 “H” de fecha 28-Dic-2022*
 
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2024*
+*Reformada P.O. Extraordinario 232 de fecha21-Dic-2021*
 
-(b) De 26 m3 en adelante precio por m3. 0.51 UMA
+II. USO COMERCIAL. Por la recaudación de los Derechos de Agua Comercial, mensual por inmueble:
 
-B) General:
+*Reformado P.O. 8380 “H” de fecha 28-Dic-2022*
 
-(a) De 0 hasta 25 m3 (Cuota mínima). 5.60 UMA
+*Reformada P.O. Extraordinario 232 de fecha21-Dic-2021*
 
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2024*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
-(b) De 26 m3 en adelante precio por m3. 0.51 UMA
+a) Básico:
 
-C) Especial:
+(a) De 0 hasta 25 m3 (Cuota mínima) 3.22 UMA
 
-(a) De 0 hasta 25 m3 (Cuota mínima). 23.11 UMA
-
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2024*
+*Reformada P.O. 8586 “L” de fecha 18-Dic-2024*
 
 (b) De 26 m3 en adelante precio por m3. 0.51 UMA
 
-D) Lavadoras de autos y camiones:
+*Reformado P.O. 8380 “H” de fecha 28-Dic-2022*
 
-(a) De 0 hasta 50m3 (Cuota mínima). 24.77 UMA
+*Reformada P.O. Extraordinario 232 de fecha21-Dic-2021*
 
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2024*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
+
+b) General:
+
+(a) De 0 hasta 25 m3 (Cuota mínima) 5.60 UMA
+
+*Reformada P.O. 8586 “L” de fecha 18-Dic-2024*
+
+(b) De 26 m3 en adelante precio por m3. 0.51 UMA
+
+*Reformado P.O. 8380 “H” de fecha 28-Dic-2022*
+
+*Reformada P.O. Extraordinario 232 de fecha21-Dic-2021*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
+
+c) Especial.
+
+(a) De 0 hasta 25 m3 (Cuota mínima) 23.11 UMA
+
+*Reformada P.O. 8586 “L” de fecha 18-Dic-2024*
 
 (b) De 51 m3 en adelante precio por m3. 0.51 UMA
 
-E) Purificadoras de agua en casa habitación o módulos independientes:
+*Reformado P.O. 8380 “H” de fecha 28-Dic-2022*
+
+*Reformada P.O. Extraordinario 232 de fecha21-Dic-2021*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
+
+d) Lavadoras de autos y camiones:
+
+(a) De 0 hasta 50 m3 (Cuota mínima). 24.77 UMA
+
+*Reformada P.O. 8586 “L” de fecha 18-Dic-2024*
+
+(b) De 26 m3 en adelante precio por m3. 0.51 UMA
+
+Adicinado P.O. 8380 “H” de fecha 28-Dic-2022
+
+e) Purificadoras de agua em casa habitación o módulos independientes:
 
 (a) De 0 hasta 50 m3 (Cuota mínima). 15.58 UMA
 
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2024*
+*Reformada P.O. 8586 “L” de fecha 18-Dic-2024*
 
 (b) De 51 m3 en adelante precio por m3. 0.51 UMA
 
-F) Lavado y planchado de ropa:
+*Adicionado P.O. 8380 “H” de fecha 28-Dic-2022*
 
-(a) De 0 hasta 50 m3 (Cuota mínima). 22.23 UMA
+f) Lavado y plancado de ropa:
 
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2024*
+(a) De 0 hasta 50 m3 (Cuota mínima) 22.23 UMA
+
+*Reformada P.O. 8586 “L” de fecha 18-Dic-2024*
 
 (b) De 51 m3 en adelante precio por m3. 0.51 UMA
 
-G) Macromedición (Tomas de 1" hasta 2”):
+*Adicionado P.O. 8380 “H” de fecha 28-Dic-2022*
+
+g) Macromedición (Tomas de 1” hasta 2”):
 
 (a) De 0 hasta 100 m3 (Cuota mínima). 76.19 UMA
 
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2024*
+*Reformada P.O. 8586 “L” de fecha 18-Dic-2024*
 
 (b) De 101 m3 en adelante precio por m3. 0.51 UMA
 
-H) Locales comerciales abandonados. 1.04 UMA
+*Adicionado P.O. 8380 “H” de fecha 28-Dic-2022*
 
-I) Solo drenaje 1.77 UMA
+h) Locales comerciales abandonos. 1.04 UMA
 
-III. USO INDUSTRIAL. Por la recaudación de los Derechos de Agua Industrial, mensual por inmueble.
+*Adicionado P.O. 8380 “H” de fecha 28-Dic-2022*
 
-A) Servicios (Tomas hasta de 1"):
+i) Solo drenaje. 1.77 UMA
 
-(a) De 0 hasta 100 m3 (Cuota mínima). 22.23 UMA
+*Reformado P.O. 8380 “H” de fecha 28-Dic-2022*
 
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2024*
+*Reformada P.O. Extraordinario 232 de fecha21-Dic-2021*
+
+III. USO INDUSTRIAL. Por la recaudación de los Derechos de Agua Industrial, mensual por inmueble:
+
+*Reformado P.O. 8380 “H” de fecha 28-Dic-2022*
+
+*Reformada P.O. Extraordinario 232 de fecha21-Dic-2021*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
+
+a) Servicios (Tomas hasta de 1”):
+
+(a) De 0 hasta 100 m3. (Cuota mínima) 22.23 UMA
+
+*Reformada P.O. 8586 “L” de fecha 18-Dic-2024*
 
 (b) De 101 m3 en adelante precio por m3. 0.77 UMA
 
-B) Producción (Tomas de 1” hasta 2"):
+*Reformado P.O. 8380 “H” de fecha 28-Dic-2022*
+
+*Reformada P.O. Extraordinario 232 de fecha21-Dic-2021*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
+
+b) Producción (Tomas de 1” hasta 2”):
 
 (a) De 0 hasta 100 m3 (Cuota mínima). 125.81 UMA
 
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2024*
+*Reformada P.O. 8586 “L” de fecha 18-Dic-2024*
 
 (b) De 101 m3 en adelante precio por m3. 0.77 UMA
 
-C) Solo drenaje 5.20 UMA
+*Adicionado P.O. 8380 “H” de fecha 28-Dic-2022*
+
+c) Solo drenaje. 5.20 UMA
+
+*Reformado P.O. 8380 “H” de fecha 28-Dic-2022*
+
+*Reformada P.O. Extraordinario 232 de fecha21-Dic-2021*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 IV. USO PÚBLICO. Por la recaudación de los Derechos de Agua en inmuebles destinados al servicio público, mensual por inmueble:
 
-A) Oficinas, Parques, Jardines, Centros de Salud y dependencias generales:
+a) Oficinas, Parques, Jardines, Centros de Salud y dependencias generales:
 
-(a) De 0 hasta 100 m3 (Cuota mínima). 13.39 UMA
+(a) De 0 hasta 100 m3 (Cuota mínima) 13.39 UMA
 
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2024*
+*Reformada P.O. 8586 “L” de fecha 18-Dic-2024*
 
-b) De 101 m3 en adelante precio por m3. 0.13 UMA
+(b) De 101 m3 en adelante precio por m3. 0.13 UMA
 
-B) Mercados en zona húmeda, por local:
+b) Mercados en zona húmeda, por local:
 
 (a) De 0 hasta 100 m3 (Cuota mínima). 14.35 UMA
 
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2024*
+*Reformada P.O. 8586 “L” de fecha 18-Dic-2024*
 
 (b) De 101 m3 en adelante precio por m3. 0.26 UMA
 
-C) Hospitales:
+c) Hospitales:
 
 (a) De 0 hasta 100 m3 (Cuota mínima). 14.35 UMA
 
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2024*
+*Reformada P.O. 8586 “L” de fecha 18-Dic-2024*
 
 (b) De 101 m3 en adelante precio por m3. 0.13 UMA
 
-D) Universidades y Escuelas Públicas
+d) Universidades y Escuelas Públicas.
 
-(a) De 0 hasta 100 m3 (Cuota mínima). 14.35 UMA.
+(a) De 0 hasta 100 m3 (Cuota mínima) 14.35 UMA
 
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2024*
+*Reformada P.O. 8586 “L” de fecha 18-Dic-2024*
 
-(b) De 101 m3 en adelante precio por m3. 0.13 UMA
+(b) De 101 m3 em adelante precio por m3. 0.13 UMA
 
-E) Locales públicos abandonados. 3.34 UMA
+*Adicionado P.O. 8380 “H” de fecha 28-Dic-2022*
 
-F) Solo drenaje 1.00 UMA
+e) Locales públicos abandonados. 3.34 UMA
 
-V. USO EN CAMPAMENTOS HABITACIONALES, VIVIENDAS O INMUEBLES PARA ALOJAMIENTOS MASIVOS DE PERSONAL. Por la recaudación de los Derechos de Agua para consumo humano en Campamentos habitacionales, viviendas e inmuebles de alojamiento masivo, mensual por módulo:
+*Adicionado P.O. 8380 “H” de fecha 28-Dic-2022*
+
+f) Solo drenaje. 1.00 UMA
+
+*Reformado P.O. 8380 “H” de fecha 28-Dic-2022*
+
+*Reformada P.O. Extraordinario 232 de fecha21-Dic-2021*
+
+*Adicionado P.O. Extraordinario 196 de fecha 18-Dic-2020*
+
+V. USO EN CAMPAMENTOS HABITACIONALES, VIVIENDAS O INMUEBLES PARA ALOJAMIENTOS MASIVOS DE PERSONAL. Por la recaudación de los Derechos de Agua para consumo humano en Campamentos habitacionales, viviendas e inmuebles de alojamento massivo, mensual por módulo:
 
 A) Módulos
 
 (a) De 0 hasta 100 m3 (Cuota mínima). 62.90 UMA
 
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2024*
+*Reformada P.O. 8586 “L” de fecha 18-Dic-2024*
 
 (b) De 101 m3 en adelante precio por m3. 0.77 UMA
 
 B) Solo drenaje 10.40 UMA
 
+*Reformado P.O. 8380 “H” de fecha 28-Dic-2022*
+
+*Reformada P.O. Extraordinario 232 de fecha21-Dic-2021*
+
+*Adicionado P.O. Extraordinario 196 de fecha 18-Dic-2020*
+
 VI. CONTRATOS. Por los contratos de adhesión de los servicios de agua potable:
 
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2024*
+*Reformada P.O. 8586 “L” de fecha 18-Dic-2024*
 
 a) Doméstico popular. 5.80 UMA
 
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2024*
+*Reformada P.O. 8586 “L” de fecha 18-Dic-2024*
 
 b) Doméstico medio. 6.29 UMA
 
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2024*
+*Reformada P.O. 8586 “L” de fecha 18-Dic-2024*
 
 c) Doméstico múltiple. 6.48 UMA
 
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2024*
+*Reformada P.O. 8586 “L” de fecha 18-Dic-2024*
 
 d) Doméstico residencial sin alberca. 13.54 UMA
 
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2024*
+*Reformada P.O. 8586 “L” de fecha 18-Dic-2024*
 
 e) Doméstico residencial con alberca de uso común. 14.02 UMA
 
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2024*
+*Reformada P.O. 8586 “L” de fecha 18-Dic-2024*
 
 f) Doméstico residencial con alberca de uso privado. 14.50 UMA
 
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2024*
+*Reformada P.O. 8586 “L” de fecha 18-Dic-2024*
 
 g) Doméstico comercial. 13.91 UMA
 
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2024*
+*Reformada P.O. 8586 “L” de fecha 18-Dic-2024*
 
 h) Comercial básico. 19.34 UMA
 
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2024*
+*Reformada P.O. 8586 “L” de fecha 18-Dic-2024*
 
 i) Comercial general. 24.17 UMA
 
@@ -6286,89 +8502,99 @@ j) Comercial especial. 56.40 UMA
 
 k) Comercial lavadora autos y camiones. 56.73 UMA
 
-l) Comercial purificadera dispensadora. 57.16 UMA
+l) Comercial purificadora dispensadora. 57.16 UMA
 
 m) Comercial lavadora y planchadora de ropa. 57.79 UMA
 
 n) Comercial macro medición. 60.43 UMA
 
-o) Industrial servicios. 67.68 UMA
+o) Industrial servicios 67.68 UMA
 
 p) Industrial producción. 77.35 UMA
 
-q) Servicio público oficinas 24.17 UMA
+q) Servicio público oficinas. 24.17 UMA
 
 r) Servicio público mercados. 25.32 UMA
 
 s) Servicio público hospitales. 26.49 UMA
 
-t) Servicio público escuelas públicas. 26.49 UMA
+t) Servicio público escuelas privadas. 26.49 UMA
 
-u) Campamentos (costo por persona). 0.30 UMA
+u) Campamentos (costo por persona) 0.30 UMA
 
-v) Contrato Comité Rural 2.15 UMA
+v) Contrato Comité Rural. 2.15 UMA
 
-VII. INTERCONEXIÓN. Por los costos de los derechos de interconexión a los servicios de agua potable o sistemas de drenaje y alcantarillado (medidas superiores a la 1/2” de diámetro hasta 3”).
+*Reformado P.O. 8380 “H” de fecha 28-Dic-2022*
 
-A) Para agua potable:
+*Reformada P.O. Extraordinario 232 de fecha21-Dic-2021*
 
-a. Usuarios domésticos (Fraccionamientos, Privadas, Clusters, Conjuntos habitacionales horizontales/verticales). Monto por vivienda.
+*Adicionado P.O. Extraordinario 196 de fecha 18-Dic-2020*
+
+VII. INTERCONEXIÓN. Por los costos de los derechos de interconexión a los servicios de agua potable o sistemas de drenaje y alcantarillado (medidas superiores a la ½” de diámetro hasta 3”).
+
+a) Para agua potable:
+
+(a) Usuarios domésticos (Fraccionamientos, Privadas, Clusters, Conjuntos habitacionales horizontales/verticales). Monto por vivienda.
 
 1\. Interés popular. 36.00 UMA
 
-2\. Interés medio. 54.00 UMA
+2\. Interés médio. 54.00 UMA
 
 3\. Interés residencial. 90.00 UMA
 
-b. Usuarios comerciales:
+(b) Usuarios comerciales:
 
 Diámetro de la toma:
 
-1\. Tres cuartos de pulgada (3/4”). 518.46 UMA
+1\. Tres cuartos de pulgada (¾”). 518.46 UMA
 
 2\. Una pulgada (1”). 788.46 UMA
 
-3\. Una pulgada y cuarto (1 1/4”). 1,058.46 UMA
+3\. Una pulgada y cuarto (1¼”). 1,058.46 UMA
 
-4\. Una pulgada y media (1 1/2”). 1,688.46 UMA
+4\. Una pulgada y media (1½”). 1,688.46 UMA
 
 5\. Dos pulgadas (2”). 3,038.46 UMA
 
-6\. Dos pulgadas y media (2 1/2”). 4,793.46 UMA
+6\. Dos pulgadas y media (2½”). 4,793.46 UMA
 
 7\. Tres pulgadas (3”). 6,278.46 UMA
 
-c. Usuarios industriales.
+(c) Usuarios industriales.
 
 Diámetro de la toma:
 
-1\. Tres cuartos de pulgada (3/4”). 1,035.00 UMA
+1\. Tres cuartos de pulgada (¾”). 1,035.00 UMA
 
 2\. Una pulgada (1”). 1,170.00 UMA
 
-3\. Una pulgada y cuarto (1 1/4”). 1,710.00 UMA
+3\. Una pulgada y cuarto (1¼”). 1,710.00 UMA
 
-4\. Una pulgada y media (1 1/2”). 2,520.00 UMA
+4\. Una pulgada y media (1½”). 2,520.00 UMA
 
 5\. Dos pulgadas (2”). 4,500.00 UMA
 
-6\. Dos pulgadas y media (2 1/2”). 7,200.00 UMA
+6\. Dos pulgadas y media (2½”). 7,200.00 UMA
 
 7\. Tres pulgadas (3”). 9,360.00 UMA
 
 8\. Cuatro pulgadas (4”). 10,890.00 UMA
 
-d. Usuarios para campamentos habitacionales:
+(d) Usuarios para campamentos habitacionales:
 
 1\. Por persona 8.37 UMA
 
-e. Usuarios para hoteles y moteles.
+(e) Usuarios para hoteles y moteles.
 
 1\. Por Habitación 22.50 UMA
 
-B) PARA DRENAJE Y ALCANTARILLADO.
+*Reformado P.O. 8380 “H” de fecha 28-Dic-2022*
 
-a. Usuarios domésticos (Fraccionamientos, Privadas, Clusters, Conjuntos habitacionales horizontales/verticales). Monto por vivienda.
+*Reformada P.O. Extraordinario 232 de fecha21-Dic-2021*
+
+b) PARA DRENAJE Y ALCANTARILLADO:.
+
+(a) Usuarios domésticos (Fraccionamientos, Privadas, Clusters, Conjuntos habitacionales horizontales/verticales/). Monto por vivenda.
 
 1\. Interés popular. 25.02 UMA
 
@@ -6376,57 +8602,63 @@ a. Usuarios domésticos (Fraccionamientos, Privadas, Clusters, Conjuntos habitac
 
 3\. Interés residencial. 63.00 UMA
 
-b. Usuarios comerciales:
+(b) Usuarios comerciales.
 
 Diámetro de la toma:
 
-1\. Tres cuartos de pulgada (3/4”). 362.92 UMA
+1\. Tres cuartos de pulgada (¾”). 362.92 UMA
 
 2\. Una pulgada (1”). 551.92 UMA
 
-3\. Una pulgada y cuarto (1 1/4”). 740.92 UMA
+3\. Una pulgada y cuarto (1¼”). 740.92 UMA
 
-4\. Una pulgada y media (1 1/2”). 1,181.92 UMA
+4\. Una pulgada y media (1½”). 1,181.92 UMA
 
 5\. Dos pulgadas (2”). 2,126.92 UMA
 
-6\. Dos pulgadas y media (2 1/2”). 3,355.42 UMA
+6\. Dos pulgadas y media (2½”). 3,355.42 UMA
 
 7\. Tres pulgadas (3”). 4,394.92 UMA
 
-c. Usuarios industriales.
+(c) Usuarios industriales.
 
 Diámetro de la toma:
 
-1\. Tres cuartos de pulgada (3/4”). 724.50 UMA
+1\. Tres cuartos de pulgada (¾”). 724.50 UMA
 
 2\. Una pulgada (1”). 819.00 UMA
 
-3\. Una pulgada y cuarto (1 1/4”). 1,197.00 UMA
+3\. Una pulgada y cuarto (1¼”). 1,197.00 UMA
 
-4\. Una pulgada y media (1 1/2”). 1,764.00 UMA
+4\. Una pulgada y media (1½”). 1,764.00 UMA
 
 5\. Dos pulgadas (2”). 3,150.00 UMA
 
-6\. Dos pulgadas y media (2 1/2”). 5,040.00 UMA
+6\. Dos pulgadas y media (2½”). 5,040.00 UMA
 
 7\. Tres pulgadas (3”). 6,552.00 UMA
 
 8\. Cuatro pulgadas (4”). 7,623.00 UMA
 
-d. Usuarios para campamentos habitacionales:
+(d) Para campamentos habitacionales:
 
-1\. Por persona. 5.86 UMA
+1\. Por persona 5.86 UMA
 
-e. Para hoteles y moteles:
+(e) Para hoteles y moteles:
 
 1\. Por Habitación. 15.75 UMA
 
-VIII. SUPERVISIÓN. Por los costos de los gastos de supervisión de los trabajos de interconexión a los servicios de agua potable o sistemas de drenaje y alcantarillado (medidas superiores a la 1/2” de diámetro).
+*Reformado P.O. 8380 “H” de fecha 28-Dic-2022*
+
+*Reformada P.O. Extraordinario 232 de fecha21-Dic-2021*
+
+*Adicionado P.O. Extraordinario 196 de fecha 18-Dic-2020*
+
+VIII. SUPERVISIÓN. Por los costos de los gastos de supervisión de los trabajos de interconexión a los servicios de agua potable o sistemas de drenaje y alcantarillado (medidas superiores a la ½” de diametro)
 
 A) Para agua potable:
 
-a. Usuarios domésticos (Fraccionamientos, Privadas, Clusters, Conjuntos habitacionales horizontales/verticales). Monto por vivienda.
+(a) Usuarios domésticos (fraccionamientos o conjuntos habitacionales horizontales/verticales). Monto por cada vivenda:
 
 1\. Interés popular. 3.6 UMA
 
@@ -6434,257 +8666,291 @@ a. Usuarios domésticos (Fraccionamientos, Privadas, Clusters, Conjuntos habitac
 
 3\. Interés residencial. 9.0 UMA
 
-b. Usuarios comerciales:
+(b) Usuarios comerciales.
 
-Diámetro de la toma:
+Diámetro de la toma de agua:
 
-1\. Tres cuartos de pulgada (3/4”). 51.84 UMA
+1\. Tres cuartos de pulgada (¾”). 51.84 UMA
 
 2\. Una pulgada (1”). 78.84 UMA
 
-3\. Una pulgada y cuarto (1 1/4”). 105.84 UMA
+3\. Una pulgada y cuarto (1¼”). 105.84 UMA
 
-4\. Una pulgada y media (1 1/2”). 168.84 UMA
+4\. Una pulgada y media (1½”). 168.84 UMA
 
 5\. Dos pulgadas (2”). 303.84 UMA
 
-6\. Dos pulgadas y media (2 1/2”). 479.84 UMA
+6\. Dos pulgadas y media (2½”). 479.84 UMA
 
 7\. Tres pulgadas (3”). 627.84 UMA
 
-c. Usuarios industriales.
+(c) Usuarios industriales.
 
-Diámetro de la toma:
+Diámetro de la toma de agua:
 
-1\. Tres cuartos de pulgada (3/4”). 103.50 UMA
+1\. Tres cuartos de pulgada (¾”). 103.50 UMA
 
 2\. Una pulgada (1”). 117.00 UMA
 
-3\. Una pulgada y cuarto (1 1/4”). 171.00 UMA
+3\. Una pulgada y cuarto (1¼”). 171.00 UMA
 
-4\. Una pulgada y media (1 1/2”). 252.00 UMA
+4\. Una pulgada y media (1½”). 252.00 UMA
 
 5\. Dos pulgadas (2”). 450.00 UMA
 
-6\. Dos pulgadas y media (2 1/2”). 720.00 UMA
+6\. Dos pulgadas y media (2½”). 720.00 UMA
 
 7\. Tres pulgadas (3”). 936.00 UMA
 
 8\. Cuatro pulgadas (4”). 1,089.00 UMA
 
-d. Usuarios para campamentos habitacionales:
-
-1\. Por persona 0.84 UMA
-
-e. Usuarios para hoteles y moteles.
-
-1\. Por Habitación 2.00 UMA
-
-B) PARA DRENAJE Y ALCANTARILLADO.
-
-a. Usuarios domésticos (Fraccionamientos, Privadas, Clusters, Conjuntos habitacionales horizontales/verticales). Monto por vivienda.
-
-1\. Interés popular. 3.6 UMA
-
-2\. Interés medio. 5.4 UMA
-
-3\. Interés residencial. 9.0 UMA
-
-b. Usuarios comerciales:
-
-Diámetro de la toma:
-
-1\. Tres cuartos de pulgada (3/4”). 51.84 UMA
-
-2\. Una pulgada (1”). 78.84 UMA
-
-3\. Una pulgada y cuarto (1 1/4”). 105.84 UMA
-
-4\. Una pulgada y media (1 1/2”). 168.84 UMA
-
-5\. Dos pulgadas (2”). 303.84 UMA
-
-6\. Dos pulgadas y media (2 1/2”). 479.84 UMA
-
-7\. Tres pulgadas (3”). 627.84 UMA
-
-c. Usuarios industriales.
-
-Diámetro de la toma:
-
-1\. Tres cuartos de pulgada (3/4”). 103.50 UMA
-
-2\. Una pulgada (1”). 117.00 UMA
-
-3\. Una pulgada y cuarto (1 1/4”). 171.00 UMA
-
-4\. Una pulgada y media (1 1/2”). 252.00 UMA
-
-5\. Dos pulgadas (2”). 450.00 UMA
-
-6\. Dos pulgadas y media (2 1/2”). 720.00 UMA
-
-7\. Tres pulgadas (3”). 936.00 UMA
-
-8\. Cuatro pulgadas (4”). 1,089.00 UMA
-
-d. Usuarios para campamentos habitacionales:
+(d) Para campamentos habitacionales:
 
 1\. Por persona. 0.84 UMA
 
-e. Usuarios para hoteles y moteles.
+(e) Usuarios ara hoteles y moteles.
 
 1\. Por Habitación. 2.00 UMA
+
+B) PARA DRENAJE Y/O ALCANTARILLADO:
+
+(a) Usuarios domésticos (fraccionamientos o conjuntos habitacionales horizontales/verticales). Monto por cada vivienda:
+
+1\. Interés popular. 3.6 UMA
+
+2\. Interés medio. 5.4 UMA
+
+3\. Interés residencial. 9.0 UMA
+
+(b) Usuarios comerciales.
+
+Diámetro de la toma de agua:
+
+1\. Tres cuartos de pulgada (¾”). 51.84 UMA
+
+2\. Una pulgada (1”). 78.84 UMA
+
+3\. Una pulgada y cuarto (1¼”). 105.84 UMA
+
+4\. Una pulgada y media (1½”). 168.84 UMA
+
+5\. Dos pulgadas (2”). 303.84 UMA
+
+6\. Dos pulgadas y media (2½”). 479.84 UMA
+
+7\. Tres pulgadas (3”). 627.84 UMA
+
+(c) Usuarios industriales.
+
+Diámetro de la toma de agua:
+
+1\. Tres cuartos de pulgada (¾”). 103.50 UMA
+
+2\. Una pulgada (1”). 117.00 UMA
+
+3\. Una pulgada y cuarto (1¼”). 171.00 UMA
+
+4\. Una pulgada y media (1½”). 252.00 UMA
+
+5\. Dos pulgadas (2”). 450.00 UMA
+
+6\. Dos pulgadas y media (2½”). 720.00 UMA
+
+7\. Tres pulgadas (3”). 936.00 UMA
+
+8\. Cuatro pulgadas (4”). 1,089.00 UMA
+
+(d) Usuarios para campamentos habitacionales.
+
+1\. Por persona 0.84 UMA
+
+(e) Usuarios Para hoteles y moteles.
+
+1\. Por Habitación. 2.00 UMA
+
+*Reformado P.O. 8380 “H” de fecha 28-Dic-2022*
+
+*Reformada P.O. Extraordinario 232 de fecha21-Dic-2021*
+
+*Adicionado P.O. Extraordinario 196 de fecha 18-Dic-2020*
 
 IX. PIPAS.
 
 A) SUMINISTRO DE AGUA POTABLE:
 
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2024*
+*Reformada P.O. 8586 “L” de fecha 18-Dic-2024*
 
 1\. Suministro de 5 mil litros de agua potable (incluye renta de la pipa). 11.78 UMA
 
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2024*
+2\. Suministro de 10 mil litros de agua potable (no incluye renta de la pipa). 17.27 UMA
 
-2\. Suministro de 10 mil litros de agua potable (no incluye renta de la pipa):
+*Reformada P.O. 8586 “L” de fecha 18-Dic-2024*
 
-a. Zona Ríos, Chontalpa y Sierra 14.69 UMA
+a. Zona Rios, Chontalpa, Sierra 14.69 UMA
 
-b. Zona Costera 22.04 UMA
+*Reformada P.O. 8586 “L” de fecha 18-Dic-2024*
 
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2024*
+b. Zona costera 22.04 UMA
 
-3\. Suministro de 10 mil litros de agua potable para uso doméstico (incluye la renta de la pipa en un radio de hasta 10 km a la redonda de la planta potabilizadora donde cargará). 29.39 UMA
+*Reformada P.O. 8586 “L” de fecha 18-Dic-2024*
 
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2024*
+3\. Suministro de 10 mil litros de agua potable para uso doméstico (incluye la renta de la pipa en un radio de hasta 10 Km a la redonda de la planta potabilizadora donde cargará). 29.39 UMA
 
-4\. Suministro de 10 mil litros de agua potable para uso doméstico (incluye la renta de la pipa en un radio de hasta 20 km a la redonda de la planta potabilizadora donde cargará). 44.08 UMA
+*Reformada P.O. 8586 “L” de fecha 18-Dic-2024*
 
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2024*
+4\. Suministro de 10 mil litros de agua potable para uso doméstico (incluye la renta de la pipa en un radio de hasta 20 Km a la redonda de la planta potabilizadora donde cargará). 44.08 UMA
 
-5\. Suministro de 10 mil litros de agua potable para uso doméstico (incluye la renta de la pipa en un radio de hasta 30 km a la redonda de la planta potabilizadora donde cargará). 58.78 UMA
+*Reformada P.O. 8586 “L” de fecha 18-Dic-2024*
 
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2024*
+5\. Suministro de 10 mil litros de agua potable para uso doméstico (incluye la renta de la pipa en un radio de hasta 30 Km a la redonda de la planta potabilizadora donde cargará). 58.78 UMA
 
-6\. Suministro de 10 mil litros de agua potable para uso industrial (incluye la renta de la pipa en un radio de hasta 30 km a la redonda de la planta potabilizadora donde cargará). 58.78 UMA
+*Reformada P.O. 8586 “L” de fecha 18-Dic-2024*
 
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2024*
+6\. Suministro de 10 mil litros de agua potable para uso industrial (incluye la renta de la pipa en un radio de hasta 30 Km a la redonda de la planta potabilizadora donde cargará). 58.78 UMA
 
-7\. Suministro de un litro de agua potable. 0.03 UMA
+*Reformada P.O. 8586 “L” de fecha 18-Dic-2024*
 
-B) SUMINISTRO DE AGUA TRATADA DE PLANTAS DE TRATAMIENTO DE AGUA RESIDUALES, PARA USO INDUSTRIAL Y AGRICOLA:
+7\. Suministro de un litro de agua potable. 0.39 UMA
 
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2024*
+*Adicionado P.O. 8380 “H” de fecha 28-Dic-2022*
+
+B) SUMINISTRO DE AGUA TRATADA DE PLANTAS DE TRATAMIENTO DE AGUA RESIDUALES,PARA USO INDUSTRIAL Y AGRICOLA:
+
+*Reformada P.O. 8586 “L” de fecha 18-Dic-2024*
 
 1\. Suministro de 1 metro cúbico de agua tratada sin pipa. 0.39 UMA
 
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2024*
+*Reformada P.O. 8586 “L” de fecha 18-Dic-2024*
 
 2.Suministro de 10 metros cúbicos de agua tratada (incluye renta de pipa en un radio de hasta 10 km a la redonda de la planta potabilizadora donde cargará) 13.42 UMA
 
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2024*
+*Reformada P.O. 8586 “L” de fecha 18-Dic-2024*
 
 3\. Suministro de 10 metros cúbicos de agua tratada (incluye renta de pipa en un radio de hasta 20 km a la redonda de la planta potabilizadora donde cargará) 20.12 UMA
 
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2024*
+*Reformada P.O. 8586 “L” de fecha 18-Dic-2024*
 
 4.Suministro de 10 metros cúbicos de agua tratada (incluye renta de pipa en un radio de hasta 30 km a la redonda de la planta potabilizadora donde cargará). 26.84 UMA
 
+*Reformado P.O. 8380 “H” de fecha 28-Dic-2022*
+
+*Reformada P.O. Extraordinario 232 de fecha21-Dic-2021*
+
+*Adicionado P.O. Extraordinario 196 de fecha 18-Dic-2020*
+
 X. TOMAS DOMICILIARIAS. Por los costos relacionados con la toma de agua domiciliaria (por inmueble):
 
-A) Instalación.
+a) Instalación.
 
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2024*
+*Reformada P.O. 8586 “L” de fecha 18-Dic-2024*
 
-1\. De media pulgada (1/2”) de diámetro en terracería/arcilla hasta un metro cúbico de excavación (no incluye material). 9.13 UMA
+1\. De media pulgada (1/2”) de diámetro en terracería/arcilla hasta un metro cúbico de excavación (no incluye material). 9.13 UMA
 
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2024*
+*Reformada P.O. 8586 “L” de fecha 18-Dic-2024*
 
 2\. Por cada metro cúbico de excavación adicional en terracería/arcilla (no incluye material). 3.70 UMA
 
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2024*
+*Reformada P.O. 8586 “L” de fecha 18-Dic-2024*
 
-3\. De media pulgada (1/2”) de diámetro en asfalto/concreto hasta un metro cúbico de excavación (no incluye material). 15.21 UMA
+3\. De media pulgada (1/2”) de diámetro en asfalto/concreto hasta un metro cúbico de excavación. 15.21 UMA
 
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2024*
+*Reformada P.O. 8586 “L” de fecha 18-Dic-2024*
 
 4\. Por cada metro cúbico de excavación adicional en asfalto/concreto. 5.03 UMA
 
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2024*
+*Reformada P.O. 8586 “L” de fecha 18-Dic-2024*
 
-B) Reinstalación/reconexión. 14.80 UMA
+b) Reinstalación/reconexión. 14.80 UMA
 
-XI. MEDIDORES, CUADROS Y VÁLVULAS. Por suministro e instalación de medidor, cuadro y válvula. (Por inmueble).
+*Reformado P.O. 8380 “H” de fecha 28-Dic-2022*
 
-a) Suministro e instalación de medidor de media pulgada (1/2”) de diámetro. 20.33 UMA
+*Reformada P.O. Extraordinario 232 de fecha21-Dic-2021*
 
-b) Instalación de medidor de media pulgada (1/2”) de diámetro. 3.50 UMA
+*Adicionado P.O. Extraordinario 196 de fecha 18-Dic-2020*
 
-c) Suministro e instalación de cuadro y válvula de media pulgada (1/2”) de diámetro (no incluye material). 11.50 UMA
+XI. MEDIDORES, CUADROS Y VÁLVULAS. Por suministro e instalación de medidor, cuadro y vávula. (Por inmueble)
+
+a) Suministro e instalación de medidor de media pulgada (1/2”) de diámetro. 20.33 UMA
+
+b) Instalación de medidor de media pulgada (1/2”) de diámetro. 3.50 UMA
+
+c) Suministro e instalación de cuadro y válvula de media pulgada (1/2”) de diámetro (no incluye material). 11.50 UMA
 
 d) Instalación de cuadro y válvula de media pulgada (1/2”) de diámetro (no incluye material). 4.50 UMA
 
-e) Suministro e instalación de medidor de una pulgada (1”) de diámetro. 46.62 UMA
+e) Suministro e instalación de medidor de una pulgada (1”) de diámetro. 46.62 UMA
 
-f) Instalación de medidor de una pulgada (1”) de diámetro. 3.50 UMA
+f) Instalación de medidor de una pulgada (1”) de diámetro. 3.50 UMA
 
 g) Suministro e instalación de cuadro y válvula de una pulgada (1”) de diámetro (no incluye material). 10.82 UMA
 
-h) Instalación de cuadro y válvula de una pulgada (1”) de diámetro (no incluye material). 4.50 UMA
+h) Instalación de cuadro y válvula de una pulgada (1”) de diámetro (no incluye material). 4.50 UMA
 
-i) Suministro e instalación de medidor de dos pulgadas (2”) de diámetro. 67.70 UMA
+i) Suministro e instalación de medidor de dos pulgadas (2”) de diámetro. 67.70 UMA
 
 j) Instalación de medidor de dos pulgadas (2”) de diámetro. 3.50 UMA
 
-k) Suministro e instalación de cuadro y válvula de dos pulgadas (2") de diámetro (no incluye material). 9.83 UMA
+k) Suministro e instalación de cuadro y válvula de dos pulgadas (2”) de diámetro (no incluye material). 9.83 UMA
 
-l) Instalación de cuadro y válvula de dos pulgadas (2") de diámetro (no incluye material). 4.50 UMA
+l) Instalación de cuadro y válvula de dos pulgadas (2”) de diámetro (no incluye material). 4.50 UMA
 
-m) Suministro e instalación de medidor sencillo de tres pulgadas (3") de diámetro. 107.11 UMA
+m) Suministro e instalación de medidor sencillo de tres pulgadas (3”) de diámetro 107.11 UMA
 
-n) Instalación de medidor de tres pulgadas (3") de diámetro. 21.42 UMA
+n) Instalación de medidor de tres pulgadas (3”) de diámetro. 21.42 UMA
 
-o) Suministro e instalación de cuadro y válvula de tres pulgadas (3") de diámetro (no incluye material). 10.82 UMA
+o) Suministro e instalación de cuadro y válvula de tres pulgadas (3”) de diámetro (no incluye material). 10.82 UMA
 
-p) Instalación de cuadro y válvula de tres pulgadas (3") de diámetro (no incluye material). 14.50 UMA
+p) Instalación de cuadro y válvula de tres pulgadas (3”) de diámetro (no incluye material). 14.50 UMA
 
 q) Suministro e instalación de macro medidor ultrasónico con sistema remoto, de media pulgada (1/2”). 243.26 UMA
 
-r) Suministro e instalación de macro medidor ultrasónico con sistema remoto, de una pulgada (1"). 254.31 UMA
+r) Suministro e instalación de macro medidor untrásonico con sistema de remoto, de una pulgada (1”) 254.31 UMA
 
-s) Suministro e instalación de macro medidor ultrasónico con sistema remoto, de dos pulgadas (2”). 275.48 UMA
+s) Suministro e instalación de macro medidor untrásonico con sistema de remoto, de dos pulgadas (2”) 275.48 UMA
 
-t) Suministro e instalación de macro medidor ultrasónico con sistema remoto, de tres pulgadas (3"). 297.85 UMA
+t) Suministro e instalación de macro medidor untrásonico con sistema de remoto, de tres pulgada (3”) 297.85 UMA
+
+*Reformado P.O. 8380 “H” de fecha 28-Dic-2022*
+
+*Reformada P.O. Extraordinario 232 de fecha21-Dic-2021*
+
+*Adicionado P.O. Extraordinario 196 de fecha 18-Dic-2020*
 
 XII. DESAZOLVE. Por los costos del servicio de desazolve:
 
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2024*
+*Reformada P.O. 8586 “L” de fecha 18-Dic-2024*
 
 a) De fosa séptica en un radio de hasta 10 km a la redonda de la planta de tratamiento de aguas residuales donde se descargará. 32.10 UMA
 
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2024*
+*Reformada P.O. 8586 “L” de fecha 18-Dic-2024*
 
 b) De fosa séptica en un radio de hasta 20 km a la redonda de la planta de tratamiento de aguas residuales donde se descargará. 35.31 UMA
 
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2024*
+*Reformada P.O. 8586 “L” de fecha 18-Dic-2024*
 
 c) De fosa séptica en un radio de hasta 30 km a la redonda de la planta de tratamiento de aguas residuales donde se descargará. 42.80 UMA
 
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2024*
+*Reformada P.O. 8586 “L” de fecha 18-Dic-2024*
 
 d) Metro cúbico de descarga de aguas residuales a la planta de tratamiento de agua residuales. 3.20 UMA
 
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2024*
+*Reformada P.O. 8586 “L” de fecha 18-Dic-2024*
 
 e) Servicio de un equipo hidroneumático tipo Vactor para desazolve de alcantarillado hasta 100 metros lineales. 17.10 UMA
 
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2024*
+*Reformada P.O. 8586 “L” de fecha 18-Dic-2024*
 
-f) Servicio de un equipo hidroneumático tipo Váctor para desazolve de un pozo de visita de tipo común, incluye limpieza con agua a presión 4.33 UMA
+f) Servicio de un equipo hidroneumático tipo Váctor para desazolve de un pozo de visita de tipo común, incluye limpieza con agua a presión. 4.33 UMA
 
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2024*
+*Reformada P.O. 8586 “L” de fecha 18-Dic-2024*
 
-g) Servicio de un equipo hidroneumático tipo Váctor para desazolve de un pozo de sedimentos y desarenador, incluye limpieza con agua a presión 125.23 UMA
+g) Servicio de un equipo hidroneumático tipo Váctor para desazolve de un pozo de sedimentos y desarenador, incluye limpieza con agua a presión. 125.23 UMA
+
+*Reformado P.O. 8380 “H” de fecha 28-Dic-2022*
+
+*Reformada P.O. Extraordinario 232 de fecha21-Dic-2021*
+
+*Adicionado P.O. Extraordinario 196 de fecha 18-Dic-2020*
 
 XIII. CAMBIOS, CONSTANCIAS, BAJAS. Por los costos de cambios, constancias, bajas y reactivación:
 
@@ -6702,17 +8968,17 @@ f) Constancia de no adeudo a usuario con toma comercial. 2.38 UMA
 
 g) Constancia de no adeudo a usuario con toma industrial. 2.96 UMA
 
-h) Constancia de no adeudo a usuario con toma servicio público 2.96 UMA
+h) Constancia de no adeudo a usuario con toma servicio público. 2.96 UMA
 
-i) Constancia de no adeudo a usuario con toma campamento. 2.96 UMA
+i) Constancia de factibilidad del servicio de agua. 2.96 UMA
 
-j) Constancia de factibilidad del servicio de agua (toma 1/2”). 2.96 UMA
+j) Constancia de factibilidad del servicio de agua (toma ½”). 2.96 UMA
 
 k) Constancia de no contrato de agua potable. 2.96 UMA
 
 l) Cambio de nombre/razón social del usuario en el contrato. 1.19 UMA
 
-m) Cambio de domicilio del usuario en el contrato. 1.19 UMA
+m) Cambio de domicilio del usuario en el contrato 1.19 UMA
 
 n) Baja temporal del contrato (liquidando adeudo). 2.38 UMA
 
@@ -6724,7 +8990,11 @@ q) Visita de Inspección por Trámite Administrativo 3.53 UMA
 
 r) Espacio publicitario mensual en recibo de pago 75.48 UMA
 
-XIV. REVISIÓN DE PROYECTOS:
+*Reformado P.O. 8380 “H” de fecha 28-Dic-2022*
+
+*Reformada P.O. Extraordinario 232 de fecha21-Dic-2021*
+
+XIV. REVISIÓN DE PROYECTOS.
 
 A) Revisión para agua potable.
 
@@ -6738,37 +9008,37 @@ c. Interés residencial 5.40 UMA
 
 2\. Usuarios comerciales. Diámetro de la toma:
 
-a. Tres cuartos de pulgada (3/4”). 31.10 UMA
+a. Tres cuartos de pulgada(¾"). 31.10 UMA
 
-b. Una pulgada (1”). 47.30 UMA
+b. Una pulgada (1"). 47.30 UMA
 
-c. Una pulgada y cuarto (1 1/4”). 63.50 UMA
+c. Una pulgada y cuarto (1¼"). 63.50 UMA
 
-d. Una pulgada y media (1 1/2”). 101.30 UMA
+d. Una pulgada y media (1½"). 101.30 UMA
 
-e. Dos pulgadas (2”). 182.28 UMA
+e. Dos pulgadas (2"). 182.28 UMA
 
-f. Dos pulgadas y media (2 1/2”). 207.60 UMA
+f. Dos pulgadas y media (2½"). 207.60 UMA
 
-g. Tres pulgadas (3”). 376.70 UMA
+g. Tres pulgadas (3"). 376.70 UMA
 
 3\. Usuarios Industriales. Diámetro de la toma:
 
-a. Tres cuartos de pulgada (3/4”). 62.10 UMA
+a. Tres cuartos de pulgada (¾"). 62.10 UMA
 
-b. Una pulgada (1”). 70.20 UMA
+b. Una pulgada (1"). 70.20 UMA
 
-c. Una pulgada y cuarto (1 1/4”). 102.60 UMA
+c. Una pulgada y cuarto (1¼"). 102.60 UMA
 
-d. Una pulgada y media (1 1/2”). 151.20 UMA
+d. Una pulgada y media (1½"). 151.20 UMA
 
-e. Dos pulgadas (2”). 270.00 UMA
+e. Dos pulgadas (2"). 270.00 UMA
 
-f. Dos pulgadas y media (2 1/2”). 432.00 UMA
+f. Dos pulgadas y media (2½"). 432.00 UMA
 
-g. Tres pulgadas (3”). 361.60 UMA
+g. Tres pulgadas (3"). 361.60 UMA
 
-h. Cuatro pulgadas (4”). 653.40 UMA
+h. Cuatro pulgadas (4"). 653.40 UMA
 
 4\. Para campamento habitacionales:
 
@@ -6784,43 +9054,43 @@ B) Revisión para drenaje y/o alcantarillado:
 
 a. Interés popular. 2.16 UMA
 
-b. Interés medio. 3.24 UMA
+b. Interés medio 3.24 UMA
 
 c. Interés residencial 5.40 UMA
 
 2\. Usuarios comerciales. Diámetro de la toma:
 
-a. Tres cuartos de pulgada (3/4”). 31.10 UMA
+a. Tres cuartos de pulgada(¾"). 31.10 UMA
 
-b. Una pulgada (1”). 47.30 UMA
+b. Una pulgada (1"). 47.30 UMA
 
-c. Una pulgada y cuarto (1 1/4”). 63.50 UMA
+c. Una pulgada y cuarto (1¼"). 63.50 UMA
 
-d. Una pulgada y media (1 1/2”). 101.30 UMA
+d. Una pulgada y media (1½"). 101.30 UMA
 
-e. Dos pulgadas (2”). 182.28 UMA
+e. Dos pulgadas (2"). 182.28 UMA
 
-f. Dos pulgadas y media (2 1/2”). 207.60 UMA
+f. Dos pulgadas y media (2½"). 207.60 UMA
 
-g. Tres pulgadas (3”). 376.70 UMA
+g. Tres pulgadas (3"). 376.70 UMA
 
 3\. Usuarios Industriales. Diámetro de la toma:
 
-a. Tres cuartos de pulgada (3/4”). 62.10 UMA
+a. Tres cuartos de pulgada (¾"). 62.10 UMA
 
-b. Una pulgada (1”). 70.20 UMA
+b. Una pulgada (1"). 70.20 UMA
 
-c. Una pulgada y cuarto (1 1/4”). 102.60 UMA
+c. Una pulgada y cuarto (1¼"). 102.60 UMA
 
-d. Una pulgada y media (1 1/2”). 151.20 UMA
+d. Una pulgada y media (1½"). 151.20 UMA
 
-e. Dos pulgadas (2”). 270.00 UMA
+e. Dos pulgadas (2"). 270.00 UMA
 
-f. Dos pulgadas y media (2 1/2”). 432.00 UMA
+f. Dos pulgadas y media (2½"). 432.00 UMA
 
-g. Tres pulgadas (3”). 361.60 UMA
+g. Tres pulgadas (3"). 361.60 UMA
 
-h. Cuatro pulgadas (4”). 653.40 UMA
+h. Cuatro pulgadas (4"). 653.40 UMA
 
 4\. Para campamento habitacionales:
 
@@ -6830,57 +9100,61 @@ a. Por persona. 0.50 UMA
 
 a. Por Habitación. 1.20 UMA
 
+*Adicionado P.O. 8380 “H” de fecha 28-Dic-2022*
+
 XV. AGUA PURIFICADA. Por los costos de la prestación del servicio de agua purificada:
 
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2024*
+a) Suministro de agua purificada, en planta, para rellenar garrafón de 20 lts. público en general (no incluye garrafón). 0.11 UMA
 
-b) Suministro de agua purificada en garrafón de 20 Its. con reparto al público en general (no incluye garrafón) dentro del Periférico de la Ciudad de Villahermosa. 0.32 UMA
+*Reformada P.O. 8586 “L” de fecha 18-Dic-2024*
 
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2024*
+b) Suministro de agua purificada en garrafón de 20 lts. con reparto al público en general (no incluye garrafón) dentro del Periférico de la Ciudad de Villahermosa. 0.32 UMA
+
+*Reformada P.O. 8586 “L” de fecha 18-Dic-2024*
 
 c) Suministro de agua purificada en botella en presentación de 500 ml. 0.06 UMA
 
-*REFORMADO, P.O. 18 DE DICIEMBRE DE 2024*
+*Reformada P.O. 8586 “L” de fecha 18-Dic-2024*
 
 d) Suministro de agua purificada en botella en presentación de 350 ml. 0.04 UMA
 
-*ADICIONADO, P.O. 18 DE DICIEMBRE DE 2024*
+*Adicionada P.O. 8586 “L” de fecha 18-Dic-2024*
 
-e) Envío de 80 a 100 garrafones de agua purificada de 20 Its (no incluye garrafón ni llenado) fuera del Periférico de la Ciudad de Villahermosa hasta 10 kilómetros a la redonda. 12.42 UMA
+e) Envío de 80 a 100 garrafones de agua purificada de 20 lts (no incluye garrafón ni llenado) fuera del Periférico de la Ciudad de Villahermosa hasta 10 kilómetros a la redonda. 12.42 UMA
 
-*ADICIONADO, P.O. 18 DE DICIEMBRE DE 2024*
+*Adicionada P.O. 8586 “L” de fecha 18-Dic-2024*
 
-f) Envío de 80 a 100 garrafones de agua purificada de 20 Its (no incluye garrafón ni llenado) fuera del Periférico de la Ciudad de Villahermosa hasta 20 kilómetros a la redonda. 21.32 UMA
+f) Envío de 80 a 100 garrafones de agua purificada de 20 lts (no incluye garrafón ni llenado) fuera del Periférico de la Ciudad de Villahermosa hasta 20 kilómetros a la redonda. 21.32 UMA
 
-*ADICIONADO, P.O. 18 DE DICIEMBRE DE 2024*
+*Adicionada P.O. 8586 “L” de fecha 18-Dic-2024*
 
-g) Envío de 80 a 100 garrafones de agua purificada de 20 Its (no incluye garrafón ni llenado) fuera del Periférico de la Ciudad de Villahermosa hasta 30 kilómetros a la redonda. 28.60 UMA
+g) Envío de 80 a 100 garrafones de agua purificada de 20 lts (no incluye garrafón ni llenado) fuera del Periférico de la Ciudad de Villahermosa hasta 30 kilómetros a la redonda. 28.60 UMA
 
-##### Sección SEXTA · SERVICIO ESTATAL DE ADMINISTRACIÓN DE BIENES ASEGURADOS, ABANDONADOS O DECOMISADOS
+*Adicionada P.O. 8065 “C” de fecha 21-Dic-2019*
+
+##### SECCIÓN SEXTA · SERVICIO ESTATAL DE ADMINISTRACIÓN DE BIENES ASEGURADOS, ABANDONADOS O DECOMISADOS
+
+*Reformado P.O. Extraordinario 196 de fecha 18-Dic-2020*
+
+*Adicionada P.O. 8065 “C” de fecha 21-Dic-2019*
 
 ###### Artículo 113 Bis.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 18 DE DICIEMBRE DE 2020*
-
 Por los servicios prestados por el Servicio Estatal de Administración de Bienes Asegurados, Abandonados o Decomisados, organismo descentralizado del Gobierno del Estado, se causarán y pagarán los derechos siguientes:
-
-*ADICIONADA, P.O. 21 DE DICIEMBRE DE 2019*
 
 I. Por el servicio de devolución. 1.0 UMA
 
-*REFORMADA, P.O. 18 DE DICIEMBRE DE 2020*
+*Reformado P.O. Extraordinario 196 de fecha 18-Dic-2020*
 
 II. Por el resguardo diario de bienes muebles a partir de su recepción. 1.0 UMA
 
-*REFORMADA, P.O. 18 DE DICIEMBRE DE 2020*
+*Reformado P.O. Extraordinario 196 de fecha 18-Dic-2020*
 
 III. Por el resguardo diario de bienes inmuebles a partir de su recepción. 1.0 UMA
 
-*ADICIONADA, P.O. 21 DE DICIEMBRE DE 2019*
-
 IV. Para el caso de aseguramiento de numerarios se cobrará por día. 1.0 UMA
 
-*ADICIONADA, P.O. 18 DE DICIEMBRE DE 2020*
+*Adicionado P.O. Extraordinario 196 de fecha 18-Dic-2020*
 
 V. Por el resguardo de vehículos retenidos, accidentados o descompuestos en las vías públicas de jurisdicción estatal, por día:
 
@@ -6896,7 +9170,7 @@ e) Camiones de redilas de dos ejes y plataforma. 1.50 UMA
 
 f) Tráileres y semirremolques. 1.50 UMA
 
-*ADICIONADA, P.O. 18 DE DICIEMBRE DE 2020*
+*Adicionado P.O. Extraordinario 196 de fecha 18-Dic-2020*
 
 VI. Por el arrastre hasta 25 kilómetros:
 
@@ -6914,83 +9188,153 @@ f) Tráileres. 23.00 UMA
 
 g) Semirremolques. 46.00 UMA
 
-*ADICIONADA, P.O. 18 DE DICIEMBRE DE 2020*
+*Adicionado P.O. Extraordinario 196 de fecha 18-Dic-2020*
 
-VII. Por cada kilómetro o fracción siguiente en el servicio de arrastre. 0.25 UMA
-
-*ADICIONADO, P.O. 21 DE DICIEMBRE DE 2019*
+VII. Por cada kilómetro o fracción siguiente en el servicio de arrastre. 0.28 UMA
 
 Cuando la víctima sea quien solicite la devolución de un bien mueble o inmueble, se cobrará únicamente el servicio de devolución.
 
-##### Sección SÉPTIMA · MUSEO INTERACTIVO PAPAGAYO
+*Adicionada P.O. Extraordinario 232 de fecha 21-Dic-2021*
+
+##### SECCIÓN SÉPTIMA · MUSEO INTERACTIVO PAPAGAYO
 
 ###### Artículo 113 Ter.
-
-*ADICIONADO, P.O. 21 DE DICIEMBRE DE 2021*
 
 Por los servicios prestados por el Museo Interactivo Papagayo, organismo público descentralizado del Gobierno del Estado, se causarán y pagarán los siguientes derechos:
 
 I. Entrada general:
 
-a) Niño. 0.71 UMA
+*Reformado P.O. 8793 12-Dic-2026*
 
-b) Adulto. 0.85 UMA
+a) Niño. 0.73 UMA
 
-II. Por el estacionamiento, por vehículo. 0.14 UMA
+*Reformado P.O. 8793 12-Dic-2026*
 
-III. Por el uso diario del salón de eventos del museo, hasta 50 personas. 71.32 UMA
+b) Adulto. 0.87 UMA
 
-Adicionalmente el Museo podrá brindar el salón de eventos, a elección de los contribuyentes en alguna de las siguientes modalidades:
+*Reformado P.O. 8793 12-Dic-2026*
+
+II. Por el estacionamiento, por vehículo. 0.16 UMA
+
+*Reformado P.O. 8793 12-Dic-2026*
+
+III. Renta-salón para eventos del museo, hasta 50 personas por 4 horas. Aplica restricciones. 42.00 UMA
+
+*Adicionalmente el Museo podrá brindar el salón de*
+
+eventos, a elección de los contribuyentes en alguna de las siguientes modalidades:
 
 a) Fiesta Cometa, hasta 50 niños y 50 adultos.
 
-1\. De lunes a jueves. 75.30 UMA
+*Reformado P.O. 8793 12-Dic-2026*
+
+1\. De martes a jueves. 82.00 UMA
 
 2\. De viernes a domingo. 84.20 UMA
 
-b) Fiesta Papalote, hasta 50 niños y 80 adultos.
+*Derogado P.O. 8793 12-Dic-2026*
 
-1\. De lunes a jueves. 80.09 UMA
+b) Se deroga.
 
-2\. De viernes a domingo. 87.62 UMA
+c) Grand Fiesta Papagayo, hasta 50 niños y 80
 
-c) Grand Fiesta Papagayo, hasta 50 niños y 80 adultos.
+adultos.
 
-1\. De lunes a jueves 85.57 UMA
+*Reformado P.O. 8793 12-Dic-2026*
+
+1\. De martes a jueves 93.75 UMA
 
 2\. De viernes a domingo 91.73 UMA
 
-d) Fiesta Papagayitos, hasta 20 niños y 30 adultos. 44.63 UMA
+*Derogado P.O. 8793 12-Dic-2026*
+
+d) Se deroga.
+
+*Reformado P.O. 8793 12-Dic-2026*
+
+e) Fiesta Burbujas, hasta 20 niños y 30 adultos. 57.92 UMA
 
 1\. De martes a domingo.
 
-e) Fiesta Burbujas, hasta 20 niños y 30 adultos. 55.79 UMA
+*Derogado P.O. 8793 12-Dic-2026*
 
-1\. De martes a domingo.
+f) Se deroga.
 
-f) Fiesta Capitán Beuló, hasta 20 niños y 30 adultos. 78.11 UMA
+*Reformado P.O. 8793 12-Dic-2026*
 
-1\. De martes a domingo.
+IV. Por el uso diario del salón de eventos del museo, cuando el evento a realizar sobrepase la capacidad establecida en la modalidad de fiesta contratada. 1.5 UMA
 
-IV. Por el uso diario del salón de eventos del museo, cuando el evento a realizar sobrepase la capacidad de 50 personas, se cobrará por cada persona adiciona (sic). 1.42 UMA
+V. Reposición del boleto de estacionamiento por 1.37 UMA
 
-V. Reposición del boleto de estacionamiento por vehículo. 1.37 UMA
+vehículo.
 
 VI. Por el estacionamiento por vehículo en temporada de feria o eventos especiales. 0.41 UMA
 
 VII. Por el uso de las áreas verdes del Museo por día, hasta 300 personas. 273.82 UMA
 
+*Adicionado P.O. 8793 12-Dic-2026*
+
+VIII. Por el uso diario de la Sala Tabasco para instituciones públicas.
+
+1\. De martes a domingo. 29.84 UMA
+
+*Adicionado P.O. 8793 12-Dic-2026*
+
+X. Curso de verano, por semana, por cada niño. 12.50 UMA
+
+*Adicionado P.O. 8793 12-Dic-2026*
+
+XI. Pasaporte papagayo. 5.97 UMA
+
+*Adicionado P.O. 8793 12-Dic-2026*
+
+XII. Paquete familiar sábado y domingo:
+
+a) 2 adultos y 2 niños. 1.95 UMA
+
+b) 2 adultos y 3 niños. 2.35 UMA
+
+*Adicionado P.O. 8793 12-Dic-2026*
+
+XIII. Promoción miércoles 2x1 a precio de adultos. 0.87 UMA
+
 El Consejo de Administración del Museo podrá fijar las tarifas que se cobrarán cuando la Sala Tabasco se otorgue para alguna de las actividades señaladas en el artículo 118 de la Ley de Hacienda del Estado de Tabasco.
 
-##### Sección OCTAVA · CENTRO DE INTERPRETACIÓN Y CONVIVENCIA CON LA NATURALEZA "YUMKA"
+Para hacer uso de la Sala Tabasco del Museo el solicitante cubrirá un anticipo del cincuenta por ciento del costo total del derecho correspondiente al evento, el monto restante se cubrirá en la fecha en que éste se realice.
+
+*Reformado P.O. 8793 12-Dic-2026*
+
+Así como los costos adicionales a los que se refiere la fracción IV del presente artículo, así como el mobiliario extra y la decoración adicional generados con motivo del evento se cubrirán una vez que sean validados por el área correspondiente del personal del Museo.
+
+*Derogado P.O. 8793 12-Dic-2026*
+
+Se deroga.
+
+*Reformado P.O. 8793 12-Dic-2026*
+
+Quedaran exentos del pago de entrada los niños menores de 12 años, los días que tradicionalmente se les festeja, como lo es el día de reyes, el día del niño, y el día que se celebre el aniversario del Museo y otros días en los que se celebren eventos especiales.
+
+Con el fin de atraer un mayor número de afluencia de visitantes, se otorga un 50% de descuento sobre el costo de la entrada general, a adultos mayores y personas con discapacidad, así como a escuelas públicas y privadas.
+
+Se otorgará un descuento del 40% a empresas, asociaciones, y demás instituciones del sector público y privado que suscriban convenios de colaboración con el Museo.
+
+*Adicionado P.O. 8793 12-Dic-2026*
+
+En ningún caso los descuentos a que se refiere este artículo podrán ser acumulables, ni darán lugar a devolución, compensación, acreditamiento o saldo a favor de persona alguna
+
+*Adicionado P.O. 8380 “H” de fecha 28-Dic-2022*
+
+##### SECCIÓN OCTAVA · CENTRO DE INTERPRETACIÓN Y CONVIVENCIA CON LA NATURALEZA “YUMKA´”
+
+*Reformado P.O. 8692 “D” de fecha 24-Dic-2025*
+
+*Reformado P.O. 8482 “J” de fecha 20-Dic-2023*
+
+*Adicionado P.O. 8380 “H” de fecha 28-Dic-2022*
 
 ###### Artículo 113 Quater.
 
-*REFORMADO PRIMER PÁRRAFO, P.O. 24 DE DICIEMBRE DE 2025*
-
-Por los servicios prestados por el Centro de Interpretación y Convivencia con la Naturaleza "YUMKA'", organismo público descentralizado sectorizado a la Secretaría de Medio Ambiente y Desarrollo Sostenible, se causarán y pagarán los derechos siguientes:
-
-*REFORMADA [N. DE E. CON SUS INCISOS], P.O. 20 DE DICIEMBRE DE 2023*
+Por los servicios prestados por el Centro de Interpretación y Convivencia con la Naturaleza “YUMKA’”, organismo público descentralizado sectorizado a la Secretaría de Medio Ambiente y Desarrollo Sostenible, se causarán y pagarán los derechos siguientes:
 
 I. Entrada general:
 
@@ -6998,11 +9342,9 @@ a) Niño. 0.71 UMA
 
 b) Adulto. 1.42 UMA
 
-*REFORMADO, P.O. 24 DE DICIEMBRE DE 2025*
+*Reformado P.O. 8692 “D” de fecha 24-Dic-2025*
 
 c) Adulto mayor con tarjeta expedida por el Instituto Nacional de las Personas Adultas Mayores. 0.39 UMA
-
-*REFORMADA [N. DE E. CON SUS INCISOS], P.O. 20 DE DICIEMBRE DE 2023*
 
 II. Entrada para locales:
 
@@ -7012,27 +9354,19 @@ b) Adulto. 0.77 UMA
 
 c) Adulto mayor con tarjeta expedida por el Instituto Nacional de las Personas Adultas Mayores. 0.39 UMA
 
-*ADICIONADO, P.O. 28 DE DICIEMBRE DE 2022*
-
 En relación a los servicios establecidos en el presente artículo, se otorgan los beneficios siguientes:
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 24 DE DICIEMBRE DE 2025*
+*Reformado P.O. 8692 “D” de fecha 24-Dic-2025*
 
 I. En apoyo al turismo del Estado:
 
-*ADICIONADO, P.O. 24 DE DICIEMBRE DE 2025*
-
 a) Adultos y niños que presenten cupón, el 60 por ciento de descuento sobre la tarifa de entrada general que corresponda.
-
-*ADICIONADO, P.O. 24 DE DICIEMBRE DE 2025*
 
 b) Hoteles domiciliados en el Estado, el 60 por ciento de descuento sobre la tarifa de entrada general que corresponda, previa solicitud a la persona titular de la Dirección General del "YUMKA'".
 
-*ADICIONADO, P.O. 24 DE DICIEMBRE DE 2025*
-
 c) Agencias de viajes, asociaciones civiles y empresas domiciliadas en el Estado, el 60 por ciento de descuento sobre el costo de entrada general que corresponda, previa solicitud a la persona titular de la Dirección General del "YUMKA'". El beneficio aplicará únicamente a grupos de 20 personas o más.
 
-*REFORMADA, P.O. 24 DE DICIEMBRE DE 2025*
+*Reformado P.O. 8692 “D” de fecha 24-Dic-2025*
 
 II. En apoyo a la educación:
 
@@ -7044,51 +9378,47 @@ c) A los estudiantes de escuelas de preescolar y primaria del resto de la Repúb
 
 d) Al personal que labora en instituciones educativas y tutores; así como estudiantes de escuelas de secundarias, preparatorias y universidades del resto de la República Mexicana, el 40 por ciento de descuento sobre la tarifa adulto general establecida.
 
+*Reformado P.O. 8692 “D” de fecha 24-Dic-2025*
+
 Para acceder a estos descuentos, el personal educativo y los tutores deberán acudir en la modalidad de visita escolar oficial, presentando identificación vigente y solicitud dirigida a la persona titular de la Dirección General del "YUMKA'". Estos descuentos aplicarán a grupos de 10 personas o más de martes a viernes, en el horario regular del parque, y estarán sujetos a disponibilidad en fines de semana.
 
-*REFORMADA, P.O. 24 DE DICIEMBRE DE 2025*
+*Reformado P.O. 8692 “D” de fecha 24-Dic-2025*
 
 III. En apoyo al bienestar cultural y recreativo de las personas trabajadoras de las dependencias, órganos desconcentrados y organismos públicos descentralizados de la administración pública estatal, Poderes Legislativo y Judicial, así como los órganos autónomos y los Municipios, se les otorgará el 60 por ciento de descuento sobre la tarifa de adulto general establecida, siempre que éstas suscriban convenios con el "YUMKA'", presenten cupones de descuento o solicitud previa dirigida a la persona titular de la Dirección General del "YUMKA'" en el caso de visitas grupales de 10 personas o más.
 
-*REFORMADA, P.O. 24 DE DICIEMBRE DE 2025*
+*Reformado P.O. 8692 “D” de fecha 24-Dic-2025*
 
-IV. En apoyo al bienestar familiar, los grupos canalizados por el organismo público descentralizado denominado Sistema para el Desarrollo Integral de la Familia del Estado de Tabasco (DIF) recibirán el 80 por ciento de descuento sobre la tarifa adulto y niño general establecidas, presentando solicitud dirigida a la persona titular de la Dirección General del "YUMKA'".
+IV. En apoyo al bienestar familiar, los grupos canalizados por el organismo público descentralizado denominado Sistema para el Desarrollo Integral de la Familia del Estado de Tabasco (DIF) recibirán el 80 por ciento de descuento sobre la tarifa adulto y niño general establecidas, presentando solicitud dirigida a la persona titular de la Dirección General del “YUMKA”.
 
-*REFORMADO [N. DE E. ESTE PÁRRAFO], P.O. 24 DE DICIEMBRE DE 2025*
+*Reformado P.O. 8692 “D” de fecha 24-Dic-2025*
+
+*Adicionado P.O. 8482 “J” de fecha 20-Dic-2023*
 
 V. Se aplicará un descuento del 50% sobre las tarifas de entrada general y entrada para locales, en los siguientes días:
 
-*ADICIONADO, P.O. 20 DE DICIEMBRE DE 2023*
-
 a) Día de Reyes;
-
-*ADICIONADO, P.O. 20 DE DICIEMBRE DE 2023*
 
 b) Día del Niño;
 
-*ADICIONADO, P.O. 20 DE DICIEMBRE DE 2023*
-
 c) Día de la Madre;
-
-*ADICIONADO, P.O. 20 DE DICIEMBRE DE 2023*
 
 d) Día del Padre;
 
-*REFORMADO, P.O. 24 DE DICIEMBRE DE 2025*
+*Reformado P.O. 8692 “D” de fecha 24-Dic-2025*
 
-e) Aniversario del Centro de Interpretación y Convivencia con la Naturaleza "YUMKA'"; y
+e) Aniversario del Centro de Interpretación y Convivencia con la Naturaleza “YUMKA’”; y
 
-*REFORMADO, P.O. 24 DE DICIEMBRE DE 2025*
+*Reformado P.O. 8692 “D” de fecha 24-Dic-2025*
 
 f) Fechas o eventos especiales que promuevan los objetivos de educación para la conservación o convivencia con la naturaleza, autorizadas por la persona titular de la Dirección General del "YUMKA'".
 
-*ADICIONADA, P.O. 24 DE DICIEMBRE DE 2025*
+*Adicionado P.O. 8692 “D” de fecha 24-Dic-2025*
 
 VI. Experiencia "YUMKA'": Acceso especial al parque sujeto a disponibilidad (Por persona). 2.2 UMA
 
-*ADICIONADA [N. DE E. CON SUS INCISOS], P.O. 24 DE DICIEMBRE DE 2025*
+*Adicionado P.O. 8692 “D” de fecha 24-Dic-2025*
 
-VII. "Convive YUMKA'": Renta de espacios y experiencias personalizadas:
+VII. “Convive YUMKA'”: Renta de espacios y experiencias personalizadas:
 
 a) De martes a jueves (20 a 30 personas). 44.2 UMA
 
@@ -7102,7 +9432,7 @@ e) De martes a jueves (51 a 100 personas). 141.4 UMA
 
 f) De viernes a domingo (51 a 100 personas). 159.1 UMA
 
-*ADICIONADA [N. DE E. CON SUS INCISOS], P.O. 24 DE DICIEMBRE DE 2025*
+*Adicionado P.O. 8692 “D” de fecha 24-Dic-2025*
 
 VIII. Actividades complementarias (Por persona por cada actividad):
 
@@ -7112,7 +9442,7 @@ b) Interacción con animales. 0.27 UMA
 
 c) Acceso a tirolesa. 0.89 UMA
 
-*ADICIONADA [N. DE E. CON SUS INCISOS], P.O. 24 DE DICIEMBRE DE 2025*
+*Adicionado P.O. 8692 “D” de fecha 24-Dic-2025*
 
 IX. Permiso para sesiones fotográficas especiales con una duración máxima de 2 horas:
 
@@ -7122,19 +9452,209 @@ b) Bodas (Acceso para 4 personas). 8.84 UMA
 
 c) Cumpleaños (Acceso para 5 personas). 10.6 UMA
 
-d) Sesión fotográfica en general (Acceso para
+d) Sesión fotográfica en general (Acceso para 5
 
-5 personas). 10.6 UMA
+personas). 10.6 UMA
 
 e) Persona adicional. 1.77 UMA
 
-*ADICIONADO, P.O. 20 DE DICIEMBRE DE 2023*
-
 Los beneficios que se otorgan en este artículo no podrán ser acumulables.
 
-#### Capítulo DÉCIMO QUINTO · DE LOS SERVICIOS PRESTADOS POR LOS PODERES LEGISLATIVO Y JUDICIAL Y LOS ÓRGANOS AUTÓNOMOS
+*Adicionado P.O. 8793 12-Dic-2026*
 
-##### Sección PRIMERA · DISPOSICIONES GENERALES
+##### SECCIÓN NOVENA · JUNTA ESTATAL DE CAMINOS
+
+*Adicionado P.O. 8793 12-Dic-2026*
+
+###### Artículo 113 Quinquies.
+
+Por los servicios prestados por la Junta Estatal de Caminos, se causará y pagará el derecho siguiente:
+
+I. Permiso carretero. 585.83 UMA
+
+II. Por el uso diario de la maquinaria siguiente:
+
+a) Motoconformadora línea 120-B, marca Caterpillar. 25.81 UMA
+
+b) Motoconformadora línea 140-B, marca Caterpillar. 26.58 UMA
+
+c) Motoconformadora línea 120-G, marca Caterpillar. 27.39 UMA
+
+d) Motoconformadora línea 12-G, marca Caterpillar. 27.39 UMA
+
+e) Tractor de orugas línea D5-B, marca Caterpillar. 23.71 UMA
+
+f) Compactador Vibratorio línea CA-25-DD, marca Dinapac. 15.62 UMA
+
+g) Compactador pata de cabra línea CP 433C, marca Caterpillar. 16.17 UMA
+
+h) Duo Pactar/ Compactador Neumático. 12.73 UMA
+
+i) Retroexcavadora línea 416 CAT, marca Caterpillar. 19.05 UMA
+
+j) Excavadora línea 320 C, marca Caterpillar. 32.52 UMA
+
+k) Excavadora marca John Deere. 32.52 UMA
+
+l) Grúa Hiab TCG-039, marca Kenworth Kenmex. 21.19 UMA
+
+m) Camión de volteo 7 metros cúbicos, marca Dodge o Chevrolet. 13.43 UMA
+
+n) Camión de volteo 14 metros cúbicos, marca Freightliner. 26.89 UMA
+
+o) Pipa de agua de 10,000 litros, marca Chevrolet. 14.62 UMA
+
+p) Petrolizadora Diesel capacidad 8,000 litros, marca Chevrolet. 27.11 UMA
+
+q) Planta mezcladora en frío línea GOM-10, marca GOMO. 17.92 UMA
+
+r) Planta mezcladora en caliente, marca ADM SPL-110. 148.23 UMA
+
+s) Tractocamión con tanque y/o low boy marca Freightliner. 27.78 UMA
+
+t) Tractocamión marca Freightliner. 19.10 UMA
+
+u) Pavimentadora con operador y 2 ayudantes en el municipio de Centro, línea BG260, Barber Greene. 60.92 UMA
+
+v) Pavimentadora con operador y 2 ayudantes en cualquier otro municipio del Estado, línea BG260, marca Barber Greene. 65.60 UMA
+
+w) Pavimentadora con operador y 2 ayudantes en otro Estado, línea BG260, marca Barber Greene. 70.19 UMA
+
+x) Vehículo piloto guía. 14.26 UMA
+
+y) Cargador Frontal de Oruga 953. 29.91 UMA
+
+z) Cargador Frontal de Oruga 9551. 32.90 UMA
+
+aa) Cargador Frontal S/Neumáticos 175-B Clark Michigan. 51.20 UMA
+
+bb) Cargador Frontal S/Neumáticos 950-E Caterpillar. 48.49 UMA
+
+cc) Tractor de Orugas D6-C. 36.08 UMA
+
+dd) Grúa Grove de 10 Toneladas RT-522. 42.00 UMA
+
+ee) Maquila mezcla en frío por metro cúbico GOM 10. 1.67 UMA
+
+ff) Maquila mezcla en caliente por metro cúbico ADM-SPL-110. 4.79 UMA
+
+gg) Draga de cortador y succión con sus accesorios, serie 370 HP. 172.66 UMA
+
+hh) Cargador Frontal Línea 955-L, marca Caterpillar. 29.61 UMA
+
+Cuando el equipo sea excedente de dimensiones como norma preventiva, se cobrará adicionalmente el uso diario de un vehículo piloto guía.
+
+III. Cuando las dependencias, órganos administrativos desconcentrados y entidades de la administración pública estatal, municipal o federal soliciten el uso diario de la maquinaria siguiente:
+
+a) Motoconformadora línea 120-B, marca Caterpillar. 20.55 UMA
+
+b) Motoconformadora línea 140-B, marca Caterpillar. 21.16 UMA
+
+c) Motoconformadora línea 120-G, marca Caterpillar. 21.80 UMA
+
+d) Motoconformadora línea 12-G, marca Caterpillar. 21.80 UMA
+
+e) Tractor de orugas línea D5-B, marca Caterpillar. 19.62 UMA
+
+f) Compactador Vibratorio línea CA-25-DD, marca Dinapac. 14.18 UMA
+
+g) Compactador pata de cabra línea CP 433C, marca Caterpillar. 15.55 UMA
+
+h) Duo Pactor/ Compactador Neumático. 12.05 UMA
+
+i) Retroexcavadora línea 416 CAT, marca Caterpillar. 17.27 UMA
+
+j) Excavadora línea 320 C, marca Caterpillar. 29.80 UMA
+
+k) Excavadora marca John Deere. 29.80 UMA
+
+l) Grúa Hiab TCG-039, marca Kenworth Kenmex. 19.54 UMA
+
+m) Camión de volteo 7 metros cúbicos, marca Dodge o Chevrolet. 12.10 UMA
+
+n) Camión de volteo 14 metros cúbicos, marca Freightliner. 24.21 UMA
+
+o) Pipa de agua de 10,000 litros, marca Chevrolet. 13.25 UMA
+
+p) Petrolizadora Diesel capacidad 8,000 litros, marca Chevrolet. 25.90 UMA
+
+q) Planta mezcladora en frío línea GOM-10, marca GOMO. 13.08 UMA
+
+r) Planta mezcladora en caliente, marca ADM SPL-110. 135.50 UMA
+
+s) Tractocamión con tanque y/o low boy marca Freightliner. 25.14 UMA
+
+t) Tractocamión marca Freightliner. 15.54 UMA
+
+u) Pavimentadora con operador y 2 ayudantes en el municipio de Centro, línea BG260, Barber Greene. 60.07 UMA
+
+v) Pavimentadora con operador y 2 ayudantes en cualquier otro municipio del Estado, línea BG260, marca Barber Greene. 64.68 UMA
+
+w) Pavimentadora con operador y 2 ayudantes en otro Estado, línea BG260, marca Barber Greene. 69.30 UMA
+
+x) Vehículo piloto guía. 14.26 UMA
+
+y) Cargador Frontal de Oruga 953. 25.0 UMA
+
+z) Cargador Frontal de Oruga 9551. 27.50 UMA
+
+aa) Cargador Frontal S/Neumáticos 175-B Clark Michigan. 38.87 UMA
+
+bb) Cargador Frontal S/Neumáticos 950-E Caterpillar 35.33 UMA
+
+cc) Tractor de Orugas D6-C. 38.0 UMA
+
+dd) Grúa Grove de 10 Toneladas RT-522. 37.67 UMA
+
+ee) Maquila mezcla en frío por metro cúbico GOM-10. 1.67 UMA
+
+ff) Maquila mezcla en caliente por metro cúbico ADM-SPL-110. 3.63 UMA
+
+gg) Draga de cortador y succión con sus accesorios, serie 370 HP marca, Ellicott. 153.47 UMA
+
+hh) Cargador Frontal Línea 955-L, marca Caterpillar. 27.50 UMA
+
+Cuando el equipo sea excedente de dimensiones como norma preventiva, se cobrará adicionalmente el uso diario de un vehículo piloto guía.
+
+IV. Cuando se adquiera el servicio de una maquinaria De 11.99 hasta 60 toneladas, en un radio de 1 a 10 Kilómetros alrededor de la Junta Estatal de Caminos se deberá cubrir:
+
+a) Flete. 30.73 UMA
+
+b) Kilometro adicional fuera del perímetro señalado en la presente fracción. 0.55 UMA
+
+c) Kilómetro de vacío. 0.21 UMA
+
+d) Máquinas con medidas excedentes de la cama hasta 1 metro de ancho y 3 metros de largo. 0.10 UMA
+
+e) Por cada kilómetro adicional en rodado en terracería. 0.10 UMA
+
+En caso de que se requiera pagar peaje por cuotas de carreteras o autopistas, derivado de la distancia donde deba prestarse el servicio, el costo estará a cargo de quien lo solicite.
+
+Si derivado del flete de la maquinaria solicitada, es necesario emplear maniobras complejas y equipo adicional para su traslado, se aumentará el costo de los servicios establecidos en los incisos a), b), c), d) y e) de la fracción IV del presente artículo en un 10 por ciento.
+
+*Adicionado P.O. 8793 12-Dic-2026*
+
+##### SECCIÓN DÉCIMA · CENTRO DE CONCILIACIÓN LABORAL DEL ESTADO DE TABASCO
+
+*Adicionado P.O. 8793 12-Dic-2026*
+
+###### Artículo 113 Sexies.
+
+Por los servicios prestados por el Centro de Conciliación Laboral del Estado de Tabasco, se causarán y pagarán los siguientes derechos conforme a lo siguiente:
+
+I. Cursos de capacitación al público en general. 5.00 UMA
+
+II. Cursos de capacitación a estudiantes. 2.00 UMA
+
+III. Cursos de alineación a estándares de competencia. 30.00 UMA
+
+IV. Procesos de evaluación de competencias. 7.00 UMA
+
+V. Emisión de certificados de competencia laboral. 7.00 UMA
+
+#### CAPÍTULO DÉCIMO QUINTO · DE LOS SERVICIOS PRESTADOS POR LOS PODERES LEGISLATIVO Y JUDICIAL Y LOS ÓRGANOS AUTÓNOMOS
+
+##### SECCIÓN PRIMERA · DISPOSICIONES GENERALES
 
 ###### Artículo 114.
 
@@ -7142,7 +9662,7 @@ Los poderes Legislativo y Judicial, así como los órganos autónomos efectuará
 
 La Secretaría podrá cobrar los ingresos que generen los Poderes Legislativo y Judicial, así como los órganos autónomos, por concepto de contribuciones, cuando se celebre el convenio de colaboración correspondiente.
 
-##### Sección SEGUNDA · DE LOS SERVICIOS PRESTADOS POR EL PODER JUDICIAL
+##### SECCIÓN SEGUNDA · DE LOS SERVICIOS PRESTADOS POR EL PODER JUDICIAL
 
 ###### Artículo 115.
 
@@ -7150,89 +9670,119 @@ Por los servicios prestados por el Poder Judicial, relacionados con la impartici
 
 I. Por certificación expedida por jueces y magistrados, se pagarán:
 
-*REFORMADO, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 a. Hasta las primeras 10 hojas. 2.0 UMA
 
-*REFORMADO, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 b. Por cada hoja subsecuente. 0.01 UMA
 
-*REFORMADA, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
 II. Otros no especificados en esta sección. 5.0 UMA
 
-##### Sección TERCERA · DE LOS SERVICIOS PRESTADOS POR LA FISCALÍA GENERAL DEL ESTADO
+##### SECCIÓN TERCERA · DE LOS SERVICIOS PRESTADOS POR LA FISCALÍA GENERAL DEL ESTADO
 
 ###### Artículo 116.
 
 Por los servicios prestados por la Fiscalía General del Estado, se causarán y pagarán los derechos siguientes:
 
-*REFORMADA, P.O. 5 DE JULIO DE 2017*
+*Reformado P.O. 8793 12-Dic-2026*
 
-I. Por la expedición de certificado de legalidad de cada vehículo para el otorgamiento de concesión de servicio público de transporte. 20.0 UMA
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
-*REFORMADA, P.O. 5 DE JULIO DE 2017*
+I. Por la expedición de certificado de legalidad de cada vehículo para el otorgamiento de concesión de servicio público de transporte. 20.73 UMA
 
-II. Por la expedición de constancia de no sujeto a investigación. 3.0 UMA
+*Reformado P.O. 8793 12-Dic-2026*
 
-*REFORMADA, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
-III. Por el rastreo y expedición a particulares de certificado de reporte de no robo de los vehículos que circulen en el Estado. 10.0 UMA
+II. Por la expedición de constancia de no sujeto a investigación. 2.0 UMA
+
+*Reformado P.O. 8793 12-Dic-2026*
+
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
+
+III. Por el rastreo y expedición a particulares de certificado de reporte de no robo de los vehículos que circulen en el Estado. 10.37 UMA
 
 IV. Por la certificación de diversos documentos que tenga facultad para emitir el Fiscal del Ministerio Público:
 
-*REFORMADO, P.O. 5 DE JULIO DE 2017*
+*Reformado P.O. 8793 12-Dic-2026*
 
-a) Hasta las primeras 50 hojas. 2.0 UMA
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
-*REFORMADO, P.O. 5 DE JULIO DE 2017*
+a) Hasta las primeras 50 hojas. 2.50 UMA
 
-b) Por cada hoja subsecuente. 0.05 UMA
+*Reformado P.O. 8793 12-Dic-2026*
 
-*REFORMADA, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
-V. Por los avalúos y peritajes solicitados por particulares, que no sirvan como criterios orientadores para el Fiscal del Ministerio Público dentro de una averiguación previa, carpeta de investigación o actas ministeriales. 20.0 UMA
+b) Por cada hoja subsecuente. 0.06 UMA
 
-*REFORMADA, P.O. 5 DE JULIO DE 2017*
+*Reformado P.O. 8793 12-Dic-2026*
 
-VI. Por los avalúos y peritajes solicitados por autoridades administrativas o judiciales, dentro de un procedimiento a petición o en beneficio de particulares. 5.0 UMA
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
-*REFORMADA, P.O. 5 DE JULIO DE 2017*
+V. Por los avalúos y peritajes solicitados por particulares, que no sirvan como criterios orientadores para el Fiscal del Ministerio Público dentro de una averiguación previa, carpeta de investigación o actas ministeriales. 21.31 UMA
 
-VII. Expedición de copias certificadas de la denuncia que genera el inicio de un acta circunstanciada por pérdida y extravío de documentos y objetos. 3.0 UMA
+*Reformado P.O. 8793 12-Dic-2026*
 
-*REFORMADA, P.O. 5 DE JULIO DE 2017*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
-VIII. Por la certificación de causa de la muerte y causa que la produjo, siempre que no sirvan como criterios orientadores para el Fiscal del Ministerio Público dentro de una averiguación previa, carpeta de investigación o actas ministeriales. 2.0 UMA
+VI. Por los avalúos y peritajes solicitados por autoridades administrativas o judiciales, dentro de un procedimiento a petición o en beneficio de particulares. 21.31 UMA
 
-*REFORMADA, P.O. 5 DE JULIO DE 2017*
+*Reformado P.O. 8793 12-Dic-2026*
 
-IX. Por el resguardo diario de unidades motrices en instalaciones de la Fiscalía General del Estado. 1.0 UMA
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
-*REFORMADA, P.O. 5 DE JULIO DE 2017*
+VII. Expedición de copias certificadas de la denuncia que genera el inicio de un acta circunstanciada por pérdida y 3.11 UMA extravío de documentos y objetos.
 
-X. Por el servicio de grúa que se presta como consecuencia de la localización y traslado de vehículos relacionados con algún delito o abandonados. 8.0 UMA
+*Reformado P.O. 8793 12-Dic-2026*
 
-*ADICIONADA, P.O. 22 DE DICIEMBRE DE 2018*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
-XI. Expedición de constancia de no inhabilitación 2.00 UMA
+VIII. Por la certificación de causa de la muerte y causa que la produjo, siempre que no sirvan como criterios orientadores para el Fiscal del Ministerio Público dentro de una averiguación previa, carpeta de investigación o actas ministeriales. 2.07 UMA
 
-*ADICIONADA, P.O. 22 DE DICIEMBRE DE 2018*
+*Reformado P.O. 8793 12-Dic-2026*
 
-XII. Reimpresión de constancia de no inhabilitación 1.00 UMA
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
-*ADICIONADA, P.O. 22 DE DICIEMBRE DE 2018*
+IX. Por el resguardo diario de unidades motrices en instalaciones de la Fiscalía General del Estado. 1.03 UMA
 
-XIII. Expedición de constancia de no existencia de sanción 2.00 UMA
+*Reformado P.O. 8793 12-Dic-2026*
 
-*ADICIONADA, P.O. 22 DE DICIEMBRE DE 2018*
+*Reformada P.O. 7808 de fecha 05-Julio-2017*
 
-XIV. Reimpresión de constancia de no existencia de sanción 1.00 UMA
+X. Por el servicio de grúa que se presta como consecuencia de la localización y traslado de vehículos relacionados con algún delito o abandonados. 8.29 UMA
 
-### Título CUARTO · DE LOS PRODUCTOS, APROVECHAMIENTOS Y PARTICIPACIONES
+*Reformado P.O. 8793 12-Dic-2026*
 
-#### Capítulo PRIMERO · PRODUCTOS
+*Adicionada P.O. 7961 Suplemento “G” de fecha 22-Dic-2018*
+
+XI. Expedicion de constancia de no inhabilitado 2.07 UMA
+
+*Reformado P.O. 8793 12-Dic-2026*
+
+*Adicionada P.O. 7961 Suplemento “G” de fecha 22-Dic-2018*
+
+XII. Reimpresion de constancia de no inhabilitado 1.03 UMA
+
+*Reformado P.O. 8793 12-Dic-2026*
+
+*Adicionada P.O. 7961 Suplemento “G” de fecha 22-Dic-2018*
+
+XIII. Expedición de constancia de no existencia de sancion 2.07 UMA
+
+*Reformado P.O. 8793 12-Dic-2026*
+
+*Adicionada P.O. 7961 Suplemento “G” de fecha 22-Dic-2018*
+
+XIV. Reimpresion de constancia de no existencia de sanción 1.03 UMA
+
+### TÍTULO CUARTO · DE LOS PRODUCTOS, APROVECHAMIENTOS Y PARTICIPACIONES
+
+#### CAPÍTULO PRIMERO · PRODUCTOS
 
 ###### Artículo 117.
 
@@ -7262,7 +9812,7 @@ X. Papel especial para actos del registro civil.
 
 XI. Otros no especificados.
 
-#### Capítulo SEGUNDO · APROVECHAMIENTOS
+#### CAPÍTULO SEGUNDO · APROVECHAMIENTOS
 
 ###### Artículo 118.
 
@@ -7280,7 +9830,7 @@ Cuando alguna Ley o disposición legal no establezca monto de la tarifa o cuota 
 
 Las infracciones y omisiones al presente título, serán sancionadas de conformidad al Código Fiscal del Estado.
 
-#### Capítulo TERCERO · PARTICIPACIONES
+#### CAPÍTULO TERCERO · PARTICIPACIONES
 
 ###### Artículo 122.
 
@@ -8757,3 +11307,269 @@ El presente Decreto entrará en vigor al día siguiente de su publicación en el
 **Transitorio SEGUNDO.**
 
 Se derogan todas las disposiciones de igual o menor jerarquía que se opongan al presente Decreto.
+
+DECRETO 328 P.O. 8793 12-DIC-2026
+
+**Primero.**
+
+El presente Decreto deberá publicarse en el Periódico Oficial del Estado y entrará en vigor el día uno del mes de enero del año dos mil veintisiete, sin perjuicio de lo dispuesto en los artículos transitorios siguientes.
+
+**Segundo.**
+
+Quedan sin efectos todas aquellas disposiciones que se opongan al presente Decreto.
+
+**Tercero.**
+
+Cuando se disponga por mandato legal de la autoridad competente, tratándose de la transferencia de servicios públicos que preste el Gobierno del Estado y se trasladen a la autoridad municipal o, en su caso, de la municipalización de servicios públicos que el Gobierno del Estado tenga que entregar al Gobierno Municipal que corresponda y por cuyos servicios se establezca en la Ley de Ingresos del Estado de Tabasco para el Ejercicio Fiscal 2027 el concepto tributario, habrá de considerarse para los fines legales pertinentes, que una vez cumplidas las formalidades del caso, tales contribuciones se entenderán de competencia hacendaria de la autoridad municipal y sin necesidad de un nuevo Decreto habrán de tenerse insertas en el texto de la Ley de Ingresos del Municipio que corresponda o cualquier ordenamiento legal en que así proceda.
+
+Para el caso de aquellas contribuciones de carácter municipal, que mediante convenios sean transferidas al Gobierno del Estado, de conformidad con la Ley de Coordinación Fiscal y Financiera del Estado de Tabasco, se entenderán de la competencia hacendaria estatal y sin necesidad de un nuevo Decreto habrán de tenerse insertadas en el texto de la Ley de Ingresos del Estado de Tabasco para el Ejercicio Fiscal 2027 o cualquier otro ordenamiento legal en que así proceda.
+
+**Cuarto.**
+
+En el caso de los organismos públicos descentralizados, firmarán convenios de colaboración con la Secretaría de Administración y Finanzas para que mediante plataforma web administrada por esa Secretaría, se supervisen e informen en tiempo real sus ingresos por concepto de derechos, productos y aprovechamientos, conforme a los mecanismos y lineamientos que en materia de ingresos se establezcan por esa misma dependencia.
+
+**Quinto.**
+
+Por el periodo comprendido del 1 de enero al 30 de abril de 2027, se otorgan estímulos fiscales consistentes en un 20%, 15%, 10% y 8% de descuento a las personas físicas y jurídico colectivas que realicen el pago del derecho de refrendo anual de placas de circulación, de la tarjeta de circulación y de la calcomanía correspondiente al ejercicio fiscal 2027, establecido en los artículos 85, fracción IV, y 86, fracción IV, de la Ley de Hacienda del Estado de Tabasco, mismo que solo resulta aplicable a aquellos contribuyentes que no tengan adeudos en sus obligaciones vehiculares anteriores al ejercicio fiscal 2027 y que realicen el pago del referido refrendo dentro del periodo en comento, conforme a la siguiente tabla:
+
+Conceptos Estímulos Ejercicio fiscal Periodo de pago 01 al 31 de enero de 20% 2027.
+
+Derecho de 01 al 28 de febrero
+
+15%
+
+refrendo anual de de 2027.
+
+placas, de la tarjeta 2027
+
+01 al 31 de marzo de de circulación y de 10% 2027. la calcomanía.
+
+01 al 30 de abril de 8% 2027.
+
+**Sexto.**
+
+Por el periodo comprendido del 1 de enero al 31 de diciembre de 2027, se otorgan estímulos fiscales a las personas físicas y jurídico colectivas que se encuentren omisas en el pago de las contribuciones establecidas en el artículo 85, fracciones I, IV y V de la Ley de Hacienda del Estado de Tabasco, del ejercicio fiscal 2026 y anteriores, en los siguientes términos:
+
+Por concepto de registro, emisión de tarjeta de circulación, calcomanía y otorgamiento de juego de placas correspondiente a los ejercicios fiscales 2025 y 2026; canje de placas y emisión de documentos que amparen a la unidad para que circule legalmente en la vía pública correspondiente al ejercicio fiscal 2026; y por el refrendo anual de placas de circulación, de la tarjeta de circulación y de la calcomanía del ejercicio fiscal 2025, se cobrará el costo histórico de cada derecho con el valor de la Unidad de Medida y Actualización (UMA) del ejercicio fiscal correspondiente; asimismo, se otorgan estímulos consistentes en descuentos del 100% en actualizaciones, multas y recargos generados por la omisión del pago de los derechos antes referidos.
+
+**Séptimo.**
+
+Por el periodo comprendido del 1 de enero al 31 de diciembre de 2027, se otorgan estímulos fiscales a las personas físicas y jurídico colectivas que se encuentren omisas en el pago de las contribuciones establecidas en el artículo 85, fracciones I y IV de la Ley de Hacienda del Estado de Tabasco, del ejercicio fiscal 2024 y anteriores, en los siguientes términos:
+
+Descuento del 100% en el pago del derecho por concepto de registro, emisión de tarjeta de circulación, calcomanía y otorgamiento de juego de placas correspondiente a los ejercicios fiscales 2024 y anteriores; y descuento del 100% en el pago del derecho por concepto de refrendo anual de placas de circulación, de la tarjeta de circulación y de la calcomanía de los ejercicios fiscales 2024 y anteriores; asimismo, se otorgan estímulos consistentes en descuentos del 100% en actualizaciones, multas y recargos generados por la omisión del pago de los derechos antes referidos.
+
+**Octavo.**
+
+Para que los contribuyentes puedan acceder a los beneficios referidos en los transitorios QUINTO, SEXTO Y SÉPTIMO de este Decreto, deberán cumplir con las condiciones siguientes:
+
+I. Pagar en una sola exhibición los importes de las contribuciones y accesorios que no tengan descuentos;
+
+II. Comprobar haberse desistido ante la autoridad correspondiente del medio de defensa que en su caso haya interpuesto en contra de los créditos fiscales materia del otorgamiento de los beneficios contenidos en este Decreto;
+
+III. Cumplir con los requisitos establecidos por la Secretaría de Administración y Finanzas en su portal de Internet.
+
+**Noveno.**
+
+Los beneficios descritos en los transitorios anteriores, se sujetarán a lo siguiente:
+
+I. Los montos pagados se desglosarán dentro del formato de pago correspondiente, siendo innecesario que se emita una resolución por la autoridad fiscal para tal efecto.
+
+II. En ningún caso, el beneficio fiscal dará lugar a devolución, compensación, acreditamiento o saldo a favor alguno sobre contribuciones o créditos fiscales pagados con anterioridad a la entrada en vigor del presente Decreto.
+
+III. Para efectos del pago de la parte que no cuenta con descuentos, no se aceptará pago en especie ni compensación.
+
+**Décimo.**
+
+Con fundamento en el artículo 116 del Código Fiscal del Estado de Tabasco, se declara la prescripción de los créditos y obligaciones fiscales derivados de las contribuciones por concepto de impuesto vehicular estatal, refrendo anual de placas de circulación, de la tarjeta de circulación y de la calcomanía, y canje de placas y emisión de documentos que amparen a la unidad para que circule legalmente en la vía pública, así como sus accesorios, anteriores al ejercicio fiscal 2022, que se encuentren en el sistema del Registro Estatal de Vehículos de la Secretaría de Administración y Finanzas, siempre y cuando no hayan sido requeridas por la autoridad fiscal mediante cualquier acción, gestión de cobro o cualquier acto administrativo, o se encuentre suspendido en términos del mismo artículo.
+
+Asimismo, con fundamento en el artículo 54 del Código Fiscal del Estado de Tabasco, se declaran extinguidas las facultades de las autoridades fiscales para determinar las contribuciones omitidas en el párrafo anterior.
+
+**Décimo Primero.**
+
+Con fundamento en el artículo 116 del Código Fiscal del Estado de Tabasco, se declara la prescripción de los créditos y obligaciones fiscales derivados de las contribuciones por concepto de impuesto sobre nómina, impuesto por la prestación de servicios de hospedaje, impuesto sobre honorarios por actividades profesionales y ejercicios lucrativos no gravados por la Ley del Impuesto al Valor Agregado, así como sus accesorios, anteriores al ejercicio fiscal 2022, que se encuentren en el Sistema de Recaudación de la Secretaría de Administración y Finanzas, siempre y cuando no hayan sido requeridas por la autoridad fiscal mediante cualquier acción, gestión de cobro o cualquier acto administrativo, o se encuentre suspendido en términos del mismo artículo.
+
+Asimismo, con fundamento en el artículo 54 del Código Fiscal del Estado de Tabasco, se declaran extinguidas las facultades de las autoridades fiscales para determinar las contribuciones omitidas en el párrafo anterior.
+
+**Décimo Segundo.**
+
+Las plataformas tecnológicas y demás retenedores a que se refiere el artículo 56 Bis de la Ley de Hacienda del Estado de Tabasco deberán inscribirse en el Registro Estatal de Contribuyentes dentro de los noventa días naturales siguientes a la entrada en vigor del presente Decreto.
+
+**Décimo Tercero.**
+
+Las obligaciones de retención y entero a cargo de las plataformas tecnológicas y demás retenedores serán exigibles a partir del primer periodo mensual completo posterior a la entrada en vigor del presente Decreto.
+
+**Décimo Cuarto.**
+
+Durante el ejercicio fiscal 2027, tratándose de vehículos cuyo modelo sea 2017 o años anteriores, en los que no se cuente con documento idóneo que legalmente acredite la adquisición del mismo, conforme a lo que dispone el artículo 82-C, de la Ley de Hacienda del Estado de Tabasco, el interesado podrá solicitar su registro, presentando algún otro medio de prueba con el cual justifique la legal posesión, cumpliendo con los requisitos que al efecto establezca la Secretaría de Administración y Finanzas, siempre que el vehículo no cuente con reporte de robo y se acredite la importación legal en caso de vehículos extranjeros, debiendo realizar el pago de los derechos correspondientes.
+
+En cualquier tiempo en que la Secretaría de Administración y Finanzas advierta que el registro se asentó en contravención de disposiciones legales o que un tercero acreditó la legítima propiedad del vehículo, revocará dicho registro, quedando sin efectos los medios de identificación vehicular, y certificaciones que haya emitido respecto de aquel, dando vista a las áreas jurídicas de la Secretaría de Administración y Finanzas para los efectos que procedan.
+
+**Décimo Quinto.**
+
+Se establece un Programa de Estímulos Fiscales dirigido a nuevas inversiones ubicadas dentro de los Polos de Desarrollo Económico para el Bienestar y sus áreas de influencia de conformidad con la siguiente tabla:
+
+Estímulos Fiscales
+
+Concepto Periodicidad
+
+Primeros 3 4to año 5to año 6to año
+
+años (2027- (2030) (2031) (2032)
+
+2029\)
+
+Impuesto 100% 50% 30% 20%
+
+sobre Nómina
+
+Derechos por trámites en materia de impacto y 100% riesgo ambiental.
+
+Dictamen y autorización de programas internos de protección civil.
+
+Inscripción de toda traslación de dominio de bienes 100% inmuebles o derechos reales.
+
+Serán sujetos de éste estímulo fiscal las personas físicas o jurídicas colectivas que realicen actividades económicas productivas autorizadas y contempladas para ejecutarse al interior de los Polos de Desarrollo para el Bienestar, para lo cual deberán estar asentados físicamente, con operaciones y domicilio fiscal dentro del área geográfica de cada Polo de Desarrollo para el Bienestar, de conformidad con los requisitos que establezcan las disposiciones generales, lineamientos o reglas de carácter general aplicables para tales efectos.
+
+**Décimo Sexto.**
+
+La Secretaría de Turismo y Desarrollo Económico en conjunto con la Secretaría de Administración y Finanzas, deberán emitir las disposiciones generales, lineamientos o reglas de carácter general para la aplicación de los estímulos fiscales establecidos en el artículo que antecede dentro de los sesenta días naturales siguientes a la entrada en vigor del presente Decreto, los cuales se encontrarán sujetos al cumplimiento de metas verificables de inversión, empleo y operación, garantizando en todo momento la protección de la Hacienda Pública Estatal y la maximización de los beneficios económicos y sociales para la población tabasqueña.
+
+**Décimo Séptimo.**
+
+Se otorga un estímulo fiscal a las personas físicas y jurídico colectivas que tengan a su cargo créditos fiscales firmes o consentidos, cuya administración y recaudación corresponda a la Secretaría de Administración y Finanzas, en los que se hubiera determinado la omisión de contribuciones estatales propias, trasladadas o retenidas, multas derivadas de la omisión en el pago de obligaciones fiscales, incluso multas con agravantes y multas por incumplimiento de obligaciones fiscales.
+
+El estímulo fiscal será del 100 por ciento de las multas impuestas por obligaciones de pago y recargos, a las personas contribuyentes que:
+
+I. Tengan a su cargo adeudos correspondientes al ejercicio fiscal 2026 o anteriores, siempre que presenten la solicitud del estímulo fiscal a que hace referencia este Decreto a más tardar el 31 de octubre de 2027 y realicen el pago de estos en una sola exhibición, a más tardar el 31 de diciembre de 2027;
+
+II. Se encuentren sujetos a facultades de comprobación, siempre que subsanen todas las irregularidades detectadas y se autocorrijan dentro del plazo establecido por el procedimiento correspondiente, sin exceder del 31 de diciembre de 2027.
+
+La aplicación del estímulo fiscal se informará a la autoridad fiscal que esté llevando a cabo las facultades de comprobación y se podrá realizar durante el procedimiento de fiscalización o hasta antes de que se notifique la resolución que se emita conforme a las disposiciones fiscales; y
+
+III. Tengan a su cargo créditos fiscales firmes determinados por la autoridad fiscal estatal, siempre que estos no hayan sido objeto de impugnación o, habiendo sido impugnados, la persona contribuyente se desista del medio de defensa interpuesto.
+
+El estímulo fiscal será del 90 por ciento de las multas por incumplimiento de obligaciones fiscales distintas a las de pago, a las personas contribuyentes que:
+
+I. Tengan a su cargo créditos fiscales firmes determinados en 2026 y ejercicios anteriores por incumplimiento de obligaciones fiscales, siempre que estos no hayan sido objeto de impugnación o, habiendo sido impugnados, la persona contribuyente se desista del medio de defensa interpuesto, sin que la reincidencia implique una causal de improcedencia.
+
+**Décimo Octavo.**
+
+El estímulo fiscal establecido en el artículo DÉCIMO SÉPTIMO transitorio será aplicable siempre que se cumplan los supuestos siguientes:
+
+a) Presentar solicitud a la Dirección de Ejecución Fiscal de la Subsecretaría de Ingresos de la Secretaría de Administración y Finanzas, a través de Tabasco-Buzón Fiscal atendiendo a lo establecido en la Ficha de trámite para solicitar la aplicación del estímulo fiscal publicada en el sitio web de la Secretaría de Administración y Finanzas en el apartado “Servicios”, detallando el monto actualizado de los adeudos a su cargo.
+
+b) En caso de que se solicite la aplicación del estímulo fiscal para un adeudo que se encuentre controvertido, se deberá anexar a la solicitud el acuse de desistimiento del medio de defensa.
+
+c) Manifestar bajo protesta de decir verdad que no cuenta con sentencia condenatoria firme por la comisión de algún delito fiscal en el Estado de Tabasco.
+
+d) Con la presentación de dicha solicitud se suspenderá el procedimiento administrativo de ejecución sin estar obligado a garantizar el interés fiscal y se interrumpirá el término para que se consume la prescripción.
+
+e) De ser procedente la solicitud, la autoridad fiscal, en su caso, deberá emitir el formulario de pago que corresponda dentro de los 15 días naturales siguientes a la fecha en que se presente la solicitud. Las personas contribuyentes deberán realizar el pago de la cantidad que conste en el formulario dentro de los 15 días naturales siguientes a la fecha en que se ponga a su disposición, sin que este plazo exceda del 31 de diciembre de 2027.
+
+f) En caso de que el contribuyente no cumpla con alguno de los requisitos y este sea subsanable, se tendrá por no presentada la solicitud. Lo anterior no será impedimento para que el contribuyente presente una nueva solicitud, cuando así lo considere conveniente.
+
+g) Cuando el requisito no sea subsanable, se informará al contribuyente que el estímulo fiscal no le es aplicable y se procederá a requerir el pago del crédito fiscal a través del procedimiento administrativo de ejecución.
+
+h) Si la persona contribuyente no realiza el pago en el plazo establecido en el presente Decreto, el formulario de pago quedará sin efectos y las autoridades fiscales deberán requerir el pago total del crédito fiscal.
+
+Para efecto de lo dispuesto en el párrafo anterior, aquellos contribuyentes a los cuales se les autorizó la aplicación del Estímulo Fiscal y no cumplieron con el pago del saldo no reducido dentro del plazo establecido, solo podrán solicitar nuevamente la aplicación del Estímulo Fiscal en una ocasión, en la que la disminución solo será del 80% de las multas y recargos que integran su adeudo fiscal.
+
+i) El pago del crédito fiscal no podrá realizarse en especie o mediante compensación.
+
+j) Este estímulo fiscal en ningún caso dará lugar a devolución, compensación o saldo a favor alguno.
+
+k) El estímulo fiscal no es aplicable a las personas contribuyentes que tengan sentencia condenatoria firme por la comisión de algún delito fiscal.
+
+La solicitud del estímulo fiscal no constituirá instancia y la respuesta que emita la autoridad fiscal al respecto no podrá ser impugnada.
+
+En el caso de créditos fiscales firmes con embargo de bienes, al realizar el pago conforme al formulario correspondiente, se levantará el embargo y se procederá a la entrega de los bienes embargados.
+
+**Décimo Noveno.**
+
+Los contribuyentes que cumplan con los supuestos previstos en el artículo DÉCIMO OCTAVO transitorio de este Decreto, podrán solicitar el pago de las contribuciones a su cargo, hasta en seis parcialidades, siempre que el pago de la última parcialidad autorizada se realice a más tardar el 31 de diciembre de 2027, y que los contribuyentes no se encuentren sometidos a un procedimiento de concurso mercantil o sean declarados en quiebra.
+
+Para el cálculo de las parcialidades, se aplicará una tasa mensual de recargos por prórroga de 1.26% sobre el saldo insoluto.
+
+La autoridad fiscal podrá dispensar de la obligación de garantizar el interés fiscal a los contribuyentes que se apeguen a la presente facilidad de pago.
+
+**Vigésimo.**
+
+Los contribuyentes que hayan aplicado el estímulo fiscal establecido en el artículo DÉCIMO SÉPTIMO transitorio de este Decreto, deberán sujetarse a las condiciones siguientes, según corresponda:
+
+a) Pagar el adeudo, a través del formulario de pago proporcionado por la autoridad, dentro de los quince días naturales siguientes a la fecha en la que se ponga a su disposición.
+
+b) Consentir íntegramente el crédito fiscal, aceptando que, si impugnan total o parcialmente dicho crédito fiscal o algún acto administrativo conexo, el estímulo fiscal aplicado dejará de surtir efectos y las autoridades fiscales requerirán el pago de las cantidades que resulten procedentes.
+
+c) Los contribuyentes que hayan solicitado el estímulo fiscal y se les haya autorizado el pago del crédito fiscal hasta en seis parcialidades, deberán realizar el pago de las parcialidades autorizadas a más tardar en la fecha de vencimiento de cada formulario de pago entregado, ya que con el incumplimiento de cualquiera de estas, el estímulo fiscal no surtirá efectos y las autoridades requerirán el pago de las cantidades que resulten, considerando los pagos que se hayan realizado, conforme al artículo 21 del Código Fiscal del Estado de Tabasco.
+
+**Vigésimo Primero.**
+
+El estímulo fiscal establecido en el artículo DÉCIMO SÉPTIMO transitorio no es aplicable a los créditos fiscales remitidos a la Secretaría de Administración y Finanzas por parte de otras dependencias federales o estatales para su cobro, conforme al artículo 6, párrafo tercero, del Código Fiscal del Estado de Tabasco.
+
+La Subsecretaría de Ingresos de la Secretaría de Administración y Finanzas, podrá emitir las reglas de carácter general para la aplicación del presente Decreto.
+
+**Vigésimo Segundo.**
+
+En los casos no previstos en la presente Decreto, la Secretaría de Administración y Finanzas por conducto de las Direcciones de Recaudación, de Auditoría Fiscal y de Ejecución Fiscal, tendrá la interpretación y resolverá lo conducente.
+
+**Vigésimo Tercero.**
+
+Por el periodo comprendido del 1 de enero al 31 de diciembre de 2027, se otorga estímulo fiscal consistente en un 10% de descuento a las personas físicas en la expedición, renovación o reposición de la licencia de conducir en Tabasco, mismo que solo resulta aplicable a aquellos contribuyentes que no tengan adeudos en sus obligaciones vehiculares anteriores al ejercicio fiscal 2027 y que realicen previamente el pago del referido refrendo dentro del periodo comprendido del 1 de enero al 30 de abril de 2027.
+
+**Vigésimo Cuarto.**
+
+En el año 2027, se otorga estímulo fiscal a las personas físicas y jurídicas colectivas sancionadas con multas administrativas y sanciones, impuestas por dependencias, órganos, y entidades del Ejecutivo Estatal, así como, los órganos constitucionales autónomos, remitidos a la Secretaría de Administración y Finanzas para su cobro mediante procedimiento administrativo de ejecución, para quedar como sigue:
+
+CONCEPTO ESTÍMULO FISCAL EJERCICIO FISCAL
+
+Multas administrativas, sanciones, y su
+
+90% 2017 o anteriores
+
+actualización
+
+Multas administrativas, sanciones, y su
+
+70% 2018- 2020
+
+actualización Multas administrativas, sanciones, y su 50% 2021-2023 actualización Multas administrativas, sanciones, y su 25% 2024-2025 actualización
+
+**Vigésimo Quinto.**
+
+Que para poder acceder a este beneficio fiscal, los contribuyentes deben estar contemplados en los siguientes supuestos:
+
+I. Que tengan a su cargo adeudos por concepto de multas administrativas y sanciones, inventariadas en el Padrón de Multas Administrativas Estatales de la Secretaría de Administración y Finanzas.
+
+II. El estímulo fiscal procederá, inclusive, cuando las multas administrativas y sanciones de los que derivan los adeudos hayan sido impugnados por el sancionado, siempre que a la fecha de la solicitud, el procedimiento de impugnación respectivo quede concluido mediante resolución firme, o bien, de no haber concluido, el contribuyente exhiba ante la autoridad respectiva, el acuse de solicitud de desistimiento del medio de defensa.
+
+**Vigésimo Sexto.**
+
+El estímulo fiscal será aplicable siempre que se cumplan los requisitos siguientes:
+
+I. Presentar solicitud ante la Dirección de Recaudación y Obligaciones de la Subsecretaría de Ingresos de la Secretaría de Administración y Finanzas y las Receptorías de Rentas de los municipios, a más tardar el día 15 de diciembre de 2027, en la que expresen el consentimiento de la(s) multa(s) a su cargo y cumplan con los requisitos de toda promoción conforme establece el artículo 19 de Código Fiscal del Estado de Tabasco; además deberán aportar un correo electrónico y número telefónico de contacto; en caso de no ajustarse a los requisitos señalados, no se admitirá a trámite su solicitud.
+
+II. Las personas físicas y jurídicas colectivas beneficiadas, deberán pagar en una sola exhibición la parte de la multa y actualización que no se le aplique estímulo fiscal y los gastos de ejecución de las diligencias que se hubieran realizado; para lo cual la Subsecretaría de Ingresos a través de la Dirección de Recaudación y Obligaciones comunicará al correo electrónico proporcionado en un término no mayor a 15 días naturales contados a partir del día siguiente a aquel en que se tenga por presentada la solicitud con la totalidad de los requisitos, el estímulo fiscal otorgado y el monto para su pago mediante línea de captura, transferencia o tarjeta de débito o crédito.
+
+En el supuesto de que el contribuyente incumpla con su obligación de pago total en una sola exhibición de la parte que no se le aplique el estímulo fiscal y gastos de ejecución en su caso, se tendrá perdido el derecho al estímulo fiscal otorgado y los importes originalmente pagados serán aplicados de conformidad con el artículo 22 del Código Fiscal del Estado de Tabasco.
+
+El pago del remanente por concepto de multa, actualización y/o gastos de ejecución, no podrá realizarse en especie o mediante compensación.
+
+III. Este incentivo en ningún caso dará lugar a devolución, compensación o saldo a favor.
+
+IV. En el caso de los beneficiarios que otorgaron garantía, el pago total de los adeudos, dará lugar a la devolución correspondiente y dejará sin efecto las medidas administrativas que salvaguarden la misma.
+
+**Vigésimo Séptimo.**
+
+No se podrá otorgar el incentivo a multas pagadas con anterioridad a la vigencia de este decreto y en ningún caso dará lugar a devolución, compensación, acreditamiento o saldo a favor alguno.
+
+**Vigésimo Octavo.**
+
+El estímulo fiscal no constituirá instancia y las resoluciones que dicte la autoridad fiscal no podrán ser impugnados por los medios de defensa establecidos en la legislación aplicable en la materia.
+
+**Vigésimo Noveno.**
+
+El estímulo fiscal no es aplicable a las multas administrativas y sanciones remitidas a la Secretaría de Administración y Finanzas por parte de dependencias federales para su cobro, conforme a la normatividad aplicable.
+
+**Trigésimo.**
+
+En los casos no previstos, la Secretaría de Administración y Finanzas por conducto de la Subsecretaría de Ingresos, tendrá la interpretación y resolverá lo conducente en el ámbito de sus atribuciones, sin alterar los elementos y beneficios.
