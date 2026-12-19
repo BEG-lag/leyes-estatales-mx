@@ -212,7 +212,7 @@ El personal de la Comisión Estatal podrá asistir a las sesiones del Consejo Es
 
 #### Capítulo IV · Del funcionamiento del Consejo Estatal
 
-###### Artículo13.
+###### Artículo 13.
 
 El Consejo Estatal podrá sesionar de manera ordinaria o extraordinaria.
 

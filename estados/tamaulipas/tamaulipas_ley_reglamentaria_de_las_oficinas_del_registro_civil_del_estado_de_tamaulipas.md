@@ -16,27 +16,27 @@ audit_date: '2026-12-19'
 
 #### CAPÍTULO I · DE LAS OFICINAS Y DE LOS OFICIALES DEL REGISTRO CIVIL
 
-###### Art. 1°.
+###### Artículo 1°.
 
 En cada una de las Cabeceras Municipales y en las poblaciones que por su importancia urbana lo ameriten, a juicio del Ejecutivo, se establecerán Oficinas del Registro Civil que estarán a cargo de un Oficial de Registro Civil, Jefe de la Oficina, y de un Secretario con facultades de refrendo. En cada caso, de acuerdo con el volumen del trabajo, habrá también los empleados subalternos que fijen los Presupuestos de Egresos correspondientes.
 
-###### Art. 2°.
+###### Artículo 2°.
 
 Serán auxiliares de las Oficinas del Registro Civil: los Delegados Municipales o los Subdelegados en los centros de población, congregaciones, ejidos, rancherías y demás agrupaciones urbanas en donde no existan Oficinas del Registro Civil.
 
-###### Art. 3°.
+###### Artículo 3°.
 
 En su carácter de auxiliares del Registro Civil, corresponderá a los Delegados Municipales o Sub-Delegados la obligación de dar cuenta detallada a la Oficina respectiva, sobre los nacimientos y defunciones que ocurran en su jurisdicción.
 
-###### Art. 4°.
+###### Artículo 4°.
 
 Los Oficiales del Registro Civil los Secretarios y demás personal, serán nombrados por el Ejecutivo del Estado, que podrá cambiarlos de adscripción, conforme a las necesidades del servicio y removerlos sólo en caso de omisiones en el servicio o de faltas graves, sin perjuicio de las disposiciones sobre trabajo de las leyes en vigor o que en lo sucesivo se expidieren.
 
-###### Art. 5°.
+###### Artículo 5°.
 
 Las renuncias de los Oficiales del Registro Civil se presentarán al Ejecutivo del Estado por conducto del Departamento de Estadística. Ningún Oficial del Registro Civil abandonará su empleo sin que se le haya aceptado la renuncia.
 
-###### Art. 6°.
+###### Artículo 6°.
 
 Para ser Oficial del Registro Civil se requerirá:
 
@@ -46,15 +46,15 @@ II.- Ser ciudadano mexicano con vecindad en la localidad, y
 
 III.- Tener buenas costumbres.
 
-###### Art. 7°.
+###### Artículo 7°.
 
 El cargo de Oficial del Registro Civil será incompatible con cualquier otro de carácter federal, Estatal o Municipal, salvo autorización expresa del Ejecutivo.
 
-###### Art. 8°.
+###### Artículo 8°.
 
 Las faltas absolutas de los Oficiales y Secretarios de las Oficinas del Registro Civil, serán suplidas por el substituto que designe el Ejecutivo. Las faltas temporales del Jefe de la Oficina, cuando no excedan de treinta días, serán suplidas por el Presidente Municipal o por quien legalmente ejerza sus funciones. Para las ausencias que duren más de treinta días, deberá nombrarse substituto. Las faltas del Secretario, cuando no excedan de quince días, serán suplidas por dos personas de la localidad que intervenga como testigo de asistencia. Para ausencias de mayor duración deberá nombrarse substituto.
 
-###### Art. 9°.
+###### Artículo 9°.
 
 Serán obligaciones de los Oficiales del Registro Civil:
 
@@ -94,7 +94,7 @@ X.- Expedir el certificado de Deudor Alimentario Moroso cuando sea ordenado por 
 
 https://po.tamaulipas.gob.mx/wp-content/uploads/2022/04/cxlvii-44-130422F.pdf
 
-###### Art. 10.
+###### Artículo 10.
 
 Queda prohibido a los Oficiales del Registro Civil:
 
@@ -106,119 +106,119 @@ III.- Autorizar actas o extender certificados sin que se hayan pagado previament
 
 IV.- Cobrar por la autorización de actas o por la expedición de certificados, cuotas mayores que las autorizadas por la presente Ley.
 
-###### Art. 11.
+###### Artículo 11.
 
 El despacho ordinario de los asuntos del Registro Civil, se hará todos los días durante las horas que previamente haya determinado el Ejecutivo del Estado, con excepción de los domingos, el primero de enero, cinco de febrero, primero y cinco de mayo, quince y dieciséis de septiembre, doce de octubre, veinte de noviembre y veinticinco de diciembre.
 
 El Ejecutivo del Estado, en los casos que estime prudente, podrá autorizar la celebración de matrimonios en días y horas inhábiles, previa solicitud de los interesados.
 
-###### Art. 12.
+###### Artículo 12.
 
 No obstante lo dispuesto en el artículo anterior, los Oficiales del Registro Civil tendrán la obligación de despachar cualquier día y a cualquier hora los asuntos urgentes. Se considerarán urgentes para los efectos de la Ley, los certificados de defunción, las autorizaciones para la traslación de cadáveres, o las exhumaciones por mandato de Ley. La infracción de esta obligación será sancionada por el Ejecutivo en la forma que lo estime procedente, según la gravedad de la falta.
 
-###### Art. 13.
+###### Artículo 13.
 
 La jurisdicción de las Oficinas del Registro Civil comprenderá toda la Municipalidad, salvo el caso de Municipios donde, por razones especiales, exista más de una Oficina de Registro Civil. Cuando esto ocurra el Ejecutivo del Estado asignará la jurisdicción de cada Oficina.
 
-###### Art. 14.
+###### Artículo 14.
 
 Los Oficiales del Registro Civil estarán obligados a proporcionar a la Dirección General de Estadística, o al Departamento de Estadística del Estado, todos los informes que se le soliciten.
 
-###### Art. 15.
+###### Artículo 15.
 
 Los Oficiales del Registro Civil estarán facultados para imponer al Secretario de la Oficina y a los empleados subalternos, por vía de corrección disciplinaria y con acuerdo del Ejecutivo, suspención (sic) de trabajo hasta por diez días sin goce de sueldo.
 
-###### Art. 16.
+###### Artículo 16.
 
 Para conservar el orden o para hacer cumplir sus determinaciones, podrán los Oficiales del Registro Civil pedir auxilio a las Autoridades Policiacas y consignar los hechos a los Jueces correspondientes.
 
-###### Art. 17.
+###### Artículo 17.
 
 Los derechos que causan los actos del Registro Civil serán percibidos en la Colecturía de Rentas de cada jurisdicción. A este efecto el Oficial del Registro Civil expedirá "Pase de Pago" a la Colecturía de Rentas correspondiente, que será canjeado por el recibo definitivo. Previa presentación de éste, el Oficial verificará el acto que ampare el entero.
 
 En las Congregaciones y demás poblados en donde existan Oficiales del Registro Civil y no haya Colecturía de Rentas, quedan facultados los Oficiales para hacer los cobros correspondientes, pero mensualmente liquidarán a la Colecturía de su jurisdicción lo recaudado, mediante relación pormenorizada del número y fecha de los actos que hayan dado origen al cobro.
 
-###### Art. 18.
+###### Artículo 18.
 
 Los derechos que se causen por los actos que se practiquen en los términos de esta Ley y por las certificaciones relacionadas con los mismos actos, se sujetarán a lo dispuesto en el apartado correspondiente de la Ley de Hacienda para el Estado de Tamaulipas.
 
-###### Art. 19.
+###### Artículo 19.
 
 Los Colectores de Rentas del Estado, con sujeción a las instrucciones periódicas que reciban del Ejecutivo, podrán, en los casos de pobreza notoria, condonar los derechos correspondientes al registro de nacimiento. En todos los demás actos ninguna autoridad podrá condonar el pago de los derechos que los interesados deberán cubrir precisamente como retribución del servicio prestado.
 
-###### Art. 20.
+###### Artículo 20.
 
 Las certificaciones de las actas inscritas en el Registro Civil se autorizarán, con las firmas del Oficial y del Secretario y con el sello de la Oficina y causarán los derechos que fijen las Tarifas correspondientes.
 
-###### Art. 21.
+###### Artículo 21.
 
 En las Congregaciones donde ya venga funcionando Oficina del Registro Civil o donde con posterioridad se establezca, substituirán a los Oficiales del Registro Civil, en sus ausencias, los Delegados Municipales.
 
 #### CAPÍTULO II · DE LOS LIBROS DEL REGISTRO
 
-###### Art. 22.
+###### Artículo 22.
 
 Para inscripción de las actas del Registro Civil cada Oficina deberá llevar, por duplicado un juego de tres libros: uno destinado a nacimientos, posesión de estado de hijo o progenitura; otro de inscripciones sobre matrimonio, disolución de matrimonio y divorcios; y otro destinado a inscripciones sobre fallecimiento y declaraciones de ausencia.
 
-###### Art. 23.
+###### Artículo 23.
 
 Todos los libros del Registro Civil serán proporcionados por la Dirección de Economía y Registro Civil del Gobierno del Estado, y serán autorizados firmándose y sellándose en su primera y última hoja, por el C. Gobernador del Estado o por el C. Secretario General de Gobierno; se renovarán cada año y el original quedará en el archivo de la oficina respectiva, con los documentos que con el carácter de anexos existen en la misma, remitiéndose, precisamente el primer mes del año siguiente, a la citada Dirección, los libros duplicados.
 
-###### Art. 24.
+###### Artículo 24.
 
 Cuando al terminar el año haya fojas en blanco, se inutilizarán con rayas transversales, especificando en la última el número de actas levantadas y el de fojas inutilizadas. Se formará para cada libro, un índice alfabético con el apellido de las personas a quienes se refiera el acta.
 
-###### Art. 25.
+###### Artículo 25.
 
 El Oficial del Registro Civil que no cumpla con la prevención de remitir oportunamente al Departamento de Estadística los libros Duplicados, será destituído de su cargo y multado, a razón de: \$0.50 por cada acta que fuera dejada de pasar en los libros duplicados. Cuando el Oficial del Registro Civil se resista a cubrir la multa, compurgará arresto a razón de un día por cada peso o fracción de peso que le corresponda pagar.
 
-###### Art. 26.
+###### Artículo 26.
 
 En las actas del Registro Civil se hará constar el año, mes, día y hora en que se presenten los interesados; se tomará razón especificada de los documentos que expidan y hasta donde sea posible, de los nombres, estado civil, edad, profesión y domicilio de todos los que en ella sean nombrados.
 
-###### Art. 27.
+###### Artículo 27.
 
 Extendida en el libro el acta, será leída a los interesados y testigos. La firmarán todos y si alguno no pudiere hacerlo, se expresará la causa. Si alguno de los interesados quisiera imponerse por sí mismo del tenor del acta, podrá hacerlo y si no supiere leer, uno de los testigos designado por él, la leerá y la firmará si el interesado no supiere hacerlo.
 
-###### Art. 28.
+###### Artículo 28.
 
 Cuando el acto comenzado se interrumpa porque las partes se nieguen a continuarlo o por cualquier otro motivo, se inutilizará el acta marcándola con líneas transversales y expresando el motivo de la suspensión con una declaración que deberán firmar la autoridad, los interesados y los testigos. La circunstancia de que no se lleve a cabo el acto no implicará la devolución de los derechos que previamente se hayan enterado en la Colecturía de Rentas, o en la propia Oficina, según el caso.
 
-###### Art. 29.
+###### Artículo 29.
 
 No podrá borrarse ninguna palabra o frase escrita en las actas relativas. Cuando haya necesidad de enmendar errores, se testará lo escrito con una línea que no impida su lectura, salvándose el final lo que se haya testado o entrerrenglonado. Las cantidades y fechas se escribirán con número y letra.
 
-###### Art. 30.
+###### Artículo 30.
 
 Cualquier alteración de las actas por parte de los jefes, secretarios o personal subalterno de las Oficinas del Registro, además de las responsabilidades legales correspondientes, será sancionada por el Ejecutivo con el cese del infractor.
 
-###### Art. 31.
+###### Artículo 31.
 
 Los actos relativos al mismo Oficial del Registro, a su consorte o a los ascendientes o descendientes de cualquiera de ellos, no podrán autorizarse por el mismo, pero se asentarán en el libro que corresponda y se autorizarán por el Presidente Municipal o por su substituto legal.
 
-###### Art. 32.
+###### Artículo 32.
 
 Los libros del Registro Civil estarán bajo la inspección y vigilancia de la Tesorería General del Estado, de las Colecturías de Rentas y del Departamento de Estadística.
 
-###### Art. 33.
+###### Artículo 33.
 
 A más tardar para el día 15 de diciembre de cada año el Departamento de Estadística enviará los libros de que habla el artículo 22 a las Oficinas del Registro Civil. Sólo en el caso de que por incomunicación a causa de inundaciones, terremotos, guerra y otras causas graves, no hubieren recibido los Oficiales dichos libros, podrán comprarlos por sí mismo, pero serán repuestos por los oficiales tan pronto como éstos se reciban.
 
-###### Art. 34.
+###### Artículo 34.
 
 Los libros de ejercicios anuales vencidos, se conservarán en el Archivo General de Gobierno, quedando facultado el Oficial Mayor del Gobierno para expedir las certificaciones de actas contenidas en dichos libros, previo el cumplimiento de las obligaciones fiscales respectivas.
 
 #### CAPÍTULO III · DE LAS ACTAS DE NACIMIENTO
 
-###### Art. 35.
+###### Artículo 35.
 
 Las declaraciones y registros de nacimiento se harán inmediatamente a su alumbramiento. El niño deberá ser presentado al Oficial del Registro Civil. En los lugares donde no haya Registro Civil, el niño será presentado al funcionario que se expresa en el artículo 2o. de este Reglamento, recogiendo el interesado la constancia respectiva que llevará a la Oficina del Registro Civil de su jurisdicción para que asiente el acta correspondiente.
 
-###### Art. 36.
+###### Artículo 36.
 
 Queda terminantemente prohibido que el Oficial del Registro Civil o los testigos que asistan al acto, inquieran directa o indirectamente sobre la paternidad. En el acta sólo se expresará lo que declaren las personas que presenten al niño, aunque aparezca su dicho sospechoso de falsedad, sin perjuicio de las acciones civiles o penales que nazcan de ella.
 
-###### Art. 37.
+###### Artículo 37.
 
 No obstante la disposición anterior, para el registro de nacimiento, el Oficial observará las siguientes Reglas:
 
@@ -226,17 +226,17 @@ a).- Cuando se trate del registro del nacimiento de un hijo habido en matrimonio
 
 b).- En cualquiera otro caso únicamente se asentará el nombre de la madre, del padre, o de ambos, si se presentan al acto de registro o si el ausente expresa por escrito su conformidad.
 
-###### Art. 38.
+###### Artículo 38.
 
 Atendiendo a que no siempre puede sacarse a los niños a los treinta días de nacidos, ya sea por razón del clima o por otra causa, sin exponerlos a enfermedades, el Oficial podrá dispensar la presentación del recién nacido con tal de que el interesado no aparezca sospechoso, probando con dos testigos idóneos, la realidad del nacimiento, pudiendo el Oficial, cuando lo crea necesario, solicitar la comparecencia del niño registrado, o pasar al domicilio del interesado a cerciorarse, por sí mismo, de la existencia del recién nacido.
 
-###### Art. 39.
+###### Artículo 39.
 
 Cuando el Oficial del Registro Civil salga de la Oficina a extender el acta del nacimiento de un niño que por enfermedad grave no pueda ser llevado a ella, no cobrará aumento alguno sobre los derechos comunes.
 
 #### CAPÍTULO IV · DE LAS ACTAS DE MATRIMONIO
 
-###### Art. 40.
+###### Artículo 40.
 
 Las personas que pretendan contraer matrimonio se presentarán al Oficial del Registro Civil, debiendo cumplir con las estipulaciones contenidas en el artículo 85 del Código Civil para el Estado de Tamaulipas.
 
@@ -244,7 +244,7 @@ Las personas que pretendan contraer matrimonio se presentarán al Oficial del Re
 
 https://po.tamaulipas.gob.mx/wp-content/uploads/2023/09/cxlviii-106-050923.pdf
 
-###### Art. 41.
+###### Artículo 41.
 
 La dispensa de publicaciones, solo podrá concederla el Ejecutivo del Estado. Tratándose de descendientes o hermanos del Gobernador del Estado, la dispensa se concederá por la Presidencia del Supremo Tribunal de Justicia.
 
@@ -252,19 +252,19 @@ La dispensa de publicaciones, solo podrá concederla el Ejecutivo del Estado. Tr
 
 https://po.tamaulipas.gob.mx/wp-content/uploads/2023/09/cxlviii-106-050923.pdf
 
-###### Art. 42.
+###### Artículo 42.
 
 El matrimonio se celebrará en acto público y en el día, hora y lugar señalados al efecto; compareciendo ante el Oficial de Registro Civil los contrayentes, personalmente o por apoderado legalmente constituído, con poder ante Notario, en la Oficina o casa determinada, y además estarán acompañados de sus padres o tutores cuando fuere necesario el consentimiento de ellos, y de tres testigos por lo menos que podrán ser parientes o extraños. Cuando el que conforme a la Ley debe dar su consentimiento no esté presente, podrá dar su conformidad por correo y aún por telégrafo en casos urgentes.
 
-###### Art. 43.
+###### Artículo 43.
 
 El Oficial recibirá la formal declaración que hagan los contrayentes de ser su voluntad unirse en matrimonio, manifestando' que los contrayentes han quedado legítimamente unidos ante la sociedad y las leyes de la Nación.
 
-###### Art. 44.
+###### Artículo 44.
 
 Inmediatamente .después, se firmará el acta respectiva por los contrayentes, los padres si estuvieren presentes y quisieren y supieren o deban hacerla por las prescripciones de esta ley, y además por los testigos y personas que voluntariamente desearen firmar, estando presentes.
 
-###### Art. 45.
+###### Artículo 45.
 
 Para los actos de matrimonio serán necesario presentar por duplicado, al Oficial del Registro Civil, una solicitud. Las Oficinas del Registro Civil tendrán por cuenta del Estado esqueletos de estas solicitudes, que proporcionarán a los interesados sin costo alguno.
 
@@ -274,7 +274,7 @@ Para los actos de matrimonio serán necesario presentar por duplicado, al Oficia
 
 https://po.tamaulipas.gob.mx/wp-content/uploads/2023/09/cxlviii-106-050923.pdf
 
-###### Art. 45 Bis.
+###### Artículo 45 Bis.
 
 Dadas las condiciones previstas en el artículo 268 del presente Código, podrá solicitarse que el concubinato se inscriba en la Oficialía del Registro Civil del domicilio de los concubinos, previa resolución de la Coordinación General del Registro Civil.
 
@@ -282,7 +282,7 @@ Dadas las condiciones previstas en el artículo 268 del presente Código, podrá
 
 https://po.tamaulipas.gob.mx/wp-content/uploads/2023/09/cxlviii-106-050923.pdf
 
-###### Art. 45 Ter.
+###### Artículo 45 Ter.
 
 La inscripción se solicitará por ambos concubinos, registrándose sus generales y datos familiares, la fecha en que se inició la relación concubinaria o nació el primer descendiente, a fin de que se les expida la Constancia respectiva, la cual señalará expresamente que tiene efectos de matrimonio y que surte sus consecuencias jurídicas.
 
@@ -290,7 +290,7 @@ La inscripción se solicitará por ambos concubinos, registrándose sus generale
 
 https://po.tamaulipas.gob.mx/wp-content/uploads/2023/09/cxlviii-106-050923.pdf
 
-###### Art. 45 Quater.
+###### Artículo 45 Quater.
 
 El concubinato registrado o no, produce los mismos derechos y obligaciones personales y patrimoniales del matrimonio, desde el momento en que se cumplen las condiciones legales o desde el nacimiento de un hijo en común, tanto en favor de los concubinos como de sus descendientes.
 
@@ -298,7 +298,7 @@ El concubinato registrado o no, produce los mismos derechos y obligaciones perso
 
 https://po.tamaulipas.gob.mx/wp-content/uploads/2023/09/cxlviii-106-050923.pdf
 
-###### Art. 45 Quinquies.
+###### Artículo 45 Quinquies.
 
 El concubinato termina por las siguientes causas:
 
@@ -316,7 +316,7 @@ V.- Por muerte de alguno de los concubinos.
 
 https://po.tamaulipas.gob.mx/wp-content/uploads/2023/09/cxlviii-106-050923.pdf
 
-###### Art. 45 Sexies.
+###### Artículo 45 Sexies.
 
 Los concubinas que hayan tramitado la Constancia a que hace referencia el presente Capítulo, tienen el deber de tramitar la cancelación correspondiente cuando se presente alguna de las causas señaladas en el artículo anterior.
 
@@ -326,27 +326,27 @@ https://po.tamaulipas.gob.mx/wp-content/uploads/2023/09/cxlviii-106-050923.pdf
 
 #### CAPÍTULO V · DE LAS ACTAS DE DEFUNCIONES
 
-###### Art. 46.
+###### Artículo 46.
 
 Las actas de fallecimiento se inscribirán en el libro respectivo, asentándose los datos de certificado de defunción a los que el Oficial del Registro Civil adquiera, según el tenor de la declaración o declaraciones que se le hagan, y las cuales deberán ser firmadas por dos testigos, cuando en el lugar no haya facultativo titulado que certifique la defunción.
 
-###### Art. 47.
+###### Artículo 47.
 
 Cuando los fallecimientos ocurran en lugares donde no haya Oficial del Registro Civil, los Delegados Municipales o Sub-Delegados, tomarán conocimiento del fallecimiento y enviarán aviso al Oficial del Registro Civil de la jurisdicción.
 
-###### Art. 48.
+###### Artículo 48.
 
 Los dueños o habitantes de la casa donde ocurra un fallecimiento, los Directores o administradores de los sanatorios, hospitales, colegios, hoteles, casas de huéspedes, mesones o casas de vecindad, tendrán obligación de dar el aviso del caso al Oficial del Registro Civil de la Municipalidad.
 
-###### Art. 49.
+###### Artículo 49.
 
 Ninguna inhumación se hará sin autorización escrita, dada por el Oficial del Registro Civil, quien se asegurará del fallecimiento, ya sea con la certificación de un facultativo titulado, ya con mandamiento escrito de la autoridad judicial o del Presidente Municipal.
 
-###### Art. 50.
+###### Artículo 50.
 
 En los casos de inundación, incendio y cualquiera otro en que no sea fácil verificar la identidad de un cadáver, se formará una acta con la declaración de los que lo hayan recogido, expresándose, en cuanto sea posible, las señas particulares del muerto, así como la descripción de los vestidos y objetos que porte.
 
-###### Art. 51.
+###### Artículo 51.
 
 Cuando a consecuencia de un delito o de un accidente se encuentre en el campo un cadáver cuyo estado de descomposición haga imposible trasladarlo a un cementerio, si no es con perjuicio de la salud pública, podrá la autoridad judicial que inicie el procedimiento, acordar la inhumación en el lugar que le parezca más apropiado, dada la urgencia del caso, levantándose acta en forma, de la que remitirá copia literal al Oficial del Registro Civil para que la asiente en el libro respectivo.
 
@@ -354,193 +354,193 @@ Cuando a consecuencia de un delito o de un accidente se encuentre en el campo un
 
 #### CAPÍTULO VI · DE LOS CEMENTERIOS, DE LAS INHUMACIONES Y DE LAS EXHUMACIONES
 
-###### Art. 52.
+###### Artículo 52.
 
 (DEROGADO POR EL ARTÍCULO SEXTO TRANSITORIO DE LA LEY REGLAMENTARIA PARA EL ESTABLECIMIENTO, ADMINISTRACION Y FUNCIONAMIENTO DE LOS PANTEONES EN EL ESTADO DE TAMAULIPAS, P.O. 10 DE FEBRERO DE 1954)
 
-###### Art. 53.
+###### Artículo 53.
 
 (DEROGADO POR EL ARTÍCULO SEXTO TRANSITORIO DE LA LEY REGLAMENTARIA PARA EL ESTABLECIMIENTO, ADMINISTRACION Y FUNCIONAMIENTO DE LOS PANTEONES EN EL ESTADO DE TAMAULIPAS, P.O. 10 DE FEBRERO DE 1954)
 
-###### Art. 54.
+###### Artículo 54.
 
 (DEROGADO POR EL ARTÍCULO SEXTO TRANSITORIO DE LA LEY REGLAMENTARIA PARA EL ESTABLECIMIENTO, ADMINISTRACION Y FUNCIONAMIENTO DE LOS PANTEONES EN EL ESTADO DE TAMAULIPAS, P.O. 10 DE FEBRERO DE 1954)
 
-###### Art. 55.
+###### Artículo 55.
 
 (DEROGADO POR EL ARTÍCULO SEXTO TRANSITORIO DE LA LEY REGLAMENTARIA PARA EL ESTABLECIMIENTO, ADMINISTRACION Y FUNCIONAMIENTO DE LOS PANTEONES EN EL ESTADO DE TAMAULIPAS, P.O. 10 DE FEBRERO DE 1954)
 
-###### Art. 56.
+###### Artículo 56.
 
 (DEROGADO POR EL ARTÍCULO SEXTO TRANSITORIO DE LA LEY REGLAMENTARIA PARA EL ESTABLECIMIENTO, ADMINISTRACION Y FUNCIONAMIENTO DE LOS PANTEONES EN EL ESTADO DE TAMAULIPAS, P.O. 10 DE FEBRERO DE 1954)
 
-###### Art. 57.
+###### Artículo 57.
 
 (DEROGADO POR EL ARTÍCULO SEXTO TRANSITORIO DE LA LEY REGLAMENTARIA PARA EL ESTABLECIMIENTO, ADMINISTRACION Y FUNCIONAMIENTO DE LOS PANTEONES EN EL ESTADO DE TAMAULIPAS, P.O. 10 DE FEBRERO DE 1954)
 
-###### Art. 58.
+###### Artículo 58.
 
 (DEROGADO POR EL ARTÍCULO SEXTO TRANSITORIO DE LA LEY REGLAMENTARIA PARA EL ESTABLECIMIENTO, ADMINISTRACION Y FUNCIONAMIENTO DE LOS PANTEONES EN EL ESTADO DE TAMAULIPAS, P.O. 10 DE FEBRERO DE 1954)
 
-###### Art. 59.
+###### Artículo 59.
 
 (DEROGADO POR EL ARTÍCULO SEXTO TRANSITORIO DE LA LEY REGLAMENTARIA PARA EL ESTABLECIMIENTO, ADMINISTRACION Y FUNCIONAMIENTO DE LOS PANTEONES EN EL ESTADO DE TAMAULIPAS, P.O. 10 DE FEBRERO DE 1954)
 
-###### Art. 60.
+###### Artículo 60.
 
 (DEROGADO POR EL ARTÍCULO SEXTO TRANSITORIO DE LA LEY REGLAMENTARIA PARA EL ESTABLECIMIENTO, ADMINISTRACION Y FUNCIONAMIENTO DE LOS PANTEONES EN EL ESTADO DE TAMAULIPAS, P.O. 10 DE FEBRERO DE 1954)
 
-###### Art. 61.
+###### Artículo 61.
 
 (DEROGADO POR EL ARTÍCULO SEXTO TRANSITORIO DE LA LEY REGLAMENTARIA PARA EL ESTABLECIMIENTO, ADMINISTRACION Y FUNCIONAMIENTO DE LOS PANTEONES EN EL ESTADO DE TAMAULIPAS, P.O. 10 DE FEBRERO DE 1954)
 
-###### Art. 62.
+###### Artículo 62.
 
 (DEROGADO POR EL ARTÍCULO SEXTO TRANSITORIO DE LA LEY REGLAMENTARIA PARA EL ESTABLECIMIENTO, ADMINISTRACION Y FUNCIONAMIENTO DE LOS PANTEONES EN EL ESTADO DE TAMAULIPAS, P.O. 10 DE FEBRERO DE 1954)
 
-###### Art. 63.
+###### Artículo 63.
 
 (DEROGADO POR EL ARTÍCULO SEXTO TRANSITORIO DE LA LEY REGLAMENTARIA PARA EL ESTABLECIMIENTO, ADMINISTRACION Y FUNCIONAMIENTO DE LOS PANTEONES EN EL ESTADO DE TAMAULIPAS, P.O. 10 DE FEBRERO DE 1954)
 
-###### Art. 64.
+###### Artículo 64.
 
 (DEROGADO POR EL ARTÍCULO SEXTO TRANSITORIO DE LA LEY REGLAMENTARIA PARA EL ESTABLECIMIENTO, ADMINISTRACION Y FUNCIONAMIENTO DE LOS PANTEONES EN EL ESTADO DE TAMAULIPAS, P.O. 10 DE FEBRERO DE 1954)
 
-###### Art. 65.
+###### Artículo 65.
 
 (DEROGADO POR EL ARTÍCULO SEXTO TRANSITORIO DE LA LEY REGLAMENTARIA PARA EL ESTABLECIMIENTO, ADMINISTRACION Y FUNCIONAMIENTO DE LOS PANTEONES EN EL ESTADO DE TAMAULIPAS, P.O. 10 DE FEBRERO DE 1954)
 
-###### Art. 66.
+###### Artículo 66.
 
 (DEROGADO POR EL ARTÍCULO SEXTO TRANSITORIO DE LA LEY REGLAMENTARIA PARA EL ESTABLECIMIENTO, ADMINISTRACION Y FUNCIONAMIENTO DE LOS PANTEONES EN EL ESTADO DE TAMAULIPAS, P.O. 10 DE FEBRERO DE 1954)
 
-###### Art. 67.
+###### Artículo 67.
 
 (DEROGADO POR EL ARTÍCULO SEXTO TRANSITORIO DE LA LEY REGLAMENTARIA PARA EL ESTABLECIMIENTO, ADMINISTRACION Y FUNCIONAMIENTO DE LOS PANTEONES EN EL ESTADO DE TAMAULIPAS, P.O. 10 DE FEBRERO DE 1954)
 
-###### Art. 68.
+###### Artículo 68.
 
 (DEROGADO POR EL ARTÍCULO SEXTO TRANSITORIO DE LA LEY REGLAMENTARIA PARA EL ESTABLECIMIENTO, ADMINISTRACION Y FUNCIONAMIENTO DE LOS PANTEONES EN EL ESTADO DE TAMAULIPAS, P.O. 10 DE FEBRERO DE 1954)
 
-###### Art. 69.
+###### Artículo 69.
 
 (DEROGADO POR EL ARTÍCULO SEXTO TRANSITORIO DE LA LEY REGLAMENTARIA PARA EL ESTABLECIMIENTO, ADMINISTRACION Y FUNCIONAMIENTO DE LOS PANTEONES EN EL ESTADO DE TAMAULIPAS, P.O. 10 DE FEBRERO DE 1954)
 
-###### Art. 70.
+###### Artículo 70.
 
 (DEROGADO POR EL ARTÍCULO SEXTO TRANSITORIO DE LA LEY REGLAMENTARIA PARA EL ESTABLECIMIENTO, ADMINISTRACION Y FUNCIONAMIENTO DE LOS PANTEONES EN EL ESTADO DE TAMAULIPAS, P.O. 10 DE FEBRERO DE 1954)
 
-###### Art. 71.
+###### Artículo 71.
 
 (DEROGADO POR EL ARTÍCULO SEXTO TRANSITORIO DE LA LEY REGLAMENTARIA PARA EL ESTABLECIMIENTO, ADMINISTRACION Y FUNCIONAMIENTO DE LOS PANTEONES EN EL ESTADO DE TAMAULIPAS, P.O. 10 DE FEBRERO DE 1954)
 
-###### Art. 72.
+###### Artículo 72.
 
 (DEROGADO POR EL ARTÍCULO SEXTO TRANSITORIO DE LA LEY REGLAMENTARIA PARA EL ESTABLECIMIENTO, ADMINISTRACION Y FUNCIONAMIENTO DE LOS PANTEONES EN EL ESTADO DE TAMAULIPAS, P.O. 10 DE FEBRERO DE 1954)
 
-###### Art. 73.
+###### Artículo 73.
 
 (DEROGADO POR EL ARTÍCULO SEXTO TRANSITORIO DE LA LEY REGLAMENTARIA PARA EL ESTABLECIMIENTO, ADMINISTRACION Y FUNCIONAMIENTO DE LOS PANTEONES EN EL ESTADO DE TAMAULIPAS, P.O. 10 DE FEBRERO DE 1954)
 
-###### Art. 74.
+###### Artículo 74.
 
 (DEROGADO POR EL ARTÍCULO SEXTO TRANSITORIO DE LA LEY REGLAMENTARIA PARA EL ESTABLECIMIENTO, ADMINISTRACION Y FUNCIONAMIENTO DE LOS PANTEONES EN EL ESTADO DE TAMAULIPAS, P.O. 10 DE FEBRERO DE 1954)
 
-###### Art. 75.
+###### Artículo 75.
 
 (DEROGADO POR EL ARTÍCULO SEXTO TRANSITORIO DE LA LEY REGLAMENTARIA PARA EL ESTABLECIMIENTO, ADMINISTRACION Y FUNCIONAMIENTO DE LOS PANTEONES EN EL ESTADO DE TAMAULIPAS, P.O. 10 DE FEBRERO DE 1954)
 
-###### Art. 76.
+###### Artículo 76.
 
 (DEROGADO POR EL ARTÍCULO SEXTO TRANSITORIO DE LA LEY REGLAMENTARIA PARA EL ESTABLECIMIENTO, ADMINISTRACION Y FUNCIONAMIENTO DE LOS PANTEONES EN EL ESTADO DE TAMAULIPAS, P.O. 10 DE FEBRERO DE 1954)
 
-###### Art. 77.
+###### Artículo 77.
 
 (DEROGADO POR EL ARTÍCULO SEXTO TRANSITORIO DE LA LEY REGLAMENTARIA PARA EL ESTABLECIMIENTO, ADMINISTRACION Y FUNCIONAMIENTO DE LOS PANTEONES EN EL ESTADO DE TAMAULIPAS, P.O. 10 DE FEBRERO DE 1954)
 
-###### Art. 78.
+###### Artículo 78.
 
 (DEROGADO POR EL ARTÍCULO SEXTO TRANSITORIO DE LA LEY REGLAMENTARIA PARA EL ESTABLECIMIENTO, ADMINISTRACION Y FUNCIONAMIENTO DE LOS PANTEONES EN EL ESTADO DE TAMAULIPAS, P.O. 10 DE FEBRERO DE 1954)
 
-###### Art. 79.
+###### Artículo 79.
 
 (DEROGADO POR EL ARTÍCULO SEXTO TRANSITORIO DE LA LEY REGLAMENTARIA PARA EL ESTABLECIMIENTO, ADMINISTRACION Y FUNCIONAMIENTO DE LOS PANTEONES EN EL ESTADO DE TAMAULIPAS, P.O. 10 DE FEBRERO DE 1954)
 
-###### Art. 80.
+###### Artículo 80.
 
 (DEROGADO POR EL ARTÍCULO SEXTO TRANSITORIO DE LA LEY REGLAMENTARIA PARA EL ESTABLECIMIENTO, ADMINISTRACION Y FUNCIONAMIENTO DE LOS PANTEONES EN EL ESTADO DE TAMAULIPAS, P.O. 10 DE FEBRERO DE 1954)
 
-###### Art. 81.
+###### Artículo 81.
 
 (DEROGADO POR EL ARTÍCULO SEXTO TRANSITORIO DE LA LEY REGLAMENTARIA PARA EL ESTABLECIMIENTO, ADMINISTRACION Y FUNCIONAMIENTO DE LOS PANTEONES EN EL ESTADO DE TAMAULIPAS, P.O. 10 DE FEBRERO DE 1954)
 
-###### Art. 82.
+###### Artículo 82.
 
 (DEROGADO POR EL ARTÍCULO SEXTO TRANSITORIO DE LA LEY REGLAMENTARIA PARA EL ESTABLECIMIENTO, ADMINISTRACION Y FUNCIONAMIENTO DE LOS PANTEONES EN EL ESTADO DE TAMAULIPAS, P.O. 10 DE FEBRERO DE 1954)
 
-###### Art. 83.
+###### Artículo 83.
 
 (DEROGADO POR EL ARTÍCULO SEXTO TRANSITORIO DE LA LEY REGLAMENTARIA PARA EL ESTABLECIMIENTO, ADMINISTRACION Y FUNCIONAMIENTO DE LOS PANTEONES EN EL ESTADO DE TAMAULIPAS, P.O. 10 DE FEBRERO DE 1954)
 
-###### Art. 84.
+###### Artículo 84.
 
 (DEROGADO POR EL ARTÍCULO SEXTO TRANSITORIO DE LA LEY REGLAMENTARIA PARA EL ESTABLECIMIENTO, ADMINISTRACION Y FUNCIONAMIENTO DE LOS PANTEONES EN EL ESTADO DE TAMAULIPAS, P.O. 10 DE FEBRERO DE 1954)
 
-###### Art. 85.
+###### Artículo 85.
 
 (DEROGADO POR EL ARTÍCULO SEXTO TRANSITORIO DE LA LEY REGLAMENTARIA PARA EL ESTABLECIMIENTO, ADMINISTRACION Y FUNCIONAMIENTO DE LOS PANTEONES EN EL ESTADO DE TAMAULIPAS, P.O. 10 DE FEBRERO DE 1954).
 
-###### Art. 86.
+###### Artículo 86.
 
 (DEROGADO POR EL ARTÍCULO SEXTO TRANSITORIO DE LA LEY REGLAMENTARIA PARA EL ESTABLECIMIENTO, ADMINISTRACION Y FUNCIONAMIENTO DE LOS PANTEONES EN EL ESTADO DE TAMAULIPAS, P.O. 10 DE FEBRERO DE 1954)
 
-###### Art. 87.
+###### Artículo 87.
 
 (DEROGADO POR EL ARTÍCULO SEXTO TRANSITORIO DE LA LEY REGLAMENTARIA PARA EL ESTABLECIMIENTO, ADMINISTRACION Y FUNCIONAMIENTO DE LOS PANTEONES EN EL ESTADO DE TAMAULIPAS, P.O. 10 DE FEBRERO DE 1954)
 
-###### Art. 88.
+###### Artículo 88.
 
 (DEROGADO POR EL ARTÍCULO SEXTO TRANSITORIO DE LA LEY REGLAMENTARIA PARA EL ESTABLECIMIENTO, ADMINISTRACION Y FUNCIONAMIENTO DE LOS PANTEONES EN EL ESTADO DE TAMAULIPAS, P.O. 10 DE FEBRERO DE 1954)
 
-###### Art. 89.
+###### Artículo 89.
 
 (DEROGADO POR EL ARTÍCULO SEXTO TRANSITORIO DE LA LEY REGLAMENTARIA PARA EL ESTABLECIMIENTO, ADMINISTRACION Y FUNCIONAMIENTO DE LOS PANTEONES EN EL ESTADO DE TAMAULIPAS, P.O. 10 DE FEBRERO DE 1954)
 
-###### Art. 90.
+###### Artículo 90.
 
 (DEROGADO POR EL ARTÍCULO SEXTO TRANSITORIO DE LA LEY REGLAMENTARIA PARA EL ESTABLECIMIENTO, ADMINISTRACION Y FUNCIONAMIENTO DE LOS PANTEONES EN EL ESTADO DE TAMAULIPAS, P.O. 10 DE FEBRERO DE 1954)
 
-###### Art. 91.
+###### Artículo 91.
 
 (DEROGADO POR EL ARTÍCULO SEXTO TRANSITORIO DE LA LEY REGLAMENTARIA PARA EL ESTABLECIMIENTO, ADMINISTRACION Y FUNCIONAMIENTO DE LOS PANTEONES EN EL ESTADO DE TAMAULIPAS, P.O. 10 DE FEBRERO DE 1954)
 
-###### Art. 92.
+###### Artículo 92.
 
 (DEROGADO POR EL ARTÍCULO SEXTO TRANSITORIO DE LA LEY REGLAMENTARIA PARA EL ESTABLECIMIENTO, ADMINISTRACION Y FUNCIONAMIENTO DE LOS PANTEONES EN EL ESTADO DE TAMAULIPAS, P.O. 10 DE FEBRERO DE 1954)
 
-###### Art. 93.
+###### Artículo 93.
 
 (DEROGADO POR EL ARTÍCULO SEXTO TRANSITORIO DE LA LEY REGLAMENTARIA PARA EL ESTABLECIMIENTO, ADMINISTRACION Y FUNCIONAMIENTO DE LOS PANTEONES EN EL ESTADO DE TAMAULIPAS, P.O. 10 DE FEBRERO DE 1954)
 
-###### Art. 94.
+###### Artículo 94.
 
 (DEROGADO POR EL ARTÍCULO SEXTO TRANSITORIO DE LA LEY REGLAMENTARIA PARA EL ESTABLECIMIENTO, ADMINISTRACION Y FUNCIONAMIENTO DE LOS PANTEONES EN EL ESTADO DE TAMAULIPAS, P.O. 10 DE FEBRERO DE 1954)
 
-###### Art. 95.
+###### Artículo 95.
 
 (DEROGADO POR EL ARTÍCULO SEXTO TRANSITORIO DE LA LEY REGLAMENTARIA PARA EL ESTABLECIMIENTO, ADMINISTRACION Y FUNCIONAMIENTO DE LOS PANTEONES EN EL ESTADO DE TAMAULIPAS, P.O. 10 DE FEBRERO DE 1954)
 
-###### Art. 96.
+###### Artículo 96.
 
 (DEROGADO POR EL ARTÍCULO SEXTO TRANSITORIO DE LA LEY REGLAMENTARIA PARA EL ESTABLECIMIENTO, ADMINISTRACION Y FUNCIONAMIENTO DE LOS PANTEONES EN EL ESTADO DE TAMAULIPAS, P.O. 10 DE FEBRERO DE 1954)
 
-###### Art. 97.
+###### Artículo 97.
 
 (DEROGADO POR EL ARTÍCULO SEXTO TRANSITORIO DE LA LEY REGLAMENTARIA PARA EL ESTABLECIMIENTO, ADMINISTRACION Y FUNCIONAMIENTO DE LOS PANTEONES EN EL ESTADO DE TAMAULIPAS, P.O. 10 DE FEBRERO DE 1954)
 
 #### CAPÍTULO VII · DIRECCIÓN GENERAL DEL REGISTRO CIVIL
 
-###### Art. 98.
+###### Artículo 98.
 
 El Jefe del Departamento de Estadística dependiente del Gobierno del Estado, fungirá como Director del Registro del Estado Civil y sus atribuciones serán las siguientes:
 
@@ -568,23 +568,23 @@ XI.- Dictar, de acuerdo con las observaciones que la práctica aconseje , las di
 
 DISPOSICIONES GENERALES
 
-###### Art. 99.
+###### Artículo 99.
 
 Si el registro de nacimiento se efectúa después del plazo que marca el artículo número 35 de este Reglamento, causará un recargo de \$ 0.20 de multa por cada año vencido que se pase sin hacer el registro.
 
-###### Art. 100.
+###### Artículo 100.
 
 Ninguna autoridad podrá conceder reducciones o condonaciones de las cuotas que establece el presente Reglamento, salvo lo dispuesto en el artículo 19.
 
-###### Art. 101.
+###### Artículo 101.
 
 Los Oficiales que cobren honorarios que no estén establecidos o que cobren mayores cantidades de las fijas en las Tarifas, o que sin estar autorizados para ello hagan algún cobro, serán consignados a la Autoridad Judicial respectiva, sin perjuicio de las disposiciones Administrativas que aseguren el buen funcionamiento de la Oficina.
 
-###### Art. 102.
+###### Artículo 102.
 
 Los Oficiales del Registro Civil tendrán los honorarios que marque el Presupuesto de Egresos vigente del Gobierno del Estado.
 
-###### Art. 103.
+###### Artículo 103.
 
 Los Oficiales del Registro Civil deberán fijar, en lugar visible de su Oficina, la Tarifa de Honorarios.
 

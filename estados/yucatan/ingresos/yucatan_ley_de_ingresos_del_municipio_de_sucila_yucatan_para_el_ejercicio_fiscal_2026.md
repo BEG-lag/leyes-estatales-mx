@@ -402,7 +402,7 @@ II.-Otros permitidos por la ley de la materia 10%
 
 #### CAPÍTULO I · Derechos por Licencias y Permisos
 
-###### Artículo18.
+###### Artículo 18.
 
 Por el otorgamiento de las licencias, permisos o autorizaciones para el funcionamiento de establecimientos o locales, cuyos giros sean la enajenación de bebidas alcohólicas o la prestación de servicios que incluyan el expendio de dichas bebidas, siempre que se efectúen total o parcialmente con el público causarán y pagarán derechos de conformidad con las tarifas establecidas en los siguientes artículos.
 

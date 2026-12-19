@@ -2690,7 +2690,7 @@ Industrial
 
 151- >
 
-###### Artículo63.
+###### Artículo 63.
 
 Cuando los edificios sujetos al régimen de propiedad en condominio, así como dúplex y plurifamiliares, tengan una sola toma de agua y una sola descarga de aguas residuales, cada usuario pagará una cuota fija según le corresponda o pago proporcional del volumen consumido según la lectura del medidor instalado, de acuerdo las dimensiones del departamento, piso, oficina o local que posean bajo cualquier título, incluyendo el servicio administrativo y áreas de uso común, de acuerdo a las condiciones que contractualmente se establezcan; a estas condiciones se sujetan los usuarios y están obligados a pagar a SAPAMA pago único por los servicios que reciban.
 

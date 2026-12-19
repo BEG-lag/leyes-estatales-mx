@@ -92,7 +92,7 @@ IV. Los Organismos Operadores Intermunicipales.
 
 V. Los particulares que obtengan la concesión para la prestación de los servicios, o que por diverso acto administrativo se les faculte para construir, operar o administrar los servicios públicos de agua potable, drenaje sanitario y saneamiento.
 
-###### ART. 6o.
+###### Artículo 6o.
 
 La administración a que se refiere el Artículo anterior comprenderá las siguientes acciones, conforme a la distribución de competencia prevista en esta Ley:
 

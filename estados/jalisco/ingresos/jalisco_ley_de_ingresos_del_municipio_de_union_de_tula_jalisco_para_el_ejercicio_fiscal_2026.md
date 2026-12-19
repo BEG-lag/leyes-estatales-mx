@@ -344,7 +344,7 @@ Queda estrictamente prohibido modificar las cuotas, tasas y tarifas, que en esta
 
 Los depósitos en garantía de obligaciones fiscales, que no sean reclamados dentro del plazo que señala la Ley de Hacienda Municipal para la prescripción de créditos fiscales quedarán a favor del Ayuntamiento.
 
-###### Artículo14.
+###### Artículo 14.
 
 La Hacienda Municipal podrá recibir de los contribuyentes, el pago anticipado las prestaciones fiscales correspondientes al ejercicio fiscal, sin perjuicio del cobro de las diferencias que correspondan, derivadas de cambios de bases y tarifas.
 

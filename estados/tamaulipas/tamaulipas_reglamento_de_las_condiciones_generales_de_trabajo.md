@@ -1116,7 +1116,7 @@ En los casos de enfermedades se otorgaran a los trabajadores licencias en los t�
 
 Sólo se aceptarán incapacidades suscritas por facultativos particulares tratándose de personal no adscrito en ésta localidad y que no goce de los beneficios del Convenio con las diferentes instituciones de salud en dichos casos el Gobierno podrá ordenar los exámenes médicos que considere necesarios a fin de comprobar la veracidad de la incapacidad.
 
-###### Artículo131.
+###### Artículo 131.
 
 Las trabajadoras embarazadas disfrutaran de cuarenta y cinco días anteriores a la fecha que se estime como probable para el parto y cuarenta y cinco días posteriores, amparados en los términos de los artículos precedentes.
 

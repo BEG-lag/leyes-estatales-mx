@@ -124,7 +124,7 @@ La Hacienda Pública Municipal, se administrará libremente por el Ayuntamiento 
 
 DE LAS FACULTADES DEL PRESIDENTE Y TESORERO MUNICIPAL
 
-###### Artículo13.
+###### Artículo 13.
 
 El Presidente o el Tesorero Municipal, son las autoridades competentes en el orden administrativo para:
 
@@ -136,7 +136,7 @@ c).- Emitir o modificar, mediante disposiciones de carácter general, los sistem
 
 #### CAPÍTULO VI · De las Características de los Ingresos y su Clasificación
 
-###### Artículo14.
+###### Artículo 14.
 
 La presente ley establece las características generales que tendrán los ingresos de la
 

@@ -102,7 +102,7 @@ Los servidores públicos del Instituto tendrán el carácter de personal de conf
 
 Cuando un detenido no hubiere designado defensor de su confianza, el Ministerio Público, los jueces, magistrados y demás autoridades encargadas de su custodia deberán solicitar un defensor público al Instituto, o en su defecto cualquier otra persona podrá realizar la solicitud.
 
-###### Artículo11.
+###### Artículo 11.
 
 La Procuraduría General de Justicia, el Poder Judicial del Estado y los Centros de Prevención y Reinserción Social deberán proporcionar, en sus oficinas, espacios adecuados y suficientes para la actuación de los defensores públicos.
 

@@ -2268,7 +2268,7 @@ A solicitud del interesado, dichos documentos se entregarán en un plazo no mayo
 
 Causará el pago de derecho de \$4.25 pesos, cada copia simple solicitada.
 
-###### Artículo75.
+###### Artículo 75.
 
 Las personas físicas o jurídicas que requieran de los servicios que a continuación se mencionan para la realización de obras, cubrirán previamente los derechos correspondientes conforme a lo siguiente:
 

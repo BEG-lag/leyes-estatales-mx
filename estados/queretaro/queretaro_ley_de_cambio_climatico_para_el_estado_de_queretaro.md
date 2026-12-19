@@ -556,7 +556,7 @@ XXIV. Promover el desarrollo, la adopción y transferencia equitativa de tecnolo
 
 XXV. Las demás que prevea esta Ley y demás disposiciones jurídicas aplicables.
 
-###### Artículo18.
+###### Artículo 18.
 
 El Centro podrá auxiliarse en el ejercicio de sus atribuciones, de las dependencias, entidades e instancias cuyas actividades estén relacionadas con el cambio climático.
 

@@ -14,23 +14,23 @@ audit_date: '2026-12-19'
 
 # Ley Orgánica de la Universidad de Colima
 
-###### Art. 1o.
+###### Artículo 1o.
 
 La Universidad de Colima es un organismo público, descentralizado, con personalidad jurídica propia, capacidad para adquirir y administrar bienes, que tiene por fines los señalados en esta misma Ley.
 
-###### Art. 2o.
+###### Artículo 2o.
 
 Se otorga a la Universidad de Colima el derecho de autonomía, para que pueda realizar sus fines con la más amplia libertad y organizar su propio gobierno, conforme a los lineamientos establecidos por esta Ley, en su Reglamento y demás disposiciones legales que acuerde el Consejo Universitario y autoridades competentes.
 
-###### Art. 3o.
+###### Artículo 3o.
 
 Los poderes públicos del Estado de Colima proporcionarán a la Universidad los recursos económicos necesarios para el ejercicio de sus funciones, conforme a lo dispuesto en artículo 3 de la Constitución Política e los Estados Unidos Mexicanos, en su fracción IX.
 
-###### Art. 4o.
+###### Artículo 4o.
 
 La Universidad de Colima realizará sus fines de enseñanza, investigación, difusión de la cultura y extensión universitaria, respetando la libertad de cátedra e investigación y el libre examen y discusión de las ideas.
 
-###### Art. 5o.
+###### Artículo 5o.
 
 La Universidad de Colima tendrá las siguientes atribuciones:
 
@@ -48,11 +48,11 @@ VI.- Allegarse fondos para su sostenimiento.
 
 VII.- Todas las demás relativas a la educación superior.
 
-###### Art. 6o.
+###### Artículo 6o.
 
 La Universidad de Colima reconocerá validez a los estudios realizados en otras instituciones educativas equivalentes, nacionales y del extranjero, conforme a lo dispuesto en la Leyes vigentes de la materia.
 
-###### Art. 7o.
+###### Artículo 7o.
 
 La Universidad de Colima realizará sus funciones docentes, por medio de los planteles educativos existentes y los que acuerde crear el Consejo Universitario.
 
@@ -60,7 +60,7 @@ DE LAS AUTORIDADES
 
 DE LA UNIVERSIDAD.
 
-###### Art. 8o.
+###### Artículo 8o.
 
 El gobierno de la Universidad de Colima, quedará encomendado a las siguientes autoridades:
 
@@ -72,7 +72,7 @@ III.- Los Consejos Técnicos de Escuelas e Institutos.
 
 DEL CONSEJO UNIVERSITARIO.
 
-###### Art. 9o.
+###### Artículo 9o.
 
 El Consejo Universitario será paritario y estará integrado por los siguientes elementos:
 
@@ -88,7 +88,7 @@ V.- Por un representante de la Federación de Estudiantes Colimenses y por otro 
 
 VI.- En las escuelas que se impartan diversas carreras, o que trabajen en varios turnos, deberán designar un representante de maestros y otro de alumnos, de tal manera que cada carrera o turno tenga dentro del Consejo Universitario, la correspondiente representación paritaria, como si se tratara de un plantel independiente.
 
-###### Art. 10.
+###### Artículo 10.
 
 El Consejo Universitario será la máxima autoridad de la Universidad y tendrá las siguientes facultades:
 
@@ -108,19 +108,19 @@ VII.- Resolver sobre la solicitud de incorporación de planteles educativos priv
 
 VIII.- Las demás que apruebe el propio Consejo y en general conocer de cualquier asunto, que conforme a esta Ley no sea de la competencia expresa de otra autoridad.
 
-###### Art. 11.
+###### Artículo 11.
 
 Los representantes al Consejo Universitario durarán en su cargo dos años y éste se renovará de acuerdo con el reglamento respectivo.
 
-###### Art. 12.
+###### Artículo 12.
 
 Los acuerdos del Consejo Universitario para que tengan efectos legales deberán tomarse mediante votación y por mayoría simple, entendiéndose ésta por el 50% más uno de los consejales asistentes a reunión legalmente instalada, salvo lo dispuesto en el Artículo 27, fracción XVIII de esta Ley.
 
-###### Art. 13.
+###### Artículo 13.
 
 Para que una Reunión de Consejo Universitario se declare legalmente instalada y sus acuerdos sean válidos, se requiere el quórum legal consistente en la asistencia del 50% más uno de la totalidad de los integrantes del Consejo.
 
-###### Art. 14.
+###### Artículo 14.
 
 El Consejo Universitario para el mejor desempeño de sus funciones, contará con las siguientes comisiones:
 
@@ -138,7 +138,7 @@ VI.- Comisión de Patrimonio Universitario.
 
 VII.- Y otras que de acuerdo con las necesidades de la institución acuerde crear el Consejo Universitario.
 
-###### Art. 15.
+###### Artículo 15.
 
 Son atribuciones de la Comisión de Hacienda y Presupuesto las siguientes:
 
@@ -150,9 +150,9 @@ III.- Las demás que acuerde el Consejo Universitario.
 
 (N. DE E. Este Artículo no aparece en la Ley).
 
-###### Art. 16.
+###### Artículo 16.
 
-###### Art. 17.
+###### Artículo 17.
 
 Son atribuciones de la Comisión de Relaciones Laborales las siguientes:
 
@@ -160,7 +160,7 @@ I.- Conocer, estudiar y presentar proyectos de dictamen sobre peticiones de incr
 
 II.- Las demás que acuerde el Consejo Universitario, no reservadas por esta Ley a otra autoridad.
 
-###### Art. 18.
+###### Artículo 18.
 
 Son atribuciones de la Comisión Técnica Pedagógica las siguientes:
 
@@ -170,7 +170,7 @@ II.- Establecer los mecanismos de evaluación académica en el proceso de la ens
 
 III.- Las demás que acuerde el Consejo Universitario.
 
-###### Art.19.
+###### Artículo 19.
 
 La comisión de Honor y Justicia tiene las siguientes atribuciones:
 
@@ -180,7 +180,7 @@ II.- Proponer al Rector o al Consejo Universitario, en sus respectivos casos, la
 
 III.- Las demás que apruebe el Consejo Universitario.
 
-###### Art. 20.
+###### Artículo 20.
 
 La Comisión de Reglamentos, tiene las siguientes atribuciones:
 
@@ -188,7 +188,7 @@ I.- Conocer, estudiar y presentar proyectos de dictamen de toda iniciativa de re
 
 II.- Las demás que acuerde el Consejo Universitario.
 
-###### Art. 21.
+###### Artículo 21.
 
 La Comisión de Patrimonio Universitario, tiene las siguientes atribuciones:
 
@@ -202,25 +202,25 @@ DE LA JUNTA DE AUSCULTACION
 
 ELECTORAL UNIVERSITARIA
 
-###### Art. 22.
+###### Artículo 22.
 
 La Junta de Auscultación Electoral Universitaria estará integrada por siete miembros de la comunidad universitaria, de los cuales cinco de ellos serán seleccionados por el titular del Poder Ejecutivo del Estado de una lista de diez que presente a consideración el Consejo Universitario; y los dos restantes por un representante de la Federación de Estudiantes Colimenses y por un representante de la organización sindical reconocida por el Consejo Universitario.
 
-###### Art. 23.
+###### Artículo 23.
 
 La Junta de Auscultación Electoral Universitaria, se integrará para los efectos de la elección de Rector para un período ordinario y tendrá como atribución única la de presentar al Consejo Universitario la terna para que éste elija al Rector de la Universidad.
 
-###### Art. 24.
+###### Artículo 24.
 
 La terna será presentada en asamblea de Consejo Universitario convocada expresamente y en caso de que ésta sea rechazada, el Rector convocará nuevamente a asamblea de Consejo para presentación de una nueva terna.
 
-###### Art. 25.
+###### Artículo 25.
 
 El Consejo Universitario podrá rechazar, hasta en dos ocasiones, las ternas que le presente a la Junta de Auscultación Electoral Universitaria, debiendo escoger en forma invariable de una tercera terna. Las ternas deberán integrarse en todos los casos con tres nombres diferentes de los presentados y rechazados con anterioridad.
 
 DEL RECTOR.
 
-###### Art. 26.
+###### Artículo 26.
 
 Para ser Rector se requiere:
 
@@ -240,7 +240,7 @@ VII.- No ser directivo prominente de ningún partido político.
 
 VIII.- No ser ministro de ningún culto religioso.
 
-###### Art. 27.
+###### Artículo 27.
 
 El Rector será el jefe nato de la Universidad y su representante legal, durará en su cargo cuatro años y podrá ser reelecto por una sola vez por el Consejo Universitario y tendrá las siguientes atribuciones:
 
@@ -292,7 +292,7 @@ XXIII.- Conferir toda clase de poderes generales y especiales para pleitos y cob
 
 XXIV.- El rector será la única autoridad facultada paar proponer al Consejo Universitario el otorgamiento de títulos honoríficos a personas o instituciones que se hayan distinguido por su servicio a la sociedad.
 
-###### Art. 28.
+###### Artículo 28.
 
 El Rector deberá ejecutar los acuerdos del Consejo Universitario y cuidar su exacto y oportuno cumplimiento y tendrá además las siguientes obligaciones:
 
@@ -310,21 +310,21 @@ VI.- Informar anualmente al H. Consejo Universitario sobre el estado que guarda 
 
 VII.- Las demás que acuerde el Consejo Universitario.
 
-###### Art. 29.
+###### Artículo 29.
 
 Cuando por circunstancias especiales no pueda reunirse el Consejo Universitario, el Rector estará facultado para tomar decisiones que le correspondan a este órgano de gobierno, quedando obligado a convocarlo a la brevedad posible, con el fin de someterlas a su ratificación o rectificación, según proceda.
 
-###### Art. 30.
+###### Artículo 30.
 
 El Rector será sustituido en sus faltas temporales, no mayores de dos meses, por el Secretario General de la Universidad; si la ausencia fuere mayor, pero transitoria, el Consejo Universitario designará un Rector interino que desempeñará el cargo durante el lapso en que permanezca ausente de su cargo el titular.
 
-###### Art. 31.
+###### Artículo 31.
 
 Cuando la Rectoría quede vacante en el transcurso del ejercicio correspondiente, bien sea por renuncia, fallecimiento del titular, separación definitiva o cualquier otra causa, el Secretario General convocará a la brevedad posible al Consejo Universitario, para que designe al Rector que habrá de concluir el periodo ordinario.
 
 DE LOS CONSEJOS TECNICOS.
 
-###### Art. 32.
+###### Artículo 32.
 
 Los Consejos Técnicos de las Escuelas o Facultades se integrarán con un representante de los profesores y uno de los alumnos por cada uno de los grupos que comprendan la carrera o carreras en cada una de ellas, que serán elegidos en los términos que establezca el Reglamento respectivo. El Director de la escuela, presidirá el Consejo Técnico correspondiente y fungirá como secretario, relator y fedatario el Secretario del plantel, o quién realice esas funciones.
 
@@ -334,11 +334,11 @@ Los Consejos Técnicos de los Institutos tendrán las funciones que le señale e
 
 DE LOS DIRECTORES.
 
-###### Art. 34.
+###### Artículo 34.
 
 Los Directores de las Escuelas, Facultades e Institutos serán los responsables académica y administrativamente de las dependencias a su cargo.
 
-###### Art. 35.
+###### Artículo 35.
 
 El cargo de Director de Escuela, Facultad o Instituto, será por un período de dos años y podrá ser prorrogado una sola vez conforme a lo dispuesto en esta Ley.
 
@@ -346,7 +346,7 @@ Quien haya ocupado el cargo de Director en dos ocasiones consecutivas no podrá 
 
 DEL PATRIMONIO UNIVERSITARIO.
 
-###### Art. 36.
+###### Artículo 36.
 
 El patrimonio de la Universidad estará constituido por los bienes y valores que a continuación se enumeran:
 
@@ -360,19 +360,19 @@ IV.- Los derechos de participaciones por servicios que proporcionen sus dependen
 
 V.- Los subsidios anuales, ordinarios, extraordinarios y específicos que le otorguen los gobierno federal, estatal y los municipios; los intereses, dividendos, rentas y otros aprovechamientos derivados de sus bienes y valores patrimoniales.
 
-###### Art. 37.
+###### Artículo 37.
 
 Los bienes inmuebles que forman parte del patrimonio de la Universidad, tendrán el carácter de inalienables e imprescriptibles y sobre los mismos no podrá constituirse gravamen alguno.
 
 Cuando alguno de estos inmuebles deje de ser utilizado en los servicios indicados, el Consejo Universitario a propuesta del Rector, deberá declararlo así y solicitar su aprobación a la Legislatura Local y estas declaraciones protocolizadas se inscribirán en el Registro Público de la Propiedad. A partir de este número los inmuebles desafectados quedarán en la situación jurídica de bienes de propiedad privada de la Universidad, y sujetos a las disposiciones del Derecho Común.
 
-###### Art. 38.
+###### Artículo 38.
 
 Los ingresos de la Universidad y los bienes de su propiedad no estarán sujetos a impuestos y derechos de carácter estatal o municipal. Tampoco estarán gravados los actos y contratos en que la Universidad intervenga cuando los impuestos, estatales o municipales, conforme a la Ley aplicable debiesen correr a cargo de la Universidad.
 
 DEL PERSONAL DIRECTIVO
 
-###### Art. 39.
+###### Artículo 39.
 
 Para ocupar un cargo directivo dentro de la Universidad de Colima se requiere:
 
@@ -392,7 +392,7 @@ VII.- Comprobar poseer la escolaridad equivalente.
 
 DE LAS RELACIONES LABORALES.
 
-###### Art. 40.
+###### Artículo 40.
 
 Las relaciones laborales entre la Universidad y sus trabajadores se regirán conforme a lo establecido en el Artículo 3o. de la Constitución Política de los Estados Unidos Mexicanos, en su Fracción VIII del Título Sexto; por esta misma Ley y demás legislación en vigor.
 

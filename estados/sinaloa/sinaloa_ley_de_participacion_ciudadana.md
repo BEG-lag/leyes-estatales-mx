@@ -206,7 +206,7 @@ IV. La propuesta de pregunta o preguntas a consultar a la ciudadanía para que �
 
 V. La exposición de las razones por las cuales se considera que el acto o decisión correspondiente debe sujetarse a un plebiscito.
 
-###### ARTÍCULO17.
+###### Artículo 17.
 
 Las solicitudes de plebiscito que se presenten por los ciudadanos señalados en el artículo 14, fracción I y en los incisos b), c), d) y e), de la fracción II de la presente Ley, deberán contener:
 

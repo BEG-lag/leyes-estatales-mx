@@ -2995,7 +2995,7 @@ En las delegaciones cubrirán el 30% de la tarifa mínima aplicable para uso Hab
 
 Cuando existan propietarios o poseedores de predios o inmuebles para uso diferente al Habitacional, que se abastezcan del servicio de agua de fuente distinta a la proporcionada por el SIAPATAM, pero que hagan uso del servicio de alcantarillado, cubrirán el 30% de lo que resulte de multiplicar el volumen extraído reportado a la Comisión Nacional del Agua, por la tarifa correspondiente a servicio medido, de acuerdo a la clasificación establecida en este instrumento.
 
-###### Artículo106.
+###### Artículo 106.
 
 Los usuarios de los servicios que efectúen el pago correspondiente al año 2026 en una sola exhibición, se les concederán los siguientes descuentos:
 

@@ -2230,7 +2230,7 @@ Es objeto de este derecho el otorgamiento de la licencia de funcionamiento, perm
 
 *REFORMADO, PRIMER PÁRRAFO; G.O. 29 DE DICIEMBRE DE 2022*
 
-###### Artículo197.
+###### Artículo 197.
 
 Las y los propietarios de negociaciones comerciales, industriales, de prestación de servicios y, en general, de toda actividad económica, deberán empadronarse en la Tesorería Municipal y obtener la cédula respectiva y, en su caso, la licencia de funcionamiento que corresponda, ya sea que sus actividades las realicen en tiendas abiertas al público, en despachos, almacenes, bodegas, interior de casas o edificios o en cualquier otro lugar.
 

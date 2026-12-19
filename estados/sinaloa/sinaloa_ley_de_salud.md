@@ -2200,7 +2200,7 @@ Para los efectos del artículo anterior, se tomará en cuenta la distancia de ce
 
 #### CAPÍTULO I · DISPOSICIONES GENERALES
 
-###### Artículo186.
+###### Artículo 186.
 
 La regulación en el control sanitario de las materias a que se refiere el artículo 3 inciso B de esta ley, corresponde al Ejecutivo Estatal y a los gobiernos municipales, en el ámbito de sus respectivas competencias.
 

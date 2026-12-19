@@ -562,7 +562,7 @@ Al concluir el servicio el miembro deberá entregar al funcionario designado par
 
 #### CAPÍTULO DUODÉCIMO · DE LAS INSIGNIAS, DIVISAS, UNIFORME Y EQUIPO REGLAMENTARIO
 
-###### Artículo32.
+###### Artículo 32.
 
 Los miembros durante el servicio deberán portar insignias, divisas, uniforme, armas y demás equipo reglamentario correspondiente; salvo disposición en contrario.
 

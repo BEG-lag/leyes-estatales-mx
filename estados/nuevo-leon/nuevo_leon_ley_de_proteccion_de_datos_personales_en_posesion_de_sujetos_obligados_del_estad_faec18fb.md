@@ -1996,7 +1996,7 @@ Ante incumplimientos por parte de los partidos políticos, la Comisión, dará v
 
 En el caso de probables infracciones relacionadas con fideicomisos o fondos públicos, la Comisión, deberá dar vista al órgano interno de control del sujeto obligado relacionado con éstos, cuando sean servidores públicos, con el fin de que instrumenten los procedimientos administrativos a que haya lugar.
 
-###### Artículo175.
+###### Artículo 175.
 
 En aquellos casos en que el presunto infractor tenga la calidad de servidor público, la Comisión deberá remitir a la autoridad competente, junto con la denuncia correspondiente, un Expediente en que se contengan todos los elementos que sustenten la presunta responsabilidad administrativa.
 

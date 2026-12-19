@@ -16,7 +16,7 @@ audit_date: '2026-12-19'
 
 ### TÍTULO PRIMERO · DISPOSICIONES GENERALES
 
-###### Articulo1.
+###### Artículo 1.
 
 Las disposiciones de esta Ley son de orden público, interés social y de observancia general en todo el Estado de Tlaxcala.
 

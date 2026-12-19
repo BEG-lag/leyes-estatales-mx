@@ -896,7 +896,7 @@ Dichas comisiones podrán contar con la asesoría de expertos y usuarios de los 
 
 Los integrantes de las comisiones no recibirán pago, remuneración o emolumento alguno por su participación en las mismas.
 
-###### Artículo73.
+###### Artículo 73.
 
 El Consejo Estatal adoptará, con carácter obligatorio y en el ámbito de sus respectivas competencias, las determinaciones y acuerdos del Consejo Nacional, dentro de los plazos establecidos por éste.
 
@@ -1398,7 +1398,7 @@ Las relaciones laborales entre el Archivo General del Estado y sus trabajadores 
 
 El Archivo General del Estado contará con un órgano permanente de vigilancia, a cargo de un Comisario Público, que será designado y removido libremente por la persona titular de la Secretaría de la Honestidad y Función Pública, en términos de la legislación aplicable, quien deberá llevar a cabo las funciones de vigilancia y control interno.
 
-###### Artículo118.
+###### Artículo 118.
 
 El Comisario Público evaluará la eficiencia con que el Archivo General del Estado maneje y aplique los recursos públicos, conforme a las disposiciones aplicables, solicitará información y efectuará los actos que requiera para el adecuado cumplimiento de sus funciones, sin perjuicio de las facultades que le corresponden a la Secretaría de la Honestidad y Función Pública, debiendo rendir un informe a la Junta de Gobierno por cada sesión ordinaria. Además, podrá participar en las sesiones de la Junta de Gobierno, con derecho a voz, pero sin voto.
 

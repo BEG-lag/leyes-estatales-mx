@@ -3135,7 +3135,7 @@ Todas aquellas infracciones por violaciones a esta Ley, demás Leyes y Ordenamie
 
 #### CAPÍTULO SEGUNDO · DE LOS APROVECHAMIENTOS DE CAPITAL
 
-###### Artículo105.
+###### Artículo 105.
 
 Los ingresos por concepto de aprovechamientos de capital son los que el municipio percibe por:
 

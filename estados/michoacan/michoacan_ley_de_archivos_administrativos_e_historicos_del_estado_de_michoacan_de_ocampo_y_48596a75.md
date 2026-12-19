@@ -126,7 +126,7 @@ Los responsables de los Archivos de Concentración deberán conservar y custodia
 
 #### CAPÍTULO III · De los Archivos Históricos
 
-###### Artículo14.
+###### Artículo 14.
 
 Archivo Histórico es al que se transfiere desde el Archivo de Concentración, la documentación que deba conservarse permanentemente, y se encargará de la custodia, catalogación, clasificación, descripción, preservación o restauración; y difusión de los documentos históricos y de aquellos que reúnan las características previstas en la fracción X del artículo 2º de ésta Ley.
 

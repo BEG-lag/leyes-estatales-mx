@@ -14,11 +14,11 @@ audit_date: '2026-12-19'
 
 # Decreto 17114, Regularización de Predios Rústicos del Estado de Jalisco
 
-###### Art. 1º.
+###### Artículo 1º.
 
 El presente Decreto es de orden público y de interés social y tiene por objeto establecer los lineamientos a que temporalmente deberá sujetarse la regularización de predios rústicos de la pequeña propiedad en el Estado, que se encuentren en posesión de personas físicas que se ostenten como propietarios y que tengan calidad de poseedores a título de dueños en forma pacífica, continua y pública.
 
-###### Art. 2º.
+###### Artículo 2º.
 
 Para los efectos de este Decreto se entiende por:
 
@@ -30,15 +30,15 @@ a) Aquellos que se encuentran definidos como tales en la Ley de Catastro Municip
 
 b) Todas aquellas extensiones que tengan vocación agrícola, pecuaria o forestal; así como los predios comprendidos en las áreas de reservas de un centro de población, donde no se hayan realizado las obras de urbanización.
 
-###### Art. 3º.
+###### Artículo 3º.
 
 Quien posea predio rústico cuya extensión superficial no sea mayor a la señalada en el artículo 27 de la Constitución General de la República, que no tenga título de propiedad o lo tenga sin llenar los requisitos para su inscripción en el Registro Público de la Propiedad, aun cuando exista registro en favor de persona alguna, y que demuestre su posesión en los términos del presente Decreto, podrá obtener la legal propiedad de los mismos y quedar debidamente registrados.
 
-###### Art. 4º.
+###### Artículo 4º.
 
 Quienes se encuentren en el supuesto señalado en el artículo anterior podrán acudir ante el Comité por conducto de sus Subcomités Regionales, a demostrar que cumplen con las condiciones exigidas por este Decreto, para obtener la declaración de que el poseedor se convierte en propietario del predio en virtud de la usucapión y se inscriba en el Registro Público de la Propiedad.
 
-###### Art. 5º.
+###### Artículo 5º.
 
 El Comité se integrará de la siguiente forma:
 
@@ -66,7 +66,7 @@ Previo acuerdo del Comité, podrá invitarse como dependencias coadyuvantes con 
 
 El cargo de integrante del Comité será honorífico y por lo tanto no remunerado.
 
-###### Art. 6º.
+###### Artículo 6º.
 
 En el Estado funcionarán doce subcomités regionales, conforme a la integración de las regiones siguientes, siendo el municipio sede, el que aparece al final de cada una:
 
@@ -96,13 +96,13 @@ XII. Costa Sur: Casimiro Castillo, Cihuatlán, Cuautitlán de García Barragán,
 
 Los Subcomités Regionales serán organismos auxiliares del Comité y se integrarán con una estructura semejante a la de éste.
 
-###### Art. 7º.
+###### Artículo 7º.
 
 Los Subcomités Regionales deberán asesorar a quienes se encuentren en los supuestos previstos en el artículo 3º, de este Decreto, para que sean beneficiarios de la misma; recibir las solicitudes de regularización y evaluarlas; requerir la documentación necesaria para integrar los expedientes correspondientes, y elaborar un dictamen resolutivo y en caso de determinar que está debidamente comprobada la posesión, declarará que el poseedor se ha convertido en propietario en virtud de la usucapión, y tal declaración será inscrita en el Registro Público de la Propiedad, sirviendo ésta como título de propiedad.
 
 Los ayuntamientos deberán colaborar con el Comité a que se refiere este Decreto, a fin de coadyuvar en la regularización de la tenencia de los predios en su jurisdicción.
 
-###### Art. 8º.
+###### Artículo 8º.
 
 Las solicitudes de regularización deberán presentarse al Subcomité Regional que corresponda, de acuerdo a la ubicación del predio.
 
@@ -124,11 +124,11 @@ d) Certificado o constancia expedida por la autoridad competente, que acredite q
 
 Una vez integrado el expediente, el Subcomité Regional respectivo procederá a estudiarlo y mandará publicar por tres días en los estrados del ayuntamiento correspondiente al municipio en el que se localice el predio rústico y en el de la sede de la Región, a manera de edicto, el nombre del promovente o promoventes, así como la ubicación y características del predio.
 
-###### Art. 9º.
+###### Artículo 9º.
 
 Una vez efectuado lo que establece el artículo anterior, los Subcomités Regionales correspondientes cuidarán que el trámite sea expedito; sin embargo, deberán asegurarse por todos los medios a su alcance, sobre el valor probatorio de las afirmaciones vertidas y los documentos presentados por el promovente.
 
-###### Art. 10.
+###### Artículo 10.
 
 El Subcomité Regional que conozca de las promociones hechas en los términos del presente Decreto, una vez concluidos todos los trámites que se establecen, elaborará dentro de los 20 días siguientes el proyecto de dictamen resolutivo fundado y motivado, y en caso de que éste declare que se ha comprobado la posesión, lo remitirá junto con el expediente al Comité dentro de los diez días siguientes, para que resuelva en definitiva.
 
@@ -140,13 +140,13 @@ El presidente y Secretario Ejecutivo sólo podrán acudir con voz informativa an
 
 Una vez inscrita en el Registro Público de la Propiedad la resolución definitiva, ésta deberá remitirse en copia certificada para su inscripción en las oficinas del Catastro Municipal que corresponda.
 
-###### Art. 11.
+###### Artículo 11.
 
 Si en el curso del procedimiento y hasta antes de la inscripción en el registro Público de la Propiedad, se presentase alguna persona para alegar por escrito mejor derecho sobre el predio objeto de la promoción, se suspenderá de plano todo trámite, quedando a salvo los derechos de los interesados para que acudan en la vía y términos señalados por la legislación Civil del Estado.
 
 Asimismo, una vez inscrito en el Registro Público de la Propiedad, quien crea poder demostrar que tiene algún derecho sobre el predio, podrá acudir ante el juez competente a demandar lo que a su derecho convenga, dentro de los 4 años siguientes a dicha inscripción.
 
-###### Art. 12.
+###### Artículo 12.
 
 El procedimiento para la regularización de predios rústicos, no causará impuesto o derecho alguno de carácter estatal, ni será necesaria la protocolización notarial de la declaratoria dictada en los términos del presente Decreto.
 

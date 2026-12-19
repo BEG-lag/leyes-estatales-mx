@@ -14,13 +14,13 @@ audit_date: '2026-12-19'
 
 # Ley Constitutiva del Premio al Merito a la Enfermeria Campechana
 
-###### Art. 1.
+###### Artículo 1.
 
 El Premio al Mérito a la Enfermería Campechana es la más alta distinción que el H. Congreso del Estado de Campeche otorgará, para significar su reconocimiento, a los profesionales de la Enfermería que en la Entidad se distingan en el desempeño de esa profesión.
 
 *Nota: Se reformó mediante decreto 208 de la LXV Legislatura, publicado en el P.O. del Estado No. 2627 Segunda Sección de fecha 7 de abril de 2026.*
 
-###### Art. 2.
+###### Artículo 2.
 
 El premio se concederá en tres categorías y será entregado en sesión solemne, en la fecha que determine el H. Congreso del Estado. Las categorías premiarán los méritos en las siguientes áreas:
 
@@ -34,7 +34,7 @@ III. Comunitaria en Primer Nivel de Atención.
 
 *Nota: Se reformó mediante decreto 208 de la LXV Legislatura, publicado en el P.O. del Estado No.2627 Segunda Sección de fecha 7 de abril de 2026.*
 
-###### Art. 3.
+###### Artículo 3.
 
 El premio consistirá en una medalla, elaborada en un metal precioso, en cuyo anverso, en la parte central, ostentará el Escudo del Estado de Campeche circundado por la siguientes leyendas “H. Congreso del Estado de Campeche”, en la parte superior, y “Al Mérito a la Enfermería Campechana”, en la parte inferior; y en el reverso, en la parte central, el símbolo de la Enfermería, circundado por las siguientes leyendas “Día Internacional de la Enfermería”, en la parte superior, y “12 de Mayo de (año a que corresponda la entrega)”, en la parte inferior, como se aprecia en las figuras siguientes:
 
@@ -42,7 +42,7 @@ Además de las medallas, se podrán entregar hasta tres reconocimientos honoríf
 
 *Nota: Se reformó mediante decreto 208 de la LXV Legislatura, publicado en el P.O. del Estado No.2627 Segunda Sección de fecha 7 de abril de 2026.*
 
-###### Art. 4.
+###### Artículo 4.
 
 La selección de las personas merecedoras de los premios estará a cargo de un Comité de Evaluación integrado por:
 
@@ -60,7 +60,7 @@ VI. La o el presidente, o en su caso la persona que designe, del Colegio de Enfe
 
 *Nota: Se reformó mediante decreto 208 de la LXV Legislatura, publicado en el P.O. del Estado No. 2627 Segunda Sección de fecha 7 de abril de 2026.*
 
-###### Art. 5.
+###### Artículo 5.
 
 La o el presidente del Comité invitará a un representante estatal de enfermería de:
 
@@ -78,13 +78,13 @@ VI. Las demás autoridades, instituciones públicas o privadas que determine el 
 
 *Nota: Se reformó mediante decreto 208 de la LXV Legislatura, publicado en el P.O. del Estado No.2627 Segunda Sección de fecha 7 de abril de 2026.*
 
-###### Art. 6.
+###### Artículo 6.
 
 El Comité de Evaluación será presidido por la o el presidente de la Comisión de Salud y como secretaria o secretario técnico del mismo actuará la secretaria o secretario de la misma Comisión; los demás miembros del Comité fungirán como vocales.
 
 *Nota: Se reformó mediante decreto 208 de la LXV Legislatura, publicado en el P.O. del Estado No.2627 Segunda Sección de fecha 7 de abril de 2026.*
 
-###### Art. 7.
+###### Artículo 7.
 
 Para la validez de las sesiones del Comité se requerirá de la presencia de la mitad más uno de sus integrantes. Las decisiones del Comité se adoptarán por mayoría de votos de los miembros presentes en la respectiva sesión.
 
@@ -102,7 +102,7 @@ V. Máximo nivel académico.
 
 *Nota: Se reformó mediante decreto 208 de la LXV Legislatura, publicado en el P.O. del Estado No.2627 Segunda Sección de fecha 7 de abril de 2026.*
 
-###### Art. 8.
+###### Artículo 8.
 
 El Comité de evaluación, a moción de su presidenta o presidenta, se reunirá en la primera semana del mes de marzo de cada año y tendrán las siguientes facultades:
 
@@ -120,11 +120,11 @@ El Comité sesionará las veces que sean necesarias para hacer el análisis de l
 
 *Nota: Se reformó mediante decreto 208 de la LXV Legislatura, publicado en el P.O. del Estado No.2627 Segunda Sección de fecha 7 de abril de 2026.*
 
-###### Art. 9.
+###### Artículo 9.
 
 Las propuestas de candidatos al premio deberán presentarse ante el Comité de Evaluación dentro del plazo que al efecto señale la convocatoria que al efecto expida el Comité.
 
-###### Art. 10.
+###### Artículo 10.
 
 En la convocatoria se señalarán los requisitos necesarios e indispensables que deberán satisfacer las y los candidatos, entre los cuales se encuentran los siguientes:
 
@@ -170,7 +170,7 @@ c) Cursos, diplomas de actualización y máximo nivel académico.
 
 *Nota: Se reformó el párrafo primero, las fracciones II, III, IV y V y se adicionó la fracción VI mediante decreto 208 de la LXV Legislatura, publicado en el P.O. del Estado No.2627 Segunda Sección de fecha 7 de abril de 2026.*
 
-###### Art. 11.
+###### Artículo 11.
 
 Las propuestas de candidatos deberán provenir de la directiva de una agrupación de profesionales de la Enfermería, de la representación legal de una institución pública de salud, o de un grupo de no menos de veinticinco enfermeros y/o enfermeras en activo. A toda propuesta deberá acompañarse el curriculum vitae del candidato, con la documentación que lo avale debidamente certificada por notario público o por la institución en la que preste sus servicios, según corresponda. En el escrito de propuesta deberán expresarse los motivos por los que los proponentes consideren que el candidato es merecedor del premio.
 
@@ -178,7 +178,7 @@ Las propuestas deberán señalar cual es la categoría en la que se inscribirá 
 
 *Nota: Se adicionó un segundo párrafo mediante decreto No. 227 de la LXI Legislatura, publicado en el P.O. del gobierno del Estado No. 4257 de fecha 16 de abril de 2009.*
 
-###### Art. 12.
+###### Artículo 12.
 
 Los criterios que para evaluar las candidaturas deberá tener en consideración como mínimo el Comité serán los siguientes:
 

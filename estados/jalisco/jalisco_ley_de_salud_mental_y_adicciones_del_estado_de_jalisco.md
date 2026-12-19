@@ -228,7 +228,7 @@ VI. Recibir servicios de calidad, con acompañamiento psicológico y tanatológi
 
 VII. Los derechos establecidos en la Ley General, los tratados y convenciones internacionales vinculantes, de los que México forma parte y demás normativa aplicable.
 
-###### Artículo16.
+###### Artículo 16.
 
 Las personas usuarias de los servicios observarán lo siguiente:
 

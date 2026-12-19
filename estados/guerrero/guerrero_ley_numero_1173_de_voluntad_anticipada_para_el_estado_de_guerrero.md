@@ -94,7 +94,7 @@ En el Manifiesto de Voluntad Anticipada, se podrá establecer la disposición de
 
 No podrá bajo ninguna circunstancia, establecerse o hacer valer disposiciones testamentarias, legatarias o donatarias de bienes, derechos u obligaciones diversas a la Voluntad Anticipada.
 
-###### Artículo7.
+###### Artículo 7.
 
 El Notario Público ante quien se formalice el Manifiesto de Voluntad Anticipada, deberá notificar a la Secretaría de Salud en el Estado y a la institución de salud ante quien deberán realizarse los procedimientos para el cumplimiento de la voluntad anticipada, en caso de que el enfermo en estado terminal se encuentre interno; para los efectos legales a que haya lugar.
 

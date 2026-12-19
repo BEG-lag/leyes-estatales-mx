@@ -824,7 +824,7 @@ La Secretaría será la beneficiaria de todas las garantías que se otorguen a f
 
 El Gobierno del Estado no otorgará garantías ni efectuará depósitos para el cumplimiento de sus obligaciones de pago con cargo al presupuesto de Egresos.
 
-###### Art. 80 bis.
+###### Artículo 80 bis.
 
 Los Organismos Públicos Descentralizados y Fideicomisos que reciban subsidio Estatal a través del Presupuesto de Egresos, cuyos recursos transferidos al 31 de diciembre, que no se encuentren comprometidos en los términos de la LGCG y demás normatividad aplicable deberán ser reintegrados a la Secretaría, a más tardar al 15 de enero del ejercicio inmediato siguiente.
 

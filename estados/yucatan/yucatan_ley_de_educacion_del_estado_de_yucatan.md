@@ -2786,7 +2786,7 @@ IV. Revocación de la autorización o retiro del reconocimiento de validez ofici
 
 *Fracción adicionada D.O. 05-08-2024*
 
-###### Artículo152.
+###### Artículo 152.
 
 Determinación de las sanciones
 

@@ -156,7 +156,7 @@ IV. Reglamento: al reglamento de la Ley para Prevenir y Sancionar la Tortura y o
 
 #### CAPÍTULO II · DE LOS SUJETOS RESPONSABLES
 
-###### ARTÍCULO5o.
+###### Artículo 5o.
 
 Los órganos relacionados con la procuración de justicia, seguridad pública, custodia y tratamiento de adultos o adolescentes sometidos a detención, arresto o prisión llevarán a cabo programas permanentes y establecerán procedimientos para:
 
@@ -292,11 +292,11 @@ En caso que el imputado manifestara a los agentes dela policía del Sistema Esta
 
 El servidor público que en el ejercicio de sus funciones conozca de un hecho de tortura, estará obligado a denunciarlo de inmediato; si no lo hiciere, se impondrán de 3 meses a 3 años de prisión, y multa de 15 a 60 días de salario mínimo, y la inhabilitación por un término no menor de 6 ni mayor de 12 meses para el desempeño de cualquier cargo, empleo o comisión pública, sin perjuicio de lo que establezcan otras leyes.
 
-###### ARTÍCULO16.
+###### Artículo 16.
 
 Los servidores públicos que participen en la custodia y tratamiento de toda persona sometida a investigación, retención, arresto, detención o prisión preventiva, deberán asegurar la plena protección de su salud e integridad física y psicológica y en particular, tomarán las medidas inmediatas para proporcionarle atención médica cuando sea necesario.
 
-###### ARTÍCULO17.
+###### Artículo 17.
 
 Toda persona tiene derecho a la libertad y a la seguridad personal, incluido el derecho a no ser sometido a detención o prisión arbitrarias, o contra prácticas de tortura y otras formas de maltrato.
 
@@ -330,7 +330,7 @@ Para fijar los montos correspondientes a la indemnización, el juez tomará en c
 
 En los términos de la fracción V del artículo 48 del Código Penal, el gobierno estatal y los ayuntamientos estarán obligados subsidiariamente a la reparación del daño.
 
-###### ARTÍCULO19.
+###### Artículo 19.
 
 En todo lo no previsto por esta Ley, serán aplicables las disposiciones previstas en el Código Penal vigente en el Estado.
 

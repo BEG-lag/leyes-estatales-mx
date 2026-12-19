@@ -984,7 +984,7 @@ Análisis de Impacto Regulatorio
 
 3\. Las Autoridades de Mejora Regulatoria expedirán el Manual del Análisis de Impacto Regulatorio respetando la normatividad aplicable.
 
-###### Artículo62.
+###### Artículo 62.
 
 Generación de Regulaciones, principios y propósitos
 
@@ -1008,7 +1008,7 @@ VIII. Que impulsen la atención de situaciones de riesgo mediante herramientas p
 
 2\. Las Propuestas Regulatorias indicarán necesariamente la o las Regulaciones que pretenden abrogar, derogar o modificar. Lo anterior deberá quedar asentado en el Análisis de Impacto Regulatorio.
 
-###### Artículo63.
+###### Artículo 63.
 
 Aplicación del Análisis de Impacto Regulatorio
 
@@ -1018,7 +1018,7 @@ I. Propuestas Regulatorias, a través del Análisis de impacto Regulatorio ex an
 
 II. Regulaciones existentes, a través del Análisis de Impacto Regulatorio ex post, conforme a las mejores prácticas existentes.
 
-###### Artículo64.
+###### Artículo 64.
 
 Elementos del Análisis de Impacto Regulatorio
 
@@ -1044,7 +1044,7 @@ Término para presentar Propuestas Regulatorias y el Análisis de Impacto Regula
 
 1\. Cuando los Sujetos Obligados elaboren Propuestas Regulatorias, las presentarán a la Autoridad de Mejora Regulatoria que corresponda, junto con un Análisis de Impacto Regulatorio que contenga los elementos indicados en el artículo inmediato anterior, en el Reglamento y en el Manual respectivo, cuando menos treinta días antes de la fecha en que pretendan someterse a la consideración del titular del Ejecutivo Estatal o al o la Presidenta Municipal o publicarse en el Periódico Oficial “El Estado de Colima”.
 
-###### Artículo66.
+###### Artículo 66.
 
 Ampliaciones y correcciones
 
@@ -1052,7 +1052,7 @@ Ampliaciones y correcciones
 
 2\. Cuando a criterio de la Autoridad de Mejora Regulatoria el Análisis de Impacto Regulatorio siga sin ser satisfactorio y la Propuesta Regulatoria de que se trate pudiera tener un amplio impacto en la economía o un efecto sustancial sobre un sector específico, podrá solicitar al Sujeto Obligado que, con cargo a su presupuesto, contrate a un experto, quien deberá ser aprobado por la Autoridad de Mejora Regulatoria correspondiente. El experto deberá revisar el Análisis de Impacto Regulatorio y entregar comentarios a la Autoridad de Mejora Regulatoria y al propio Sujeto Obligado dentro de los cuarenta días hábiles siguientes a su contratación.
 
-###### Artículo67.
+###### Artículo 67.
 
 Publicidad
 
@@ -1064,7 +1064,7 @@ Publicidad
 
 4\. La responsabilidad de considerar que la publicación pudiera comprometer los efectos que se pretendan lograr con la Regulación, recae exclusivamente en el Sujeto Obligado que solicite dicho tratamiento, y su justificación será pública a partir del momento en que la Regulación se publique en el Periódico Oficial “El Estado de Colima”.
 
-###### Artículo68.
+###### Artículo 68.
 
 Consulta Pública
 
@@ -1102,7 +1102,7 @@ Dictamen final
 
 4\. El Reglamento dispondrá lo relativo a los elementos de conformación del dictamen del Análisis de Impacto Regulatorio.
 
-###### Artículo72.
+###### Artículo 72.
 
 Autorización del Análisis de Impacto Regulatorio por emergencia
 
@@ -1160,7 +1160,7 @@ Recomendaciones y Consulta Pública del Análisis de Impacto Regulatorio ex post
 
 3\. El Consejo Estatal emitirá los lineamientos sobre la implementación del Análisis de Impacto Regulatorio ex post.
 
-###### Artículo78.
+###### Artículo 78.
 
 Lineamientos para la publicación de Regulaciones
 
@@ -1168,7 +1168,7 @@ Lineamientos para la publicación de Regulaciones
 
 2\. La versión de las Regulaciones que publiquen los Sujetos Obligados deberá coincidir íntegramente con la contenida en el dictamen final.
 
-###### Artículo79.
+###### Artículo 79.
 
 Revisión de las Regulaciones
 
@@ -1178,7 +1178,7 @@ Revisión de las Regulaciones
 
 3\. Elprocesoderevisiónalquehace referenciaesteartículoserealizará conforme a lasdisposicionesquealefectoemita laAutoridaddeMejora Regulatoria correspondiente.
 
-###### Artículo80.
+###### Artículo 80.
 
 Simplificación normativa
 

@@ -334,7 +334,7 @@ Los convenios y acuerdos de coordinación, así como sus modificaciones, deberá
 
 #### CAPÍTULO III · DE LA CONCURRENCIA
 
-###### Artículo12.
+###### Artículo 12.
 
 Corresponde a los Municipios en el ámbito de su competencia y de conformidad con esta Ley y lo que establezcan las leyes federales en la materia, las siguientes atribuciones:
 

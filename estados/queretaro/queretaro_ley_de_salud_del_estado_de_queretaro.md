@@ -1528,7 +1528,7 @@ La Secretaría emitirá los lineamientos a que quedará sujeto el control sanita
 
 Los establecimientos y vehículos sujetos al control sanitario establecido en la presente Ley, estarán obligados a presentar aviso de funcionamiento ante la Secretaria, dentro de los quince días hábiles siguientes al inicio de sus actividades.
 
-###### Artículo138.
+###### Artículo 138.
 
 Todo cambio de propietario de un establecimiento, de razón o denominación social autorizado por la Secretaría, deberá ser comunicado por éste en un plazo no mayor de treinta días a partir de la fecha en que se hubiere realizado, sujetándose al trámite correspondiente a las disposiciones reglamentarias aplicables.
 

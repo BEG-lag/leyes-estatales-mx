@@ -1982,7 +1982,7 @@ Las emisiones de contaminantes tales como: gases, partículas sólidas y líquid
 
 Sin perjuicio de las autorizaciones expedidas por otras autoridades competentes, las fuentes fijas de competencia estatal que emitan o puedan emitir gases, partículas contaminantes sólidas o líquidas a la atmósfera, requerirán Licencia Ambiental de Funcionamiento expedida por la Secretaría.
 
-###### Artículo135.
+###### Artículo 135.
 
 Para obtener la Licencia Ambiental de Funcionamiento a que se refiere el artículo anterior, los responsables de las fuentes fijas deberán presentar a la Secretaría solicitud por escrito acompañada por la información y documentación que señalen las disposiciones de observancia general que deriven de la presente Ley.
 

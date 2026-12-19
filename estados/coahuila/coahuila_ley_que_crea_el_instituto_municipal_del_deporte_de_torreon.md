@@ -16,7 +16,7 @@ audit_date: '2026-12-19'
 
 #### CAPITULO I · DISPOSICIONES GENERALES
 
-###### Articulo1.
+###### Artículo 1.
 
 Las disposiciones de esta Ley son de orden público, y de Interés social, y regulan los objetivos, las atribuciones, la administración y el funcionamiento del Instituto Municipal del Deporte de Torreón.
 
@@ -94,7 +94,7 @@ XIII. Las demás que le confiera la legislación Municipal, Estatal o Federal.
 
 #### CAPITULO IV · ADMINISTRACIÓN Y CONTROL
 
-###### Articulo7.
+###### Artículo 7.
 
 El Instituto contara con los siguientes órganos:
 
@@ -266,7 +266,7 @@ IV. Los ingresos que obtenga por concepto de derecho y productos.
 
 #### CAPITULO IX · DE LAS RELACIONES LABORALES
 
-###### Articulo18.
+###### Artículo 18.
 
 Las relaciones laborales de los trabajadores y el Instituto se conducirán en los términos del Estatuto para los Trabajadores del Gobierno del Estado de Coahuila.
 

@@ -1738,7 +1738,7 @@ La recaudación que el Municipio obtenga por la enajenación de sus bienes muebl
 
 MERCADO
 
-###### Artículo74.
+###### Artículo 74.
 
 Los ingresos por este concepto o a explotación de bienes señalados, se regula de acuerdo al Código Financiero.
 

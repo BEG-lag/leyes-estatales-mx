@@ -152,7 +152,7 @@ III. La formulación del estudio técnico con el que se sustentará la propuesta
 
 IV. El diseño, operación y actualización de la bitácora ambiental, en la que se registrará el progreso y desarrollo de las etapas que conforman el procedimiento de ordenamiento ecológico regional.
 
-###### ARTÍCULO13.
+###### Artículo 13.
 
 1\. Los convenios de coordinación serán celebrados por el Poder Ejecutivo del Estado, a través de la Secretaría, con las instancias de las Administraciones Públicas Federal, Estatal y Municipales, interesadas en el proceso de ordenamiento ecológico materia del presente Reglamento.
 

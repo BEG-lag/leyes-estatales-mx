@@ -14,19 +14,19 @@ audit_date: '2026-12-19'
 
 # Ley Numero 59, Organica de Division Territorial del Estado
 
-###### Art. 1º.
+###### Artículo 1º.
 
 Los núcleos de población del Estado se dividen en Ciudades, Pueblos y Cuadrillas. Son Ciudades las Cabeceras de Distrito y las demás poblaciones a las cuales la Legislatura Local dé tal categoría. Son Pueblos, las Cabeceras Municipales y núcleos de población que por el número de habitantes merezca esta designación y Cuadrillas y Rancherías todos los demás núcleos que no tengan las categorías anteriores.
 
 Para que un núcleo de población pueda declararse Ciudad debe constar como mínimo de 5,000 habitantes; para ser declarado Pueblo se necesita una población de 500 a 4, 999 habitantes; para ser Cuadrilla de 100 a 499 habitantes y para ser Ranchería de 50 a 99 habitantes.
 
-###### Art. 2º.
+###### Artículo 2º.
 
 Para la administración interior del Estado su Territorio se divide en Distritos, Municipios, Comisarías y Subcomisarías Municipales.
 
 *REFORMADO, P.O. NUMERO 1, DE FECHA 6 DE ENERO DE 1954*
 
-###### Art. 3o.
+###### Artículo 3o.
 
 El Territorio del Estado se divide en los siguientes Distritos:
 
@@ -62,7 +62,7 @@ El Territorio del Estado se divide en los siguientes Distritos:
 
 16.- Zaragoza.
 
-###### Art. 4º.
+###### Artículo 4º.
 
 El Distrito de Abasolo comprende las Municipalidades de Ometepec, lgualapa, TlacoachistlahuaVala, Xochistlahuaca y Cuajinicuilapa.
 
@@ -102,7 +102,7 @@ Las Cuadrillas de Montecillos, Cerro del Judío, Comaltepec, El Terrero, Barajil
 
 Las Rancherías de Tierra Colorada, Punta Maldonado, El Quizá, Santiago, Bejarano, El Chorro, Mata de Plátano, Las Palmitas, El Tamale y Los Vijías.
 
-###### Art. 5º.
+###### Artículo 5º.
 
 El Distrito de Alarcón se forma de las Municipalidades de Taxco, Pilcaya y Tetipac.
 
@@ -124,7 +124,7 @@ Las Cuadrillas de Coapango, Pezuapa, Pueblo Nuevo, San Andrés, Santiago, Ahualu
 
 *REFORMADO PRIMER PARRAFO, P.O. NUMERO 1, DE FECHA 6 DE ENERO DE 1954*
 
-###### Art. 6º.
+###### Artículo 6º.
 
 El Distrito de Aldama, se forma de las Municipalidades de Teloloapan, Cuetzala del Progreso, Apaxtla, Ixcateopan, Gral. Canuto A. Néri y Pedro Ascencio Alquisiras.
 
@@ -168,7 +168,7 @@ Las Cuadrillas de la Cañada de Tepozonal, Rancho Nuevo, Cerro Grande, Ixtlahuac
 
 Las Rancherías de los Cuatles, La Merced, Puerto Hondo, Tecamachalco, Tecolotlipla, Tepatulco, Yahualtengo, Zacahuixtepec, Capulines, Tejocotes, Xochipixca, Ayahualco, Tepancalco, Salitre Grande, Salitre Chiquito, Los Llanos, Cuajinicuila, Huixpa, Atotongo, El Puente, Puerto de la Marcela, Huerta Vieja, Pericones, Atotonilco, Teacalco, Nopala, El Momuxtle, Ahuehuetilla, La Gavia, Tlapatlalo, El Yoyote y La Camila.
 
-###### Art. 7o.
+###### Artículo 7o.
 
 El Distrito de Altamirano se forma de las Municipalidades de San Luis Acatlán, Cuautepec, Copala y Azoyú.
 
@@ -196,7 +196,7 @@ Las Cuadrillas de Tepantitlán, Marquelia, Tecoanapa (La Barra), Maxmadi, Zapoti
 
 Las Rancherías de La Garrapata, El Paso Real de Tepantitlan, Tenoxtitlán, El Paso de la Corriente, El Tecatle, El Capulín, La Cuchilla, El Aguacate, El Arenal, El Ciruelo Amarillo, El Torontón, El Naranjo, Agua Zarca, El Guayabo, El Limón, La Bocana, El Portuguez, El Tamarindo, Terrero Mocho y Tehuaxtita.
 
-###### Art. 8o.
+###### Artículo 8o.
 
 El Distrito de Alvarez se forma de las Municipalidades de Chilapa, Atlixtac, Ahuacuotzingo, Zitlala y Atenango del Río.
 
@@ -226,7 +226,7 @@ V. La Municipalidad de Copalillo comprende su Cabecera el pueblo del mismo nombr
 
 Las Cuadrillas de San Miguel Mezquitepec y El Cascalote.
 
-###### Art. 9o.
+###### Artículo 9o.
 
 El Distrito de Allende se forma de las Municipalidades de Ayutla de los Libres, Florencio Villareal y Tecoanapa.
 
@@ -248,7 +248,7 @@ Las Cuadrillas de Mecatepec, Barrio Nuevo, El Guayabo, Tehitzingo, Rancho Nuevo,
 
 Las Rancherías de Los Ramos, Tepintepec, Rancho Viejo, Las Palmas, Cocozuntla, San Antonio, El Frijolar y El Tejolote.
 
-###### Art. 10.
+###### Artículo 10.
 
 El Distrito de Bravos se forma de las Municipalidades de Chilpancingo de los Bravo, Zumpango del Río, Tlacotepec y Leonardo Bravo.
 
@@ -284,7 +284,7 @@ Las Rancherías de Los Morros, Carrizal de Bravo, Politepec y La Lima.
 
 *ADICIONADO [N. DE E. REFORMADO], P.O. NUMERO 1, DE FECHA 6 DE ENERO DE 1954*
 
-###### Art. 10 Bis.
+###### Artículo 10 Bis.
 
 El Distrito de Cuauhtémoc se forma de las Municipalidades de Arcelia, Ajuchitlán,Tlapehuala y San Miguel Totolopan.
 
@@ -314,7 +314,7 @@ Las Cuadrillas de Barranca de Iguala, El Barro, Cerro Alto, La Comunidad, Cuajin
 
 Las Rancherías de Las Arrastras, Ayotla, Los Bancos, Barranca de Velazquéz, La Carolina, El Carrizal, Cuacoyula, El Cuajilote, Choloaya, Gallegos, Gama, La Gavia, Los Guajes, Las Juntas de los Guayabos, Hacienda Vieja, Ixtlahuaca, Jimotla, La Laguna Seca, El Limón, Los Llanos Números Uno, Las Juntas Mazapa, Mina Grande, La Núnuca, Palos Altos, Petlacala, El Pinzón, Plan Quemado, El Querengue, Rancho Viejo, Rincón Grande, San Bartolo, (Minera), San Francisco, San Matías, San Gregorio, San Miguelito, San Rafael (Hacienda), Santa Catarina, Santa María, Santo Tomás, El Tepehuaje, Tepozonalco, Tierra Blanca, La Tinaja, La Tuna, El Varal, Las Tunas, Yolotla, Aguatitlá, San Pedro Petlacala, El Barroso, Los Copales, Las Guacamayas, Juanjuaré, Salto de Tehuehuetla, Yesqueros de Tehuehuetla, El Zapote, Balsa de Santana, La Bolsa, San Mateo, Barranca de los Anonos, Barranca del Salto, Los Cajones, El Capire, Los Ciruelos, El Coyol, Los Cuahulotes, Omita de Santa Catarina, Llano Grande, Las Parotas, El Pliteco, Plan de la Cucha, San Patricio Tepoa, Cerro del Clarín, Ayuquilla, La Cruz Quemada, La Laguna, Espantarruines, Los Guayabos, Lagunilla, El Limón Segundo, Los Llanos Segundos, El Mameyito, El Plan de los Plátanos de Tehuehuetla, El Reparo, Las Rosas, La Cofradía, Tres Barrancas y Las Pilas.
 
-###### Art. 11.
+###### Artículo 11.
 
 El Distrito de Galeana se forma de las Municipalidades de Tecpan de Galeana, Atoyac de Alvarez y Benito Juárez.
 
@@ -336,7 +336,7 @@ III.- La Municipalidad de Benito Juárez comprende su Cabecera el pueblo de San 
 
 Las Cuadrillas de El Arenal Primero, El Arenal Segundo, El Arenal Tercero, Cabañas, El Tomatal, Las Tunas y Colonia Juan R. Escudero (Centro de población agrícola).
 
-###### Art. 12.
+###### Artículo 12.
 
 El Distrito de Guerrero se forma de las Municipalidades de Tixtla de Guerrero, Martir de Cuilapan, Mochitlán y Quechultenango.
 
@@ -362,7 +362,7 @@ IV.- La Municipalidad de Quechultenango comprende su Cabecera el pueblo de Quech
 
 Las Cuadrillas de Coxcamila, Santa Fe, Oxtocapa, Achigca, Tonalapa, Tuxtlahuaca, Zoyapexco, Tlanicuilulco, Los Naranjitos, El Aguacate, El Naranjo, Tolixtlahuaca, Nacaztlán, Pueblos Viejo, El Coacoyul, Santa Cruz, Astatepec, Jalapa, Mezcaltepec, Huehuecoyotal y Aguacatepec.
 
-###### Art. 13.
+###### Artículo 13.
 
 El Distrito de Hidalgo comprende las Municipalidades de Iguala, Tepecoacuilco, Huitzuco, Cocula, Buenavista de Cuéllar y Atenango del Río.
 
@@ -408,7 +408,7 @@ Las Cuadrillas de Apanguito, Tuzantlán, Cuahuilotla, Tepetlapa, Tequicuilco, Cu
 
 *REFORMADO PRIMER PARRAFO, P.O. NUMERO 1, DE FECHA 6 DE ENERO DE 1954*
 
-###### Art. 14.
+###### Artículo 14.
 
 El Distrito de Mina se compone de las Municipalidades de Coyuca de Catalán, Tlalchapa, Cutzamala de Pinzón, Pungarabato y Zirándaro.
 
@@ -448,7 +448,7 @@ Las Cuadrillas de San Agustín, El Coco, Cuambio, La Calera, Huitzicátaro, El R
 
 Las Rancherías de Tondoche, El Guayacán, Las Golondrinas, Santa Rosalía, La Angostura, los Hornos, Los Medios, La Unión, Platanar, El Chivo, La Estancia, El Cirián, La Shacua, Shanguitaro, El Tragadero, Sipiate, Cútaro, El Naranjo, Colonia Emiliano Zapata (Antes La Pareja), La Poza, Potrerillos, La Papaya, El Nanche, La Piñuela, El Molino, Los Charcos, la Palma Sola, El Potrero de los Indios, La Ciénega, El Ranchito, La Ciricua, El Cuartel, La Parota del Cuartel, El Paso de los Huajes, El Rincón del Ocotito, Las Barcinas, La Pesa, San José del Pilón, La Cañita, Casas Viejas, La Garita, El Quirindal, El Remate, Coyuncha, Las Cuatas, Los Sanjones, Rincón de la Truchas, Las Pascuas, Las Mesas del Suspiro, El Zapote, Parajitos, Pueblos Viejo, Laureles, Cieneguitas, El Aguacate, Salsipuedes, Potreritos, La Barranca, El Paso de las Vacas, Las Salinas, Santa Teresa, Los Cimientos, Ticuiches, El Plátano, EL Cuajitote, La Huerta, La Enramada, El Ciruelo, La Loma de la Zorra, Potrerillos de Carachurio, Sanguino el Nuevo, Sanguino el Viejo, La Parota, Las Juntas, El Capire, El Tulito, La Cacámicua, El Chorrillo, El Rincón de Granadillos, Guazamal, Los Limones, Los Tules, Embaro, Los Huajes, Santa Catarina, Las Miras, El Veladero, El Ojo de Agua, El Arroyo Largo, Huitzicas, El Arrastre, Carachurio el Viejo, Agua Bendita, Llano Grande, La Parota Echada, La Laja, Los Tarimos, La Barranca de Chipícuaro, Coopítaro, La Cañada, El Capire Agujerado Pitacuarán, Mexiquito, Corongorera, Piedra Parada, La Cascalotera, La Quiringucua, La Ceja, Las Corrientes, La Puerta, Cantarana, Catatemba, Las Tojas, El Tanque, El Pinzán, El Recodo, Alita, Las Crucitas, Cacahuananche, El Buey, Chahuícaro, Cuapúcuaro, El Guayabo, El Ticuis, La Querecua, Las Juntas de Cajarán, Aparícuaro, La Parota del Cuartel, Zirizícuaro, Santa Ursula, El Corongoral, Cujarán, Las Juntas Pandacuareo, Zensenguaro, Urandal, El Reparo, Las Cocochas, Los Callejones, Los Otates, San Nicolás, El Picacho, La Humedad, El Póporo; La Tazajera, El Cuitás, La Ordeña Hacienda Vieja, El Tamarindo, El Ciringuanico, El Corongoro, Guarichicahuaro, El Canal, Puerto del Aire, La Lajita, Rancho Viejo, Los Venados, Armenia, El Zoyate, Paracho, Las Animas. La Palmita, Los Arrayanes, Las Ceibas Raizudas, Los Nogales, Pié de la Cuesta, La Soledad, La Mesa de los Pinos, Las Delicias, El Murciélago, Las Nueces, Peña Blanca, El Paringúe, Rincón Chiquito, El Zapote, Huitzátaro, Las Paredes, El Organero, Cancimio, El Timón, El Cuirindalito, El Ojo de Agua, Agua Zarca, El Arquito, Las Huertas, Granadillos, Los Tepetates, El Rodeo, Mateo, Los Jazmines, San Marcos, La Laguna, El Timbiriche, Rincón del Pino, Las Tareas, Honcón Solo, Las Pilas, Zirándaro, Rincón de los Bueyes, La Escondida, Las Canoas, Las Fraguas, El Aguacatito, La Pedregoza, El Poleo, El Timbinal, Cuernavaca, Las Savillas, La Palma, Torrecillas, La Carrerita, El Paso de la Caña, Tamaquillas, Las Ceibitas, Las Mesillas, Barranca Honda, El Bajío, Rincón de Elías, La Pila Honda, San Miguel, La Pareja de Huitzítaro, Los Corongoros, La Malinche, El Ancón, Paso de la Lumbre y Paso del Huicumo.
 
-###### Art. 15.
+###### Artículo 15.
 
 El Distrito de Montes de Oca comprende las Municipalidades de La Unión, Coahuayutla y Petatlán.
 
@@ -480,7 +480,7 @@ IV.- La Municipalidad de Tlalixtaquilla comprende el pueblo de Tlalixtaquilla su
 
 Las Cuadrillas de Ahuacatitlán, San Juan del Carmen y El Progreso.
 
-###### Art. 16.
+###### Artículo 16.
 
 El Distrito de Morelos se forma de las Municipalidades de Tlapa, Copanatoyac, Atlamajalcingo del Monte, Tlacoapa, Tlalixtaquilla, Malinaltepec, Alcozauca de Guerrero, Zapotitlán Tablas y Xalpatlahúac.
 
@@ -556,7 +556,7 @@ X. La Municipalidad de Cochoapa, comprende su Cabecera el pueblo del mismo nombr
 
 Las Cuadrillas de San Miguel Amoltepec, San Lucas, Tierra Blanca, San Rafael, Santa María Cahuañaña, Vistahermosa, Joya Real, Dos Ríos, Calpanapa, Arroyo Prieto, San Juan Puerto Montaña y Ojo de Pescado.
 
-###### Art. 17.
+###### Artículo 17.
 
 El Distrito de Tabares se forma de las Municipalidades de Acapulco, San Marcos y Coyuca de Benítez.
 
@@ -584,7 +584,7 @@ Las Cuadrillas de Atoyaquillo, El Bejuco, El Carrizal, Los Cimientos, El Huamúc
 
 Las Cuadrillas de Atoyaquillo, El Bejuco, El Carrizal, Los Cimientos, El Huamúchil, San José Tasajeras, Paso Real, Las Pozas, Valle del Río, Yetla, Aguazarca, Santa Rosa, Barrio Nuevo, (antes La Laja), El Conchero, Las Compuertas, San Isidro, San Juan, Los Nopales, Ocotillo, La Playa, Platanillo, Yerbasantita y El Posquelite.
 
-###### Art. 18.
+###### Artículo 18.
 
 El Distrito de Zaragoza se forma de las Municipalidades de Huamuxtitlán, Xochihuehuetlán, Alpoyeca, Cualac y Olinalá.
 
@@ -624,31 +624,31 @@ V.- La Municipalidad de Olinalá comprende su Cabecera el pueblo de Olinalá y a
 
 Las Cuadrillas de Mextiopan, Zumpango, Ahuacatlán, Xixila, Tomatepec, El Refugio, Tetixi, Tlaquiltzingo, Amatlichán, Xochimilco y San Miguel Mexquitepec.
 
-###### Art. 19.
+###### Artículo 19.
 
 Los Presidentes Municipales, procurarán congregar los pequeños poblados que se encuentren en lugares distantes y solitarios y no permitirán que en lo sucesivo se construyan casas para residir habitualmente en los lugares separados de los centros de población, donde no puedan recibir las familias protección de la autoridad.
 
-###### Art. 20.
+###### Artículo 20.
 
 Para que en lo porvenir se forme un nuevo núcleo de población, se necesitará autorización expresa del Ejecutivo del Estado, lo mismo que para su extinción o traslación a otro lugar. La Secretaría General de Gobierno llevará un registro de altas y bajas de estos poblados.
 
-###### Art. 21.
+###### Artículo 21.
 
 Para que los nuevos núcleos de población a que se refiere el artículo anterior, requiera personalidad jurídica, se necesitará Decreto especial de la H. Legislatura previa comprobación de que poseen en propiedad el fundo legal respectivo, y la autorización que se menciona en el artículo antes citado.
 
-###### Art. 22.
+###### Artículo 22.
 
 Los núcleos de población no mencionados en la presente Ley, quedarán comprendidos dentro de la jurisdicción a que hayan pertenecido con anterioridad, pero los Comisarios o Sub-comisarios municipales, tendrán la obligación de dar aviso de la omisión a los Presidentes Municipales respectivos, para que éstos dentro de los noventa días siguientes a la publicación de esta Ley, lo hagan del conocimiento del Gobierno del Estado. Por falta de cumplimiento a la disposición anterior, se exigirán las responsabilidades a que haya lugar.
 
-###### Art. 23.
+###### Artículo 23.
 
 Para que pueda llevarse a cabo la segregación de algún núcleo de población de un Municipio a otro, se tomarán en consideración las opiniones del Ejecutivo del Estado y de los Ejecutivos Municipales respectivos.
 
-###### Art. 24.
+###### Artículo 24.
 
 La circunscripción territorial de los Distritos y Municipios que no se modifican por efectos de esta Ley, seguirá siendo la misma.
 
-###### Art. 25.
+###### Artículo 25.
 
 La división territorial a que se refiere la presente Ley, no afecta en manera alguna, las propiedades rurales y comprende tanto el régimen administrativo como el Judicial y Hacendario.
 

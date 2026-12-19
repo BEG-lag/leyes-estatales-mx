@@ -244,7 +244,7 @@ No serán sujetos a los beneficios que se establecen en esta Ley, aquellas perso
 
 ESTA LEY Y FORMAS DE ADQUIRIRLOS
 
-###### ARTÍCULO26.
+###### Artículo 26.
 
 Los beneficios que otorga la presente Ley son los siguientes:
 

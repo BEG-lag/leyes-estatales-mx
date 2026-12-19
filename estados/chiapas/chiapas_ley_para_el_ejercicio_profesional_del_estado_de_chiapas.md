@@ -945,7 +945,7 @@ IV. Estimular la vida académica de los Colegios de Profesionistas y las Institu
 
 #### Capítulo II · De la Comisión de Fomento a la Calidad de la Educación Superior
 
-###### Artículo104.
+###### Artículo 104.
 
 La Unidad Administrativa a través del Consejo de Profesiones reconocerá a la Comisión de Fomento de la Calidad de la Educación Superior, la cual tendrá entre sus funciones coadyuvar en la certificación y recertificación del ejercicio profesional. Esta Comisión será de carácter plural y estará conformada por:
 

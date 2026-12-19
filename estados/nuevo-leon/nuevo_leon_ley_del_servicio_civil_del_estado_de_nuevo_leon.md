@@ -16,21 +16,21 @@ audit_date: '2026-12-19'
 
 ### TITULO PRIMERO · Disposiciones Generales
 
-###### Art. 1o.
+###### Artículo 1o.
 
 La presente Ley regirá en el Estado de Nuevo León, las relaciones entre el Gobierno del Estado y sus trabajadores y los Ayuntamientos y sus trabajadores. Los derechos consignados en este Ordenamiento, salvo las excepciones que el mismo establece, son irrenunciables.
 
-###### Art. 2o.
+###### Artículo 2o.
 
 Para los efectos de esta Ley, se entiende por trabajador a toda persona física que preste un servicio de manera permanente o transitoria, material, intelectual, o de ambos géneros, en virtud de nombramiento que le fuere expedido, o por figurar en Lista de Raya, mediante sueldo o salario, a cualesquiera de los tres Poderes que integran el Gobierno del Estado, o a los Ayuntamientos en los Municipios.
 
-###### Art. 3o.
+###### Artículo 3o.
 
 Desde el momento en que el trabajador toma posesión del empleo o encargo para el que haya sido designado, o desde que aparezca su nombre en nómina o lista de raya, se entiende establecida la realización jurídica protegida por este Ordenamiento.
 
 *REFORMADO PRIMER PARRAFO, P.O. 27 DE NOVIEMBRE DE 1991*
 
-###### Art. 4o.
+###### Artículo 4o.
 
 Para los efectos de esta Ley, el personal al servicio del Estado o de sus Municipios se clasificará de la manera siguiente:
 
@@ -84,7 +84,7 @@ Esta Ley regirá las relaciones de los trabajadores de los Poderes del Estado y 
 
 Todos los trabajadores de las dependencias que funcionan en cooperación entre los municipios, el Estado y la Federación, así como los fideicomisos, fondos y empresas u organismos descentralizados que dependan o donde intervenga el Gobierno Estatal o los Municipios, quedaran sometidos a lo que dispongan las leyes que los rigen; y en lo no previsto a la presente Ley.
 
-###### Art. 6o.
+###### Artículo 6o.
 
 Todos los trabajadores que prestan sus servicios al Gobierno del Estado y a los Municipios, deberán de ser de nacionalidad mexicana, y sólo podrán ser substituídos por extranjeros cuando no existan mexicanos técnicos que puedan desarrollar eficientemente el servicio de que se trata. La substitución será decidida por el C. Gobernador del Estado, Jefe del Depto. respectivo, Ayuntamiento o Presidente Municipal que corresponda, oyendo antes a la Organización representativa del interés profesional de los trabajadores al servicio del Estado y de los Ayuntamientos; y en caso de desacuerdo entre ellos, se estará a lo que resuelva el Tribunal de Arbitraje.
 
@@ -106,7 +106,7 @@ Todos los trabajadores que presten sus servicios a cualquiera de los tres podere
 
 *ADICIONADO, P.O. 23 DE AGOSTO DE 2021*
 
-###### Art. 6o Bis.
+###### Artículo 6o Bis.
 
 El Instituto Estatal de las Mujeres será el organismo responsable de elaborar el programa y emitir la certificación de los lineamientos para la capacitación que implementen los tres poderes del Gobierno del Estado y los ayuntamientos.
 
@@ -114,11 +114,11 @@ Para la elaboración del programa y certificación de los lineamientos, el Insti
 
 *ADICIONADO, P.O. 23 DE AGOSTO DE 2021*
 
-###### Art. 6o Bis 1.
+###### Artículo 6o Bis 1.
 
 Los tres poderes del Gobierno del Estado y los ayuntamientos, deberán publicar y difundir por medio de sus Portales Oficiales de Internet un informe anual sobre el cumplimiento de lo dispuesto en esta Ley, incluyendo un listado de las personas responsables de cumplir con las obligaciones que establece la presente Ley, el porcentaje de personas capacitadas, desagregadas según su jerarquía. También deberán publicarse indicadores de evaluación sobre el impacto de la capacitación realizada.
 
-###### Art. 7o.
+###### Artículo 7o.
 
 Los casos no previstos en esta Ley o sus reglamentos se resolverán de acuerdo con las disposiciones de la Ley Federal del Trabajo, aplicadas supletoriamente, y en su defecto, atendiendo a la costumbre, al uso, a los principios generales de derecho, y en último extremo a la equidad.
 
@@ -126,11 +126,11 @@ Los casos no previstos en esta Ley o sus reglamentos se resolverán de acuerdo c
 
 #### CAPITULO PRIMERO · Disposiciones Generales.
 
-###### Art. 8o.
+###### Artículo 8o.
 
 Los trabajadores Estatales o Municipales, prestarán siempre sus servicios mediante nombramiento expedido por la persona que estuviese facultada legalmente para hacerlo, excepto cuando se trate de trabajadores temporales por obra o por tiempo determinado, en cuyo caso, el nombramiento será substituido por la lista de raya correspondiente.
 
-###### Art. 9o.
+###### Artículo 9o.
 
 Tendrán capacidad legal para aceptar un nombramiento de trabajadores al servicio del Estado o de los Municipios, para recibir el sueldo correspondiente y para ejercer las acciones derivadas de esta Ley, los menores de edad, de uno y otro sexo, que tengan más de dieciséis años.
 
@@ -162,7 +162,7 @@ Queda prohibida la utilización del trabajo de los menores de edad, en horas ext
 
 La ausencia de contrato individual de trabajo o nombramiento por escrito no priva al trabajador de los derechos que deriven de las normas de trabajo y de los servicios prestados; la falta de dicha formalidad es imputable al Estado o Municipio.
 
-###### Art. 10o.
+###### Artículo 10o.
 
 Serán. condiciones nulas y no obligarán a los trabajadores del Estado o de los Municipios, aún cuando las admitieran expresamente, las siguientes:
 
@@ -176,7 +176,7 @@ IV.- Las que fijen un salario inferior al mínimo.
 
 V.- Las que estipulen un plazo mayor de quince días para el pago de los sueldos.
 
-###### Art. 11o.
+###### Artículo 11o.
 
 Los nombramientos de los trabajadores y funcionarios deberán contener:
 
@@ -192,53 +192,53 @@ V.- El sueldo, honorarios y asignaciones que habrá de percibir el trabajador.
 
 VI.- El lugar o lugares en que deberá prestar sus servicios el trabajador o funcionario.
 
-###### Art. 12o.
+###### Artículo 12o.
 
 En cualquier caso en que un trabajador o funcionario, se vea obligado a trasladarse de un lugar a otro sea como consecuencia de lo dispuesto por el C. Gobernador, por el Titular de la Dependencia donde presta sus servicios, por el Ayuntamiento o por el Presidente Municipal respectivo, cuando así convenga al buen servicio o cuando se deba a promoción otorgada en razón de sus méritos, se le proporcionarán los gastos correspondientes por quien disponga su traslado, comprendiendo éstos su pasaje y el transporte del menaje de casa indispensable para la instalación de su familia, si su estancia fuere a ser por tiempo largo o definido. La obligación señalada en el párrafo anterior no subsistirá cuando el traslado se deba a incompetencia del trabajador o funcionario, o como sanción por faltas cometidas por el mismo.
 
-###### Art. 13o.
+###### Artículo 13o.
 
 Las actuaciones o certificaciones que hubieren de hacerse con motivo de la aplicación de la presente Ley no causarán impuesto estatal alguno.
 
-###### Art. 14o.
+###### Artículo 14o.
 
 El nombramiento aceptado obliga al cumplimiento de las condiciones fijadas en él y a las consecuencias que sean conforme a la buena fé, al uso o a la Ley.
 
-###### Art. 15o.
+###### Artículo 15o.
 
 En ningún caso el cambio de un funcionario o funcionarios de una unidad burocrática cualquiera, afectará a los trabajadores de base correspondiente.
 
 #### CAPITULO SEGUNDO · De las horas de Trabajo y los Descansos Legales
 
-###### Art. 16o.
+###### Artículo 16o.
 
 La duración de la jornada normal de trabajo será la acostumbrada, que en ningún caso podrá exceder de ocho horas.
 
-###### Art. 17o.
+###### Artículo 17o.
 
 Para los efectos de esta Ley, se considera trabajo diurno el comprendido entre las seis y las veinte horas, y nocturno, el comprendido entre las veinte y las seis horas.
 
-###### Art. 18o.
+###### Artículo 18o.
 
 Cuando la naturaleza del trabajo así lo exija, la jornada máxima se reducirá o ampliará tomando en cuenta el número de horas que un individuo normal puede trabajar sin sufrir quebranto en su salud, en la inteligencia de que cuando se amplíe dicha jornada se considerará el excedente, tiempo extraordinario.
 
-###### Art. 19o.
+###### Artículo 19o.
 
 La jornada máxima de trabajo nocturno será de siete horas.
 
-###### Art. 20o.
+###### Artículo 20o.
 
 Es jornada mixta, la que comprende períodos de tiempo de las jornadas diurna y nocturna, siempre que el período nocturno abarque menos de tres horas y media pues en caso contrario, se reputará como jornada nocturna.
 
-###### Art. 21o.
+###### Artículo 21o.
 
 La duración de la jornada mixta será de siete horas y media.
 
-###### Art. 22o.
+###### Artículo 22o.
 
 Cuando por circunstancias especiales deban aumentase las horas de jornada máxima, este trabajo será considerado como extraordinario y no podrá exceder de tres horas diarias, ni de cinco días consecutivos, con excepción de los casos en que la naturaleza del trabajo así lo exija.
 
-###### Art. 23o.
+###### Artículo 23o.
 
 Por cada seis días de trabajo, disfrutará el trabajador cuando menos de un día de descanso, con goce de salario íntegro.
 
@@ -258,7 +258,7 @@ Para las mujeres trabajadoras en estado de gestación, en los casos de embarazos
 
 *ADICIONADO, P.O. 05 DE NOVIEMBRE DE 2010*
 
-###### Art. 24 Bis.
+###### Artículo 24 Bis.
 
 Las madres trabajadoras tendrán derecho durante el período de lactancia a dos descansos extraordinarios por día, de media hora cada uno, por un período de seis meses. Puede convenirse que dicho tiempo se otorgue una hora al inicio o término de la jornada.
 
@@ -266,7 +266,7 @@ El período de seis meses al que se refiere el párrafo anterior empezará a con
 
 *ADICIONADO, P.O. 05 DE NOVIEMBRE DE 2010*
 
-###### Art. 24 Bis 1.
+###### Artículo 24 Bis 1.
 
 Las mujeres trabajadoras gozarán de licencia de maternidad remunerada de tres meses con el pago de salario íntegro, en caso de que se configure la adopción de un menor de hasta seis meses de edad, surtiendo efectos a partir de que el niño es entregado en patria potestad a su nueva familia.
 
@@ -274,7 +274,7 @@ En el caso de adopción de un menor de edad que sea mayor a seis meses de edad, 
 
 *ADICIONADO, P.O. 05 DE NOVIEMBRE DE 2010*
 
-###### Art. 24 Bis 2.
+###### Artículo 24 Bis 2.
 
 La licencia de maternidad se concede independientemente de las vacaciones establecidas o demás días de descanso obligatorio que se estipulen en la Ley. Si el correspondiente período vacacional coincide o queda comprendido dentro de este período, dicho periodo empezará a correr al día siguiente de la fecha en que se concluya la licencia respectiva.
 
@@ -326,7 +326,7 @@ IV. Cuando el ascendiente que goza de la licencia, sea contratado por un nuevo j
 
 *ADICIONADO, P.O. 05 DE ENERO DE 2024*
 
-###### Art. 24 Bis 7.
+###### Artículo 24 Bis 7.
 
 Las trabajadoras menstruantes a quienes se les diagnostique con endometriosis severa o dismenorrea primaria o secundaria en grado incapacitante, podrán ausentarse hasta dos días, sustituyéndolos por trabajo a distancia, mediante el uso de las tecnologías de información y de la comunicación.
 
@@ -338,37 +338,37 @@ Cuando se presente autorización de médicos particulares deberá contener el no
 
 Los días utilizados en estos casos serán con goce sueldo y no afectarán las prestaciones laborales establecidas en la Ley de Servicio Civil y en la Ley Federal del Trabajo.
 
-###### Art. 25o.
+###### Artículo 25o.
 
 Serán días de descanso obligatorio los que como tales señala el calendario oficial.
 
-###### Art. 26o.
+###### Artículo 26o.
 
 Los trabajadores que tengan más de seis meses consecutivos de servicios, disfrutarán de dos períodos anuales de vacaciones, de diez días cada uno, en las fechas que se señalen al efecto, pero en todo caso se dejarán guardias para la tramitación de los asuntos urgentes, para las que se utilizarán de preferencia los servicios de quienes no tuvieron derecho a vacaciones. Cuando por causa justificada, un trabajador no pudiere hacer uso de las vacaciones en los períodos señalados, disfrutará de ellas durante los diez días siguientes a la fecha en que haya desaparecido la causa que impidiere el disfrute de ese descanso, pero en ningún caso los trabajadores que laboren en períodos de vacaciones tendrán derecho a doble pago de sueldo.
 
 #### CAPITULO TERCERO · De los Salarios
 
-###### Art. 27o.
+###### Artículo 27o.
 
 El salario es la retribución que debe pagarse al trabajador a cambio de los servicios prestados.
 
-###### Art. 28o.
+###### Artículo 28o.
 
 El salario será uniforme para cada una de las categorías de los trabajadores de base señaladas en esta Ley, y será fijado libremente por el Poder Legislativo o por los Ayuntamientos en los Presupuestos de Egresos respectivos. Cuando se pretendan hacer en dichos Presupuestos modificaciones que afecten los salarios fijados, se escuchará la opinión de la Unión de Trabajadores al servicio del Estado o de los Municipios, u Organización Burocrática que represente a los trabajadores afectados, haciéndose lo propio cuando por causa justificada se trate de reducción de personal.
 
-###### Art. 29o.
+###### Artículo 29o.
 
 El salario uniforme fijado en los términos del artículo anterior no podrá modificarse atendiendo a condiciones de edad, sexo o nacionalidad.
 
-###### Art. 30o.
+###### Artículo 30o.
 
 La uniformidad de los salarios correspondientes a las distintas categorías de trabajadores, no podrán romperse en ningún caso; pero para compensar las diferencias que resulten del distinto costo medio de vida en las distintas regiones del Estado o Municipios, se crearán Partidas destinadas al pago de sobre-sueldos o gastos.
 
-###### Art. 31o.
+###### Artículo 31o.
 
 Los pagos se verificarán en el lugar donde los trabajadores presten sus servicios y deberán hacerse precisamente en moneda del curso legal.
 
-###### Art. 32o.
+###### Artículo 32o.
 
 No deberán hacerse retenciones, descuentos o deducciones al salario de los trabajadores salvo en los casos siguientes:
 
@@ -378,15 +378,15 @@ II.- Cuando se trate de cobro de cuotas a la Organización o Delegación Burócr
 
 III.- Cuando se trate de los descuentos ordenados por la Autoridad Judicial competente, para cubrir alimentos que fueren exigidos al Trabajador. El monto total de los descuentos no podrá exceder del 30% del importe del salario total, excepto en el caso a que se refieren las fracciones II y III de este artículo.
 
-###### Art. 33o.
+###### Artículo 33o.
 
 El salario no es susceptible de embargo judicial o administrativo, fuera de lo establecido en el Art. 32.
 
-###### Art. 34o.
+###### Artículo 34o.
 
 Es nula cesión de salarios en favor de tercera persona, ya sea que se haga por medio de recibos para su cobro o que se emplee cualquiera otra forma.
 
-###### Art. 35o.
+###### Artículo 35o.
 
 En ningún caso, los trabajadores al servicio del Estado o de los Municipios, percibirán un salario inferior al mínimo establecido para los trabajadores en general, y según las distintas regiones del Estado o de los Municipios.
 
@@ -398,7 +398,7 @@ considerados individualmente
 
 *REFORMADO PRIMER PÁRRAFO, P.O. 13 DE FEBRERO DE 1981*
 
-###### Art. 36o.
+###### Artículo 36o.
 
 Son obligaciones del Gobierno y de los Municipios:
 
@@ -472,7 +472,7 @@ XXII.- Realizar e impulsar programas de capacitación certificada en primeros au
 
 #### CAPITULO QUINTO · De las obligaciones de los funcionarios y trabajadores
 
-###### Art. 37o.
+###### Artículo 37o.
 
 Son obligaciones de los trabajadores:
 
@@ -498,7 +498,7 @@ VIII.- Cursar la capacitación en materia de igualdad de género entre mujeres y
 
 de los Trabajadores
 
-###### Art. 38o.
+###### Artículo 38o.
 
 La suspensión de los efectos del nombramiento de un trabajador al servicio del Estado o de los Municipios, no significa el cese del trabajador. Son causas de suspensión temporal las siguientes:
 
@@ -512,7 +512,7 @@ III.- En cuanto a los trabajadores que tengan encomendado manejo de fondos, podr
 
 de los Trabajadores
 
-###### Art. 39o.
+###### Artículo 39o.
 
 Ningún trabajador de base al servicio del Estado o Municipio podrá ser cesado o despedido sino por justa causa. En consecuencia, el nombramiento de dichos trabajadores sólo cesará de surtir efectos sin responsabilidad para el Estado o Municipio, en los siguientes casos:
 
@@ -560,27 +560,27 @@ Se procederá en términos similares en beneficio de la trabajadora o bien, del 
 
 #### CAPITULO PRIMERO
 
-###### Art. 40o.
+###### Artículo 40o.
 
 Las Organizaciones de trabajadores al servicio del Estado o Municipios, son las asociaciones dependientes de una o de varias Unidades Burocráticas, constituidas para estudio, mejoramiento y defensa de sus intereses comunes.
 
-###### Art. 41o.
+###### Artículo 41o.
 
 Dentro de cada unidad sólo se reconocerá la existencia de una sola organización, y, en caso de que concurran varios grupos que pretendan ese derecho, el reconocimiento se hará en favor de la asociación mayoritaria, no admitiéndose en consecuencia, la formación de organizaciones minoritarias.
 
-###### Art. 42o.
+###### Artículo 42o.
 
 Todos los trabajadores al servicio del Estado o Municipios, tendrán derecho a formar parte de la organización correspondiente; pero una vez que soliciten y obtengan su ingreso, no podrán dejar de formar parte en ningún caso, salvo que fueren expulsados.
 
-###### Art. 43o.
+###### Artículo 43o.
 
 Los trabajadores de Confianza no podrán formar parte de la organización, y si permanecieren a ésta por haber sido trabajadores de base, quedarán en suspenso sus obligaciones y derechos para con la misma, mientras desempeñen el cargo de confianza.
 
-###### Art. 44o.
+###### Artículo 44o.
 
 Para la constitución de una organización burocrática y para su reconocimiento, bastará con que esté integrada por veinte trabajadores o más y que no exista dentro de la unidad correspondiente otra agrupación que cuente con mayor número de miembros.
 
-###### Art. 45o.
+###### Artículo 45o.
 
 Las organizaciones Burocráticas de trabajadores al servicio del Estado o de los Municipios, serán registradas por el Tribunal de Arbitraje respectivo, a cuyo efecto remitirán a éste, por duplicado, los siguientes documentos:
 
@@ -592,23 +592,23 @@ III.- El acta de la sesión en que se haya designado la Directiva o copia autori
 
 IV.- Una lista del número de miembros de que se componga la organización, con la expresión del nombre de cada miembro, Estado Civil, edad, empleo que desempeña, sueldo que perciba y relación pormenorizada de los antecedentes como trabajador del Estado o del Municipio. El Tribunal de Arbitraje al recibir la solicitud de registro, comprobará por los medios que estime prácticos y eficaces, la no existencia de otra organización dentro de la Unidad Burocrática de que se trate o que la peticionaria cuente con la mayoría de los trabajadores de esa Unidad o Unidades que controle, y procederá en su caso, al Registro.
 
-###### Art. 46o.
+###### Artículo 46o.
 
 El registro de las organizaciones burocráticas se cancelará en caso de disolución de las mismas o cuando apareciere diversa agrupación que fuere mayoritaria. la solicitud de cancelación que será una demanda en forma, podrá hacerse dentro de los treinta días siguientes al en que se conozca el motivo legal para ello, y el Tribunal, en los casos de conflictos entre dos organizaciones que pretendan ser mayoritarias, ordenará desde luego el recuento correspondiente y resolverá de plano el asunto.
 
-###### Art. 47o.
+###### Artículo 47o.
 
 Los trabajadores que por su conducta o por falta de solidaridad fueren expulsados de una organización Burocrática, perderán por ese sólo hecho las garantías que como organizados les concede esta Ley. La expulsión sólo podrá dictarse con la aprobación de las dos terceras partes de la organización y previa defensa del acusado.
 
-###### Art. 48o.
+###### Artículo 48o.
 
 Queda prohibido todo acto de reelección en el Comité Directivo de las Organizaciones.
 
-###### Art. 49o.
+###### Artículo 49o.
 
 El Estado o Ayuntamiento no podrá aceptar en ningún caso, la cláusula de exclusión.
 
-###### Art. 50o.
+###### Artículo 50o.
 
 Son obligaciones de las Organizaciones:
 
@@ -620,7 +620,7 @@ III.- Facilitar la labor del Tribunal de Arbitraje en todo lo que fuere necesari
 
 IV.- Patrocinar y representar a sus miembros ante las Autoridades Superiores y ante el Tribunal de Arbitraje cuando así les fuere solicitado. Las organizaciones podrán Federarse, y en este caso, formarán una Federación de trabajadores al servicio del Estado o Municipios única Central que sería reconocida por el Estado o Municipio.
 
-###### Art. 51o.
+###### Artículo 51o.
 
 Queda prohibido a las organizaciones:
 
@@ -634,15 +634,15 @@ IV.- Fomentar actos delictuosos contra personas o propiedades.
 
 V.- Adherirse a organizaciones o Centrales Obreras o Campesinas.
 
-###### Art. 52o.
+###### Artículo 52o.
 
 La directiva será responsable ante la Organización y respecto de terceras personas en los términos que los son los mandatarios en el Derecho Común.
 
-###### Art. 53o.
+###### Artículo 53o.
 
 Los actos realizados por las Directivas dentro de sus facultades obligan civilmente a las Organizaciones.
 
-###### Art. 54o.
+###### Artículo 54o.
 
 Las Organizaciones Burocráticas podrán disolverse:
 
@@ -652,15 +652,15 @@ II.- Por el voto de las dos terceras partes de los miembros que las integran; y
 
 III.- Por que dejen de reunir los requisitos señalados en el Art. 44o. La violación de lo dispuesto en el Art. 51 implicará la cancelación de registro de la Organización.
 
-###### Art. 55o.
+###### Artículo 55o.
 
 La Federación de Trabajadores al Servicio del Estado o Municipios se regirá por sus Estatutos y en lo conducente por las disposiciones relativas a las Organizaciones.- En ningún caso podrá decretarse la expulsión de una o varias organizaciones del seno de la Federación.
 
-###### Art. 56o.
+###### Artículo 56o.
 
 Todos los conflictos que surjan entre la Federación de Organizaciones y las unidades Burocráticas o sólo entre éstas, serán resueltos por el Tribunal de Arbitraje.
 
-###### Art. 57o.
+###### Artículo 57o.
 
 Las remuneraciones que se paguen a los Directores y empleados de las organizaciones y, en general, los gastos que originen el funcionamiento de éstas, serán cubiertos en todo caso por los miembros de la organización de que se trate.
 
@@ -690,15 +690,15 @@ Los fondos, fideicomisos, juntas, comisiones y empresas u organismos descentrali
 
 Huelga es la suspensión temporal de un trabajo llevada a cabo por una coalición de trabajadores, efectuada en la forma y términos que esta ley establece.
 
-###### Art. 60o.
+###### Artículo 60o.
 
 Los trabajadores al servicio del Estado o de los Municipios, pueden declararse en Huelga parcial o general.
 
-###### Art. 61o.
+###### Artículo 61o.
 
 Huelga parcial es la que se endereza contra el funcionario o Grupo de funcionarios de una Unidad Burocrática, y procede por negativa de ellos a dar cumplimiento a las determinaciones o resoluciones del Tribunal de Arbitraje.
 
-###### Art. 62o.
+###### Artículo 62o.
 
 Huelga general es la que se decreta contra todos los funcionarios del Estado o del Municipio, y procede:
 
@@ -706,21 +706,21 @@ I.- Cuando los Superiores jerárquicos del funcionario o funcionarios citados en
 
 II.- Por falta de pago de sueldos correspondientes a un mes, salvo el caso de fuerza mayor que calificará previamente el Tribunal de Arbitraje.
 
-###### Art. 63o.
+###### Artículo 63o.
 
 La Huelga deberá limitarse al mero acto de la suspensión del trabajo.
 
-###### Art. 64o.
+###### Artículo 64o.
 
 Los actos violentos de los Huelguistas, sujetarán a sus autores a las responsabilidades Penales o Civiles consiguientes, perdiendo su calidad de trabajadores al Servicio del Estado o del Municipio y por consecuencia todos los derechos contenidos en esta Ley.
 
-###### Art. 65o.
+###### Artículo 65o.
 
 La Huelga sólo suspende los efectos de los nombramientos de los trabajadores por el tiempo que dure, pero sin terminar o extinguir los efectos del propio nombramiento.
 
 #### CAPITULO TERCERO · Del procedimiento en materia de Huelga y de la intervención que corresponde al Tribunal de Arbitraje
 
-###### Art. 66o.
+###### Artículo 66o.
 
 Para declarar una Huelga, se requiere:
 
@@ -728,7 +728,7 @@ I.- Que sea motivada por alguna o algunas de las causas señaladas en los Artíc
 
 II.- Que sea declarada por una mayoría absoluta de los trabajadores dentro de la Unidad Burocrática afectada, si se trata de una Huelga parcial o por las dos terceras partes de los trabajadores al servicio del Estado o del Municipio que corresponda, si se trata de una Huelga general.
 
-###### Art. 67o.
+###### Artículo 67o.
 
 Antes de suspender las labores, los trabajadores deberán:
 
@@ -736,31 +736,31 @@ I.- Formular por escrito el anuncio de la huelga al funcionario o funcionarios q
 
 II.- Enviar copia de ese escrito al Tribunal de Arbitraje, con el acta de la Asamblea en la que se haya acordado declarar la huelga.
 
-###### Art. 68o.
+###### Artículo 68o.
 
 El Tribunal de Arbitraje deberá resolver dentro de un término de setenta y dos horas contando a partir de la fecha en que se reciba copia del escrito acordando la huelga, si ésta es legal o ilegal según esté fundada o no en los artículos 61 y 62 de esta Ley.
 
-###### Art. 69o.
+###### Artículo 69o.
 
 Si la declaración de Huelga se considera legal por el Tribunal de Arbitraje, citará a las partes para un avenimiento.
 
-###### Art. 70o.
+###### Artículo 70o.
 
 Si transcurrido el plazo para su inicio, que no será menor de diez días, no hubieren llegado las partes a entenderse, los trabajadores podrán suspender las labores.
 
-###### Art. 71o.
+###### Artículo 71o.
 
 Si el Tribunal de Arbitraje resuelve que la declaración de huelga es ilegal, prevendrá a los trabajadores, que en caso de suspender las labores, el acto será considerado como abandono de empleo y dictará las medidas que sean necesarias para evitar esa suspensión.
 
-###### Art. 72o.
+###### Artículo 72o.
 
 Si la suspensión de labores se lleva a cabo antes del plazo señalado para realizarla, se considerará como abandono de trabajo.
 
-###### Art. 73o.
+###### Artículo 73o.
 
 La huelga será declarada ilegal y aún delictuosa, cuando la mayoría de huelguistas ejecute actos de violencia contra las personas o las propiedades, o cuando se decrete en caso de guerra.
 
-###### Art. 74o.
+###### Artículo 74o.
 
 La huelga terminará:
 
@@ -770,7 +770,7 @@ II.- Por resoluciones de la Asamblea de trabajadores, tomadas en acuerdo de la m
 
 III.- Cuando a juicio del Tribunal de Arbitraje hubiere desaparecido la causa del conflicto. En este caso, el Tribunal fijará a los trabajadores un plazo de veinticuatro horas para que reanuden sus labores, apercibiéndolos de que si no lo hacen, quedarán cesados sin responsabilidad para el Estado.
 
-###### Art. 75o.
+###### Artículo 75o.
 
 Al resolverse que una declaración de huelga es legal, el Tribunal de Arbitraje, a petición de las Autoridades correspondientes, y tomando en cuenta las pruebas presentadas, fijará el número de trabajadores que los huelguistas estén obligados a mantener en el desempeño de sus labores, a fin de que continúen realizándose aquellos servicios cuya suspensión perjudique la estabilidad de las Instituciones o la conservación de las oficinas y talleres, o signifique un peligro para la salud pública.
 
@@ -786,7 +786,7 @@ Los riesgos profesionales que sufran los trabajadores al servicio del Estado, o 
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2018*
 
-###### Art. 77o.
+###### Artículo 77o.
 
 Los trabajadores al servicio del Estado o de los Municipios que sufran enfermedades no profesionales tendrán derecho a que se les conceda licencia para dejar de concurrir a sus labores, en los siguientes términos:
 
@@ -814,13 +814,13 @@ V. Las pensiones otorgadas por invalidez, cesantía, jubilación o antigüedad a
 
 #### CAPITULO UNICO
 
-###### Art. 78o.
+###### Artículo 78o.
 
 Las acciones que nazcan de esta Ley, del nombramiento otorgado en favor de los trabajadores al servicio del Estado o de los Municipios, y de los acuerdos que fijen las condiciones generales de trabajo, prescribirán en un año, con excepción de los casos previstos en los Artículos siguientes:
 
 *REFORMADO, P.O. 29 DE DICIEMBRE DE 2017*
 
-###### Art. 79o.
+###### Artículo 79o.
 
 Prescribirán en dos meses:
 
@@ -832,7 +832,7 @@ III.- Las acciones para exigir la indemnización que esta Ley concede por despid
 
 IV.- Las acciones de los funcionarios para suspender a los trabajadores por causas justificadas y para disciplinar las faltas de éstos, contando el plazo desde el momento en que se dé causa para la separación o de que sean reconocidas las faltas.
 
-###### Art. 80o.
+###### Artículo 80o.
 
 Se prescriben en dos años:
 
@@ -842,7 +842,7 @@ II.- Las acciones de las personas que dependieren económicamente de los trabaja
 
 III.- Las acciones para ejecutar las resoluciones del Tribunal de Arbitraje. Los plazos para deducir las acciones a que se refieren las fracciones anteriores, correrán respectivamente: desde el momento en que se determine la naturaleza de la incapacidad o de la enfermedad contraída; desde la fecha de la muerte del trabajador, o desde que el tribunal haya dictado resolución definitiva.
 
-###### Art. 81o.
+###### Artículo 81o.
 
 La prescripción no puede comenzar ni correr:
 
@@ -850,7 +850,7 @@ I.- Contra los incapacitados mentales, sino cuando se haya discernido su tutela 
 
 II.- Contra los trabajadores incorporados al Servicio Militar en tiempo de guerra y que por alguno de los conceptos contenidos en esta Ley se hayan hecho acreedores a indemnización.
 
-###### Art. 82o.
+###### Artículo 82o.
 
 Las prescripciones se interrumpen:
 
@@ -858,7 +858,7 @@ I.- Por la sola presentación de la demanda respectiva, ante el Tribunal de Arbi
 
 II.- Si la persona a cuyo favor corre la prescripción, reconoce el derecho de aquella contra quien prescribe, de palabra, por escrito o por hechos indudables.
 
-###### Art. 83o.
+###### Artículo 83o.
 
 Para los efectos de la prescripción, los meses se regularán por el número de días que les corresponda; el primero se contará completo y cuando sea feriado no se tendrá por completa la prescripción, sino cumplido el primer día útil siguiente.
 
@@ -870,15 +870,15 @@ debe seguirse ante el propio Tribunal
 
 *REFORMADO, P.O. 11 DE MAYO DE 2016*
 
-###### Art. 84o.
+###### Artículo 84o.
 
 El Tribunal de Arbitraje para los trabajadores al Servicio del Estado, deberá ser colegiado y autónomo; lo integrarán: un Representante del Gobierno del Estado, designado de común acuerdo por los tres Poderes del mismo; un Representante de los Trabajadores designado por la Organización de Burócratas al Servicio del Estado, y un tercer arbitro que nombraran entre si los dos Representantes citados. El Tribunal de Arbitraje para los Trabajadores al Servicio de los Municipios, será colegiado y autónomo, lo integrarán: un Representante del Ayuntamiento; un Representante de los Trabajadores al Servicio del Municipio designado por la Organización de Burócratas legalmente reconocidas al Servicio del Municipio y un Tercer Árbitro que nombraran de acuerdo, los dos Representantes citados. Ningún funcionario del Estado o de los Municipios, que no sea el representante nombrado por estos para integrar el Tribunal de Arbitraje correspondiente, podrá intervenir en la designación del Tercer Árbitro señalado en este artículo.
 
-###### Art. 85o.
+###### Artículo 85o.
 
 En el caso de que ocurran vacantes o de que se haga necesario la formación de grupos, por requerirlo así el trabajo para el mejor servicio, para la designación de los nuevos representantes se seguirá el procedimiento indicado en el Art. anterior, con excepción de los Presidentes de los Grupos que serán designados por el Tercer Arbitro.
 
-###### Art. 86o.
+###### Artículo 86o.
 
 El miembro del Tribunal de Arbitraje, (Tercer Arbitro), designado en su caso por el Representante del Estado y el Representante de los Trabajadores, entre sí, o el Representante del Ayuntamiento y el Representante de sus trabajadores también entre sí, durará en su encargo tres años y disfrutará de emolumentos que no podrán ser menores que el sueldo que percibe un Juez de Letras de la Primera Fracción Judicial, por lo que hace al primero; y por lo que hace al segundo, disfrutará de emolumentos que no podrán ser menores que el sueldo de que disfrute un Juez Local en el Municipio de Monterrey. En los demás Municipios del Estado el Tercer Arbitro percibirá un sueldo igual al del Secretario del Ayuntamiento. El Tercer Arbitro, además de los requisitos que establece la Ley, debe de ser:
 
@@ -886,7 +886,7 @@ I.- Una persona absolutamente desligada de intereses políticos de cualquiera í
 
 II.- De reconocida rectitud, a efecto de que sus fallos sean imparciales. El Tercer Arbitro solamente podrá ser removido cuando cometa delitos graves del orden común o federal. Los miembros del Tribunal de Arbitraje, representantes del Estado y de sus trabajadores; y del Ayuntamiento y de sus trabajadores, durarán en su encargo dos años y podrán ser removidos libremente: el Representante del Estado y el Representante del Ayuntamiento, por quien los designó; y el representante de los Trabajadores, por acuerdo de la mayoría de ellos. Los representantes de que se trata, disfrutarán en el Municipio de Monterrey de un sueldo no menor del que perciben los representantes del Capital y del Trabajo en la Junta Central de Conciliación y Arbitraje del Estado; y en los demás Municipios, percibirán un sueldo igual a la mitad del que percibe el Secretario del Ayuntamiento.
 
-###### Art. 87o.
+###### Artículo 87o.
 
 Para ser miembro del Tribunal de Arbitraje, se requiere:
 
@@ -898,33 +898,33 @@ III.- Ser mayor de veinticinco años.
 
 IV.- No haber sido condenado por delitos contra la propiedad o sentenciado a sufrir pena mayor de un año de prisión por cualesquiera otra clase de delitos. El representante de los Trabajadores al Servicio del Estado o del Municipio, deberá ser un trabajador de base y haber servido al Gobierno o al Ayuntamiento por un período no menor de tres años, anteriores a la fecha de la designación.
 
-###### Art. 88o.
+###### Artículo 88o.
 
 Los miembros del Tribunal de Arbitraje, sólo podrán ser removidos antes de la fecha en que de acuerdo con esta Ley debieren abandonar sus cargos, porque se dictare contra ellos auto de formal prisión por un delito grave común o federal.
 
-###### Art. 89o.
+###### Artículo 89o.
 
 El Tribunal contará con un Secretario General, que será empleado de confianza y con los Secretarios Auxiliares que fueren necesarios así como con el personal interior indispensable, teniendo los Secretarios Auxiliares el carácter de Actuarios para evacuar todas las diligencias que les fueren encomendadas por los árbitros. Los Secretarios y empleados del Tribunal, estarán sujetos a la presente Ley, pero los conflictos que se suscitaren con motivo de la aplicación de la misma, serán resueltos por las Autoridades del Trabajo.
 
-###### Art. 90o.
+###### Artículo 90o.
 
 Los gastos que origine el funcionamiento del Tribunal de Arbitraje, serán cubiertos por el Estado, o por el Ayuntamiento en su caso, consignándose la planta de empleados en el Presupuesto de Egresos del mismo.
 
 *ADICIONADO, P.O. 29 DE DICIEMBRE DE 2017*
 
-###### Art. 90o BIS.
+###### Artículo 90o BIS.
 
 El Estado o Municipios no podrán intervenir en el funcionamiento de sus respectivos Tribunales de Arbitraje, dado a que estos son autónomos y su ejercicio se encuentra debidamente establecido en la presente Ley.
 
 *ADICIONADO, P.O. 29 DE DICIEMBRE DE 2017*
 
-###### Art. 90o BIS I.
+###### Artículo 90o BIS I.
 
 En los Municipios cuya capacidad presupuestal no permita la integración del Tribunal de Arbitraje o este no se encuentre debidamente constituido los asuntos de su competencia se dirimirán ante el Tribunal de Arbitraje del Estado, conforme a los términos establecidos en el artículo 91 de la presente Ley.
 
 #### CAPITULO SEGUNDO · De la competencia del Tribunal
 
-###### Art. 91o.
+###### Artículo 91o.
 
 El Tribunal de Arbitraje será competente:
 
@@ -942,11 +942,11 @@ V.- Para nombrar el personal necesario para el funcionamiento del mismo.
 
 #### CAPITULO TERCERO · Del Procedimiento
 
-###### Art. 92o.
+###### Artículo 92o.
 
 El procedimiento para resolver todas las controversias que sometan al Tribunal de Arbitraje, se reducirá a la presentación de la demanda respectiva, que deberá hacerse por escrito o verbalmente, por medio de comparecencia; a la respuesta que se dé en igual forma, y una sola audiencia en la que se presentarán pruebas y alegatos de las partes, y pronunciará resolución, salvo cuando a juicio del propio Tribunal se requiera la práctica de diligencias posteriores en cuyo caso se ordenará que se lleven a cabo y una vez efectuadas, se dictará la resolución que corresponda.
 
-###### Art. 93o.
+###### Artículo 93o.
 
 La demanda deberá contener:
 
@@ -962,59 +962,59 @@ V.- La indicación del lugar en que puedan obtenerse las pruebas que el demandan
 
 *REFORMADO, P.O. 10 DE JUNIO DE 2022*
 
-###### Art. 94o.
+###### Artículo 94o.
 
 La contestación de la demanda deberá reunir los mismos requisitos que ésta y será presentada en un término que no exceda de diez días hábiles contados a partir de la fecha en que aquella fuera notificada.
 
-###### Art. 95o.
+###### Artículo 95o.
 
 El Tribunal inmediatamente que reciba la contestación de la demanda o una vez transcurrido el plazo para contestar, ordenará la práctica de las diligencias que fueren necesarias, y citará a las partes y a los testigos para la audiencia de pruebas, alegatos y resolución.
 
-###### Art. 96o.
+###### Artículo 96o.
 
 Los trabajadores deberán comparecer por sí o por medio de sus representantes ante el Tribunal. Cuando sean demandados y no comparezcan en ninguna de las formas prescritas, se tendrá por probada la acción enderezada en su contra, salvo que comprueben su imposibilidad física para hacerlo.
 
-###### Art. 97o.
+###### Artículo 97o.
 
 Los funcionarios del Estado o del Municipio, podrá hacerse representar por medio de Apoderados que acrediten ese carácter mediante simple oficio.
 
-###### Art. 98o.
+###### Artículo 98o.
 
 Los Secretarios General y de Conflictos de la Organización de Burócratas al Servicio del Estado o Municipios, podrán tener el carácter de asesores de los trabajadores ante el Tribunal, o los miembros de la misma organización en que aquellos deleguen sus facultades, sin perjuicio del derecho del interesado de designar a cualquiera otra persona para que lo represente.
 
-###### Art. 99o.
+###### Artículo 99o.
 
 El Tribunal apreciará en conciencia las pruebas que se le presenten sin sujetarse a reglas fijas para su estimación y resolverá los asuntos a verdad sabida y buena fe guardada, debiendo expresar en su laudo las consideraciones que funden su decisión.
 
-###### Art. 100o.
+###### Artículo 100o.
 
 Cualquier incidente que se suscite con motivo de la personalidad de las partes o sus representantes; de la competencia del Tribunal; del interés del tercero sobre la nulidad de actuaciones y otros motivos análogos, será resuelto de plano de acuerdo con los principios a que se refiere el Artículo anterior.
 
-###### Art. 101o.
+###### Artículo 101o.
 
 Las notificaciones se harán personalmente a los interesados por los actuarios del tribunal, o mediante oficios enviados con acuse de recibo. Todos los términos correrán a partir del día siguiente a aquel en que se haga el emplazamiento, citación o notificación, y se contará en ellos el día de vencimiento.
 
-###### Art. 102o.
+###### Artículo 102o.
 
 El tribunal sancionará las faltas de respeto que se cometan, ya sea por escrito o en cualquier otra forma. Las sanciones consistirán en amonestaciones o multa. Esta no excederá de \$50.00 tratándose de trabajadores, ni de \$ 500.00 tratándose de funcionarios.
 
-###### Art. 103o.
+###### Artículo 103o.
 
 Toda compulsa de documentos deberá hacerse a costa de los interesados.
 
-###### Art. 104o.
+###### Artículo 104o.
 
 Los miembros del Tribunal de Arbitraje sólo podrán ser recusados sin causa. Son causas de recusación las señaladas para los miembros de la Junta Central de Conciliación y Arbitraje por la Ley Federal del Trabajo , y se calificarán en los términos que la misma Ley laboral señala.
 
-###### Art. 105o.
+###### Artículo 105o.
 
 La cuantía de las indemnizaciones que fije en todos los casos el Tribunal de Arbitraje estándose a este mismo ordenamiento por lo que se refiere a la tabla de valuaciones
 
-###### Art. 106o.
+###### Artículo 106o.
 
 Las resoluciones dictadas por el Tribunal de Arbitraje, serán inapelables, y serán cumplidas desde luego por las Autoridades correspondientes. La Tesorería General del Estado se atendrá a ellas para ordenar el pago del sueldo, indemnizaciones y demás que se deriven de la misma resolución. Para los efectos de este Artículo, el tribunal de arbitraje, una vez pronunciado el laudo, lo pondrá en conocimiento de todas las personas y Autoridades interesadas.
 
-###### Art. 107o.
+###### Artículo 107o.
 
 Las autoridades estarán obligadas a prestar auxilios al Tribunal de Arbitraje para hacer respetar sus resoluciones, cuando fueren requeridas para ello.
 

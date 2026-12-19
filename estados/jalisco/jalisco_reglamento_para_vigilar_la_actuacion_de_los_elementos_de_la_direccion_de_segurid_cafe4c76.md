@@ -175,7 +175,7 @@ II. El Programa de Exámenes de Integridad. Este programa será aplicado de mane
 
 Derogado.
 
-###### Art. 13.
+###### Artículo 13.
 
 Serán faltas graves cuya competencia corresponde a la Comisión de Honor y Justicia, las siguientes:
 

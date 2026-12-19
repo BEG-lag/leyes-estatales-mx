@@ -375,7 +375,7 @@ Las autoridades estatales y municipales, en el ámbito de sus respectivas compet
 
 #### CAPÍTULO SEGUNDO · Del Derecho a la Vida, a la Supervivencia y al Desarrollo
 
-###### Artículo14.
+###### Artículo 14.
 
 Las niñas, niños y adolescentes tienen derecho a que se les preserve la vida, a la supervivencia y al desarrollo.
 

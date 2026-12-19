@@ -136,7 +136,7 @@ f) Respeto a los derechos humanos reconocidos en la propia Constitución.
 
 Las instituciones de seguridad ciudadana deberán fomentar la participación ciudadana y la rendición de cuentas, así como el principio de proximidad gubernamental y el derecho a la buena administración.
 
-###### Artículo5.
+###### Artículo 5.
 
 La Seguridad Ciudadana es un proceso articulado, coordinado e impulsado por el Gobierno de la Ciudad, en colaboración con la Ciudadanía y las Alcaldías, para resguardar la libertad, los derechos y las garantías de las personas que habitan y transitan en la Ciudad, a fin de garantizar el orden y la convivencia pacífica, lo cual fortalece el estado de derecho a través de la prevención de los delitos y la erradicación de los diferentes tipos de violencia en todos los ámbitos de la vida colectiva de la Ciudad.
 

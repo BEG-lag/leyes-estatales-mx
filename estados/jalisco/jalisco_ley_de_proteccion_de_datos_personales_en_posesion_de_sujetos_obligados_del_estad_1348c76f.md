@@ -653,7 +653,7 @@ III. El uso, acceso o tratamiento no autorizado; o
 
 IV. El daño, la alteración o modificación no autorizada.
 
-###### Artículo39.
+###### Artículo 39.
 
 Deberes — Bitácora de vulneraciones de seguridad ocurridas.
 

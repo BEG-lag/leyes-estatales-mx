@@ -759,7 +759,7 @@ Al dictarse la medida cautelar de presentación periódica ante el Juez de Contr
 
 La presentación a que se refiere el párrafo anterior se hará sin perjuicio de que el imputado pueda ser requerido en cualquier momento por el juzgador.
 
-###### Artículo35 BIS J.
+###### Artículo 35 BIS J.
 
 Presentación ante otra autoridad.
 
@@ -1397,7 +1397,7 @@ Libertad por revisión de sentencia.
 
 Cuando por reconocimiento de inocencia del sentenciado o anulación de sentencia se resuelva la absolución del sentenciado, el Tribunal de Alzada que haya conocido remitirá la constancia de su resolución a la Dirección General y al Juez de Ejecución para que sin demora la ejecuten; así mismo, a la Procuraduría General de Justicia del Estado, para su conocimiento.
 
-###### Artículo81 BIS B.
+###### Artículo 81 BIS B.
 
 Disminución de penas.
 

@@ -1316,7 +1316,7 @@ XXII. Las demás que le confiera o instruya el Auditor Superior.
 
 *FRACCIÓN ADICIONADA, P.O. ALCANCE UNO DEL 06 DE FEBRERO DE 2024*
 
-###### Art. 19 BIS.
+###### Artículo 19 BIS.
 
 La persona Titular de la Dirección General de Administración y Finanzas para el ejercicio de sus facultades y atribuciones contará con las siguientes Direcciones:
 

@@ -1662,7 +1662,7 @@ Improcedencia de la Facultad de Verificación.
 
 1\. La verificación no procederá y no se admitirá en los supuestos de procedencia del recurso de revisión previstos en la presente Ley.
 
-###### Articulo125.
+###### Artículo 125.
 
 Requisitos de la Denuncia por Violaciones a la Ley.
 

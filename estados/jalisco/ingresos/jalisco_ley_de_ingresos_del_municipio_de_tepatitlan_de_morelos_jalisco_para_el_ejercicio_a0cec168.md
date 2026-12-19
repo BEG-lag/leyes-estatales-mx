@@ -1832,7 +1832,7 @@ La indebida autorización de licencias para inmuebles no urbanizados, de ninguna
 
 ##### SECCIÓN QUINTA · Alineamiento, designación de número oficial e inspección
 
-###### Artículo49.
+###### Artículo 49.
 
 Los contribuyentes a que se refiere el artículo 28 de esta Ley, pagarán, además, derechos por concepto de alineamiento, designación de número oficial e inspección. En el caso de alineamiento de propiedades en esquina o con varios frentes en vías públicas establecidas o por establecer cubrirán derechos por toda su longitud y se pagará la siguiente:
 

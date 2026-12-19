@@ -698,7 +698,7 @@ I. En los supuestos previstos en las fracciones I y II hasta con multa de 10 a 5
 
 II. Por las causas señaladas en las fracciones III, IV y V por tratarse de las personas que no son candidatos, pero forman parte de los órganos de representación ciudadana hasta con multa de 100 a 500 Unidades de Cuenta.
 
-###### Artículo27.
+###### Artículo 27.
 
 Para la individualización de las sanciones señaladas en los artículos precedentes, una vez acreditada la existencia de una infracción y su imputación, la autoridad deberá determinar la gravedad de las faltas considerando las circunstancias en que fueron cometidas, así como las atenuantes y agravantes que mediaron en la comisión de la falta, a fin de individualizar la sanción y, en su caso, el monto correspondiente, atendiendo a las reglas que establece la presente Ley.
 

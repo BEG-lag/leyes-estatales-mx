@@ -21,13 +21,13 @@ numbering_gaps:
 
 #### CAPÍTULO ÚNICO
 
-###### Art. 1.
+###### Artículo 1.
 
 Las disposiciones de esta Ley son de orden público e interés general y tienen por objeto regular los actos y procedimientos administrativos de las dependencias de la Administración Pública del Estado, de los órganos de la Administración Pública Municipal, de los organismos descentralizados estatales y municipales, así como los contratos administrativos que el Estado o sus Municipios celebren.
 
 Este ordenamiento no será aplicable a las materias de carácter fiscal, laboral y electoral, de responsabilidades de los servidores públicos, al ministerio público en ejercicio de sus funciones, ni a los conflictos que se susciten entre los integrantes de los ayuntamientos y juntas municipales, así como tampoco a la elección de autoridades auxiliares municipales.
 
-###### Art. 2.
+###### Artículo 2.
 
 Para efectos de esta Ley, se entiende por:
 
@@ -43,7 +43,7 @@ V. Contrato administrativo, acuerdo de voluntades entre una órgano y un particu
 
 VI. Norma jurídica, en forma genérica, las leyes o decretos en materia administrativa expedidos por la Legislatura del Estado; los reglamentos o acuerdos expedido por el Ejecutivo del Estado conforme las leyes antes referidas; y los bandos, reglamentos y acuerdos municipales.
 
-###### Art. 3.
+###### Artículo 3.
 
 Esta ley se aplicará en forma supletoria a las normas jurídicas respecto de los actos administrativos y procedimientos administrativos previstos en ellas. El Código de Procedimientos Civiles del Estado de Campeche se aplicará, a su vez, supletoriamente a esta ley, en lo conducente.
 
@@ -51,7 +51,7 @@ Esta ley se aplicará en forma supletoria a las normas jurídicas respecto de lo
 
 #### CAPÍTULO PRIMERO · DEL ACTO ADMINISTRATIVO
 
-###### Art. 4.
+###### Artículo 4.
 
 Son elementos y requisitos del acto administrativo:
 
@@ -79,35 +79,35 @@ XI. Mencionar los recursos que procedan para su impugnación, tratándose de act
 
 XII. Ser expedido decidiendo expresamente todos los puntos propuestos por las partes o establecidos por la norma jurídica.
 
-###### Art. 5.
+###### Artículo 5.
 
 Por la omisión o irregularidad de cualesquiera de los elementos o requisitos establecidos en las fracciones I a X del artículo 4 de la presente ley, el acto administrativo no podrá ser subsanado, pudiendo ser revocado de oficio por el superior jerárquico de la autoridad administrativa que lo haya emitido, o por ésta última, si tuviese el carácter de titular del órgano administrativo.
 
-###### Art. 6.
+###### Artículo 6.
 
 En el supuesto de las fracciones XI a XII del mencionado artículo 4, la omisión o irregularidad podrá ser subsanada por la misma autoridad administrativa que lo emitió con efectos retroactivos a la fecha de emisión, sin requerirse la emisión de un nuevo acto administrativo.
 
 #### CAPÍTULO SEGUNDO · DE LA EFICACIA DEL ACTO ADMINISTRATIVO
 
-###### Art. 7.
+###### Artículo 7.
 
 El acto administrativo será válido hasta en tanto su invalidez no haya sido declarada por una autoridad administrativa o jurisdiccional, según sea el caso.
 
-###### Art. 8.
+###### Artículo 8.
 
 El acto administrativo válido será eficaz y exigible a partir de que surta efectos la notificación legalmente efectuada. Se exceptúa de lo anterior el acto administrativo por el cual se otorgue un beneficio al particular, caso en el cual su cumplimiento será exigible por éste a la autoridad administrativa que lo emitió desde la fecha en que se dictó o aquélla que tenga señalada para iniciar su vigencia.
 
-###### Art. 9.
+###### Artículo 9.
 
 También quedan exceptuados los casos en virtud de los cuales se realicen actos administrativos de inspección, investigación o vigilancia conforme a las disposiciones de ésta u otras normas jurídicas, los cuales son exigibles a partir de la fecha en que la autoridad administrativa los efectúe.
 
-###### Art. 10.
+###### Artículo 10.
 
 Si el acto administrativo, conforme a la norma jurídica, requiere de la aprobación de órganos administrativos o autoridades administrativas distintos de la autoridad administrativa que lo emita, no tendrá eficacia sino hasta que dicha aprobación tenga lugar.
 
 #### CAPÍTULO TERCERO · DE LA EXTINCIÓN DEL ACTO ADMINISTRATIVO
 
-###### Art. 11.
+###### Artículo 11.
 
 El acto administrativo se extingue de pleno derecho, por las siguientes causas:
 
@@ -129,19 +129,19 @@ VII. Declaración de nulidad del mismo.
 
 #### CAPÍTULO PRIMERO · DISPOSICIONES GENERALES
 
-###### Art. 12.
+###### Artículo 12.
 
 Las disposiciones de este Título son aplicables a la actuación de los particulares ante las autoridades administrativas, así como a los actos a través de los cuales se ejerce la función administrativa.
 
-###### Art. 13.
+###### Artículo 13.
 
 La actuación administrativa en el procedimiento se desarrollará con arreglo a los principios de igualdad, audiencia, economía, celeridad, eficacia, legalidad, publicidad y buena fe.
 
-###### Art. 14.
+###### Artículo 14.
 
 El procedimiento administrativo podrá iniciarse de oficio o a petición de parte interesada.
 
-###### Art. 15.
+###### Artículo 15.
 
 La autoridad administrativa no podrá exigir más formalidades que las expresamente previstas en la norma jurídica.
 
@@ -161,7 +161,7 @@ El escrito deberá estar firmado por el interesado, o por su representante legí
 
 El promovente deberá adjuntar a su escrito los documentos que acrediten su personalidad, así como los que, en cada caso, sean requeridos en la norma jurídica.
 
-###### Art. 16.
+###### Artículo 16.
 
 Salvo que en la norma jurídica exista diversa disposición respecto del trámite:
 
@@ -171,7 +171,7 @@ II. Los documentos originales se podrán acompañar de una copia simple, para qu
 
 III. Los permisos, registros, licencias y, en general, cualquier otro documento expedido por el órgano administrativo ante el cual se presente la solicitud, o aquellos documentos que con motivo de diversa solicitud o por cualquier otra causa ya hubieren sido presentados ante el mismo órgano o autoridad administrativa, no requerirán de ser acompañados a la solicitud bastando solamente que el interesado señale en su escrito los datos que permitan la identificación de esos documentos en el archivo del órgano.
 
-###### Art. 17.
+###### Artículo 17.
 
 La autoridad administrativa, en sus relaciones con los particulares, tendrá las siguientes obligaciones:
 
@@ -195,7 +195,7 @@ IX. Tratar con respeto a los particulares y facilitarles el ejercicio de sus der
 
 X. Dictar resolución expresa, dentro del plazo fijado por la norma jurídica o esta ley, sobre cuantas peticiones le formulen; así como en los procedimientos iniciados de oficio, cuya instrucción y resolución afecte a terceros.
 
-###### Art. 18.
+###### Artículo 18.
 
 Salvo que en la norma jurídica se establezca otro plazo, no podrá exceder de tres meses el plazo para que la autoridad administrativa resuelva lo que corresponda. Transcurrido el plazo aplicable, sin que la resolución se haya emitido, se tendrá como emitida en sentido negativo al promovente, a menos que en la norma jurídica se prevea lo contrario.
 
@@ -203,7 +203,7 @@ La autoridad administrativa, a petición del interesado, deberá expedir constan
 
 En el caso de que se recurra la negativa por falta de resolución, y en segunda instancia a su vez no se resuelva dentro del término previsto en esta ley, se entenderá confirmada en sentido negativo.
 
-###### Art. 19.
+###### Artículo 19.
 
 Cuando los escritos que presenten los interesados no contengan los datos o no cumplan con los requisitos aplicables, la autoridad administrativa deberá prevenir al interesado, por escrito y por una sola vez, para que subsane la omisión, dentro del término de cinco días hábiles, contados a partir del día siguiente a aquel en que se haya realizado la notificación; transcurrido el plazo correspondiente sin desahogar la prevención, se desechará el trámite.
 
@@ -211,29 +211,29 @@ Salvo que la norma jurídica disponga otro plazo, la prevención de información
 
 De no realizarse la prevención mencionada en el párrafo anterior dentro del plazo aplicable, no se podrá desechar el trámite argumentando que está incompleto. En el supuesto de que el requerimiento de información se haga en tiempo, el plazo para que la autoridad administrativa resuelva el trámite se suspenderá y se reanudará a partir del día hábil inmediato siguiente a aquel en el que el interesado conteste.
 
-###### Art. 20.
+###### Artículo 20.
 
 Salvo disposición expresa en contrario, los plazos para que la autoridad administrativa conteste, empezarán a correr al día hábil inmediato siguiente a la presentación del escrito correspondiente.
 
-###### Art. 21.
+###### Artículo 21.
 
 El procedimiento administrativo continuará de oficio, sin perjuicio del impulso que puedan darle los interesados. En caso de corresponderles a estos últimos y no lo hicieren, operará la caducidad en los términos previstos en esta ley.
 
 #### CAPÍTULO SEGUNDO · DE LOS INTERESADOS
 
-###### Art. 22.
+###### Artículo 22.
 
 Los promoventes con capacidad de ejercicio podrán actuar por sí o por medio de representante o apoderado legítimo. La representación de las personas físicas o morales, ante la autoridad administrativa para formular solicitudes, participar en el procedimiento administrativo, interponer recursos, desistirse y renunciar a derechos, deberá acreditarse mediante instrumento público, y en el caso de personas físicas, podrán hacerlo mediante carta-poder firmada ante dos testigos y ratificadas las firmas del otorgante y testigos ante fedatario público.
 
 Sin perjuicio de lo anterior, el interesado o su representante legítimo, mediante escrito firmado, podrá autorizar a la persona o personas que estime pertinente para oír y recibir notificaciones, realizar trámites, gestiones y comparecencias que fueren necesarios para la tramitación del procedimiento, incluyendo la interposición de recursos administrativos.
 
-###### Art. 23.
+###### Artículo 23.
 
 Cuando en una solicitud, escrito o comunicación fungieren varios interesados, las actuaciones a que den lugar se efectuarán con el representante común o interesado que expresamente hayan señalado y, en su defecto, con el que figure en primer término.
 
 #### CAPÍTULO TERCERO · DE LOS IMPEDIMENTOS, EXCUSAS Y RECUSACIONES
 
-###### Art. 24.
+###### Artículo 24.
 
 Todo autoridad administrativa estará impedida para intervenir o conocer de un procedimiento administrativo cuando:
 
@@ -251,61 +251,61 @@ VI. Tenga relación de servicio, sea cual fuera su naturaleza, con las personas 
 
 VII. Por cualquier otra causa prevista en la norma jurídica.
 
-###### Art. 25.
+###### Artículo 25.
 
 La autoridad administrativa que se encuentre en alguna de las causales de impedimento señaladas en el artículo anterior, tan pronto tenga conocimiento de la misma, se excusará de intervenir en el procedimiento y lo comunicará a su superior inmediato, quien resolverá lo conducente dentro de los tres días siguientes.
 
 Cuando hubiere otro servidor público con competencia, el superior jerárquico turnará el asunto a éste y, de no haberlo, dispondrá que el servidor público que se hubiere excusado resuelva bajo la supervisión de dicho superior.
 
-###### Art. 26.
+###### Artículo 26.
 
 La intervención del servidor público en el que concurra cualesquiera de los impedimentos a que se refiere el artículo 24 de esta ley, no implicará necesariamente la invalidez de los actos administrativos en que haya intervenido, pero dará lugar a responsabilidad administrativa.
 
-###### Art. 27.
+###### Artículo 27.
 
 El superior jerárquico que tenga conocimiento de que alguno de sus subalternos se encuentra en alguna de las causales de impedimento a que se refiere el artículo 24 de la presente ley, de inmediato le ordenará que se inhiba de todo conocimiento.
 
-###### Art. 28.
+###### Artículo 28.
 
 Cuando el servidor público no se inhibiere a pesar de existir alguno de los impedimentos expresados, en cualquier momento de la tramitación del procedimiento, el interesado podrá promover la recusación.
 
-###### Art. 29.
+###### Artículo 29.
 
 La recusación se planteará por escrito ante el superior jerárquico del recusado, expresando la causa o causas en que se funda, acompañando al mismo las pruebas pertinentes; de dicho escrito y sus anexos se dará vista al servidor público recusado para que, dentro de las veinticuatro horas siguientes a la en que tenga lugar la vista, manifieste también por escrito lo que considere pertinente. El superior resolverá en el plazo de tres días lo que conforme a derecho sea procedente. De no producirse la manifestación se tendrá por cierta la existencia del impedimento.
 
-###### Art. 30.
+###### Artículo 30.
 
 Contra las resoluciones adoptadas en materia de impedimentos, excusas y recusaciones no cabrá recurso alguno.
 
 #### CAPÍTULO CUARTO · DE LOS TÉRMINOS Y PLAZOS
 
-###### Art. 31.
+###### Artículo 31.
 
 Las actuaciones y diligencias administrativas sólo se practicarán en días y horas hábiles. Son días hábiles todos los de la semana con excepción de sábados y domingos. En los términos fijados en días no se contarán los inhábiles, salvo disposición en contrario. Son días inhábiles los fijados por la Ley Federal del Trabajo, así como todos aquellos otros en los que se suspendan las labores del órgano administrativo.
 
 Los términos podrán suspenderse por causa de fuerza mayor o caso fortuito, debidamente fundada y motivada por la autoridad administrativa. En caso de urgencia, o de existir causa justificada, o cuando la persona con quien se vaya a practicar la actuación o diligencia realice actividades objeto de investigación en días y horas inhábiles, la autoridad administrativa podrá, de oficio o a petición de parte interesada, habilitarlos.
 
-###### Art. 32.
+###### Artículo 32.
 
 En los plazos establecidos por períodos se computarán todos los días; cuando se fijen por mes o por año se entenderá que el plazo concluye transcurridos treinta días o trescientos sesenta y cinco días, respectivamente, contados a partir del día siguiente de la fecha en que se notifique el acuerdo o resolución en que se fije dicho plazo.
 
 Si el último día del plazo o la fecha determinada son inhábiles o las oficinas ante las que se vaya a hacer el trámite permanecen cerradas durante el horario normal de labores, se prorrogará el plazo hasta el siguiente día hábil.
 
-###### Art. 33.
+###### Artículo 33.
 
 Las diligencias o actuaciones del procedimiento administrativo se efectuarán conforme a los horarios de labores de las oficinas administrativas de la respectiva dependencia o entidad; una diligencia iniciada en día y hora hábiles podrá concluirse en día y hora inhábil sin afectar su validez, siempre y cuando no se interrumpa la actuación o diligencia.
 
-###### Art. 34.
+###### Artículo 34.
 
 Sin perjuicio de lo establecido en la norma jurídica, la autoridad administrativa, de oficio o a petición de parte interesada, podrá ampliar los términos y plazos establecidos, sin que dicha ampliación exceda en ningún caso de la mitad del plazo previsto originalmente, cuando así lo exija el asunto y no se perjudiquen los derechos de los interesados o de terceros.
 
-###### Art. 35.
+###### Artículo 35.
 
 A falta de términos o plazos establecidos en la norma jurídica para la realización de trámites, la autoridad administrativa podrá conceder un término que no excederá de cinco días hábiles.
 
 #### CAPÍTULO QUINTO · DE LAS NOTIFICACIONES
 
-###### Art. 36.
+###### Artículo 36.
 
 Las notificaciones, citatorios, emplazamientos y requerimientos podrán realizarse:
 
@@ -329,21 +329,21 @@ De las diligencias en que conste la notificación, el notificador tomará razón
 
 Cuando las leyes respectivas así lo determinen, y se desconozca el domicilio de los titulares de los derechos afectados, tendrá efectos de notificación personal la segunda publicación del acto respectivo en el Periódico Oficial del Estado.
 
-###### Art. 38.
+###### Artículo 38.
 
 Los plazos empezarán a correr a partir del día siguiente a aquel en que haya tenido lugar la notificación. Se tendrá como fecha de notificación por medio del personal del órgano administrativo la que conste en la copia del oficio, o en la libreta de registro o boleta de constancia de recepción; y, por correo registrado, la que conste en el acuse de recibo. En las notificaciones por telefax u otros medios electrónicos se tendrá como fecha de notificación la de la fecha de su envío y en las realizadas por medio de edictos se tendrá la de la última publicación en el Periódico Oficial del Estado.
 
-###### Art. 39.
+###### Artículo 39.
 
 Toda notificación deberá efectuarse en el plazo máximo de diez días, a partir de la emisión de la resolución o acto que se notifique, y deberá contener el texto íntegro del acto o resolución, así como el fundamento legal en que se apoye, con la indicación de si es o no definitivo en la vía administrativa y, en su caso, la expresión del recurso administrativo que contra la misma proceda, autoridad administrativa ante la cual deberá de presentarse y plazo para su interposición.
 
 #### CAPÍTULO SEXTO · DE LA IMPUGNACIÓN DE LAS NOTIFICACIONES
 
-###### Art. 40.
+###### Artículo 40.
 
 Las notificaciones irregularmente practicadas surtirán efectos a partir de la fecha en que se haga la manifestación expresa por el interesado o su representante legal de conocer su contenido o se interponga el recurso correspondiente.
 
-###### Art. 41.
+###### Artículo 41.
 
 El afectado podrá impugnar los actos administrativos recurribles que no hayan sido notificados o no se hubieren apegado a lo dispuesto en esta ley, conforme a las siguientes reglas:
 
@@ -365,7 +365,7 @@ VIII. Si se resuelve que la notificación fue legalmente practicada y, como cons
 
 #### CAPÍTULO SÉPTIMO · DE LA INICIACIÓN DEL PROCEDIMIENTO ADMINISTRATIVO
 
-###### Art. 42.
+###### Artículo 42.
 
 Los escritos dirigidos a la autoridad administrativa deberán presentarse directamente en sus oficinas autorizadas para tales efectos y, en su caso, conforme lo previsto por esta Ley, en las oficinas de correos, mediante mensajería o telefax. El escrito inicial de impugnación, deberá presentarse precisamente en las oficinas administrativas antes referidas.
 
@@ -373,63 +373,63 @@ Cuando un escrito sea presentado ante una autoridad administrativa incompetente,
 
 Los escritos recibidos por correo registrado se considerarán presentados en las fechas que indique el sello fechador de la oficina de correos. Para tal efecto, se agregará al expediente el sobre sin destruir en donde aparezca el sello fechador.
 
-###### Art. 43.
+###### Artículo 43.
 
 En ningún caso se podrán rechazar los escritos en las unidades de recepción de documentos. Cuando en cualquier etapa del procedimiento se considere que alguno de los actos no reúne los requisitos necesarios, la autoridad administrativa lo pondrá en conocimiento de la parte interesada, concediéndole un plazo de cinco días para su cumplimiento. Al interesado que no cumpla con lo dispuesto en este artículo, se le podrá declarar la caducidad del ejercicio de su derecho, en los términos previstos en la presente ley.
 
-###### Art. 44.
+###### Artículo 44.
 
 Iniciado el procedimiento, la autoridad administrativa podrá adoptar las medidas provisionales establecidas en la norma jurídica y, en su caso, en la presente ley para asegurar la eficacia de la resolución que pudiera recaer, si existieren suficientes elementos de juicio para ello.
 
-###### Art. 45.
+###### Artículo 45.
 
 El superior jerárquico de la autoridad administrativa ante quien se inicie o se tramite cualquier procedimiento administrativo, de oficio o a petición de parte interesada, podrán disponer su acumulación. Contra el acuerdo de acumulación no procederá recurso alguno.
 
 #### CAPÍTULO OCTAVO · DE LA TRAMITACIÓN
 
-###### Art. 46.
+###### Artículo 46.
 
 En el despacho de los expedientes se guardará y respetará el orden riguroso de tramitación en asuntos de la misma naturaleza; la alteración del orden sólo podrá realizarse cuando exista causa debidamente justificada de la que quede constancia. El incumplimiento a lo anterior será causa de responsabilidad del servidor público infractor.
 
-###### Art. 47.
+###### Artículo 47.
 
 Las cuestiones incidentales que se susciten durante el proceso no suspenderán la tramitación del mismo, en la inteligencia que de existir un procedimiento incidental de recusación, éste deberá resolverse antes de dictarse resolución definitiva.
 
-###### Art. 48.
+###### Artículo 48.
 
 Los incidentes se tramitarán por escrito dentro de los cinco días siguientes a la notificación del acto que lo motive, en el que el interesado expresará lo que a su derecho conviniere, y ofrecerá las pruebas que estime pertinentes, fijando los puntos sobre los que versen. Una vez desahogadas, en su caso, las pruebas que hubiere ofrecido, en el término que se fije y que no excederá de diez días, la autoridad administrativa resolverá el incidente planteado.
 
-###### Art. 49.
+###### Artículo 49.
 
 Los actos necesarios para la determinación, conocimiento y comprobación de los hechos en virtud de los cuales deba pronunciarse resolución, se realizarán de oficio por la autoridad administrativa que tramite el procedimiento.
 
-###### Art. 50.
+###### Artículo 50.
 
 En los procedimientos administrativos se admitirán toda clase de pruebas, excepto la confesional de las autoridades. No se considerará comprendida en esta prohibición la petición de informes a las autoridades administrativas, respecto de hechos que consten en sus expedientes o de documentos agregados a ellos. La autoridad de oficio podrá allegarse los medios de prueba que considere necesarios.
 
 La autoridad administrativa ante quien se tramite un procedimiento administrativo, acordará sobre la admisibilidad de las pruebas ofrecidas. Sólo podrá rechazar las pruebas propuestas por los interesados cuando no fuesen ofrecidas conforme a derecho, no tengan relación con el fondo del asunto, sean improcedentes e innecesarias o contrarias a la moral y al derecho. La resolución de inadmisibilidad deberá estar debidamente fundada y motivada.
 
-###### Art. 51.
+###### Artículo 51.
 
 El desahogo de las pruebas admitidas se realizará dentro de un plazo no menor a tres ni mayor de quince días, contados a partir del día siguiente al de su admisión. Si se ofrecieren pruebas que ameriten ulterior desahogo, se concederá para ese efecto un plazo no menor de ocho ni mayor de quince días para tal efecto. Las pruebas supervenientes podrán presentarse siempre que no se haya emitido la resolución definitiva.
 
-###### Art. 52.
+###### Artículo 52.
 
 La autoridad administrativa notificará a los interesados, con una anticipación de tres días, el inicio de las actuaciones necesarias para el desahogo de las pruebas que hayan sido admitidas.
 
-###### Art. 53.
+###### Artículo 53.
 
 Cuando la norma jurídica así lo establezca o se juzgue necesario, la autoridad administrativa solicitará los informes u opiniones requeridos para resolver el asunto, citándose el precepto que lo exija o motivando, en su caso, la conveniencia de solicitarlos.
 
-###### Art. 54.
+###### Artículo 54.
 
 Los informes u opiniones solicitados a otras autoridades administrativas o entes públicos podrán ser obligatorios o facultativos, vinculantes o no. Salvo disposición legal en contrario, los informes y opiniones serán facultativos y no vinculantes a la autoridad administrativa que los solicitó y deberán incorporarse al expediente.
 
-###### Art. 55.
+###### Artículo 55.
 
 A quien se le solicite un informe u opinión deberá emitirlo dentro del plazo de quince días, salvo disposición que establezca otro plazo. Si transcurrido el plazo a que se refiere el párrafo anterior, no se recibiere el informe u opinión, cuando se trate de informes u opiniones obligatorios o vinculantes, se entenderá que no existe objeción a las pretensiones del interesado.
 
-###### Art. 56.
+###### Artículo 56.
 
 Concluida la tramitación del procedimiento administrativo, y antes de dictar resolución, se pondrán las actuaciones a disposición de los interesados para que, en su caso, formulen alegatos, los que serán tomados en cuenta por la autoridad administrativa competente al dictar la resolución.
 
@@ -437,7 +437,7 @@ Los interesados en un plazo no inferior a cinco días ni superior a diez podrán
 
 #### CAPÍTULO NOVENO · DE LA CONCLUSIÓN DEL PROCEDIMIENTO ADMINISTRATIVO
 
-###### Art. 57.
+###### Artículo 57.
 
 El procedimiento administrativo concluye por:
 
@@ -453,11 +453,11 @@ V. Imposibilidad material de continuarlo por causas supervenientes; y
 
 VI. Convenio de las partes, siempre y cuando no sea contrario a la norma jurídica, ni verse sobre materias que no sean susceptibles de transacción y tengan por objeto satisfacer el interés público, con el alcance, efectos y régimen jurídico específico que en cada caso prevea la disposición que lo regula.
 
-###### Art. 58.
+###### Artículo 58.
 
 Todo interesado podrá desistirse de su solicitud o renunciar a sus derechos, cuando éstos no sean de orden e interés públicos. Si el escrito de iniciación se hubiere formulado por dos o más interesados, el desistimiento o la renuncia sólo procederá respecto de aquél que lo hubiese formulado.
 
-###### Art. 59.
+###### Artículo 59.
 
 La resolución que ponga fin al procedimiento decidirá todas las cuestiones planteadas por los interesados y, de oficio, las derivadas del mismo.
 
@@ -465,7 +465,7 @@ En los procedimientos tramitados a solicitud del interesado, la resolución ser�
 
 En la redacción de la resolución se expresará el lugar y fecha de su emisión, así como el nombre y cargo de la autoridad que resuelve; y, en forma sucinta, en párrafos separados y numerados, la relación de los hechos expuestos en la solicitud del interesado; en su caso, la relación de las pruebas ofrecidas, admitidas y desahogadas; en su caso, los informes y opiniones rendidos por otras autoridades administrativas o entes públicos; las razones y fundamentos jurídicos en que se sustente la resolución y la determinación final de la autoridad administrativa.
 
-###### Art. 60.
+###### Artículo 60.
 
 En los procedimientos iniciados a instancia del interesado, cuando se produzca su paralización por causas imputables al mismo, la autoridad administrativa le prevendrá que, transcurridos tres meses, se producirá la caducidad del mismo.
 
@@ -475,7 +475,7 @@ La caducidad no producirá por sí misma la prescripción de las acciones del pa
 
 Cuando se trate de procedimientos iniciados de oficio se entenderán caducados, y se procederá al archivo de las actuaciones, a solicitud de parte interesada o de oficio, en el plazo de treinta días contados a partir de la fecha de expiración del plazo para dictar resolución.
 
-###### Art. 61.
+###### Artículo 61.
 
 En aquellos casos en que medie una situación de emergencia o urgencia, debidamente fundada y motivada, la autoridad administrativa podrá emitir el acto administrativo sin sujetarse a los requisitos y formalidades previstos en esta ley, respetando en todo caso las garantías individuales.
 
@@ -483,29 +483,29 @@ En aquellos casos en que medie una situación de emergencia o urgencia, debidame
 
 #### CAPÍTULO ÚNICO
 
-###### Art. 62.
+###### Artículo 62.
 
 Las autoridades administrativas, para comprobar el cumplimiento de las normas jurídicas podrán llevar a cabo visitas de verificación, mismas que podrán ser ordinarias o extraordinarias; las primeras se efectuarán en días y horas hábiles y las segundas en cualquier tiempo.
 
-###### Art. 63.
+###### Artículo 63.
 
 Los verificadores, para practicar visitas, deberán estar provistos de orden escrita, con firma autógrafa de la autoridad administrativa que la expida, en la que deberá precisarse el lugar o zona que ha de verificarse, el objeto de la visita, el alcance que deba tener y la norma jurídica que la fundamente.
 
-###### Art. 64.
+###### Artículo 64.
 
 Los propietarios, responsables, encargados u ocupantes de establecimientos, objeto de verificación, estarán obligados a permitir el acceso y dar facilidades e informes a los verificadores para el desarrollo de su labor.
 
-###### Art. 65.
+###### Artículo 65.
 
 Al iniciar la visita, el verificador deberá exhibir credencial vigente con fotografía, expedida por autoridad administrativa competente, que lo acredite para desempeñar dicha función, así como la orden expresa a la que se refiere el artículo 63 de la presente ley, de la que deberá dejar copia al propietario, responsable, encargado u ocupante del establecimiento.
 
-###### Art. 66.
+###### Artículo 66.
 
 De toda visita de verificación se levantará acta circunstanciada, en presencia de dos testigos propuestos por la persona con quien se entienda la diligencia, o por el verificador si aquélla se hubiere negado a proponerlos.
 
 De toda acta se dejará copia a la persona con quien se entienda la diligencia, aunque se niegue a firmar el acta, lo que no afectará la validez de la diligencia ni del documento de que se trate, siempre y cuando el verificador haga constar tal circunstancia en la propia acta.
 
-###### Art. 67.
+###### Artículo 67.
 
 En las actas se hará constar:
 
@@ -527,11 +527,11 @@ VIII. La declaración del visitado, si quisiera hacerla; y
 
 IX. El nombre y firma de quienes intervinieron en la diligencia incluyendo los de quien la hubieren llevado a cabo. Si se negaren a firmar el visitado o su representante legal, ello no afectará la validez del acta, debiendo el verificador asentar la razón relativa.
 
-###### Art. 68.
+###### Artículo 68.
 
 El visitado, podrá formular observaciones en el acto de la diligencia y ofrecer pruebas en relación a los hechos contenidos en ella o bien, por escrito, hacer uso de tal derecho dentro de los cinco días hábiles siguientes a la fecha en que el acta de verificación se hubiere levantado.
 
-###### Art. 69.
+###### Artículo 69.
 
 La autoridad administrativa podrá, de conformidad con la norma jurídica, verificar bienes, personas y vehículos de transporte con el objeto de comprobar el cumplimiento de la misma, para lo cual se deberán cumplir, en lo conducente, las formalidades previstas para las visitas de verificación.
 
@@ -539,7 +539,7 @@ La autoridad administrativa podrá, de conformidad con la norma jurídica, verif
 
 #### CAPÍTULO ÚNICO
 
-###### Art. 70.
+###### Artículo 70.
 
 Las sanciones administrativas por infracción a las disposiciones de una norma jurídica deberán estar previstas en ésta y podrán consistir en:
 
@@ -557,15 +557,15 @@ VI. Clausura temporal o permanente, parcial o total; y
 
 VII. Las demás que señale la correspondiente norma jurídica.
 
-###### Art. 71.
+###### Artículo 71.
 
 Sin perjuicio de lo establecido en la norma jurídica, en caso de reincidencia se duplicará la multa impuesta por la infracción anterior, sin que su monto exceda del doble del máximo señalado en la norma jurídica.
 
-###### Art. 72.
+###### Artículo 72.
 
 Para imponer una sanción, la autoridad administrativa deberá notificar previamente al infractor del inicio del procedimiento, para que éste dentro de los quince días hábiles siguientes exponga lo que a su derecho convenga y, en su caso aporte las pruebas con que cuente.
 
-###### Art. 73.
+###### Artículo 73.
 
 La autoridad administrativa fundará y motivará su resolución, considerando:
 
@@ -577,33 +577,33 @@ III. La gravedad de la infracción; y
 
 IV. La reincidencia del infractor.
 
-###### Art. 74.
+###### Artículo 74.
 
 Una vez oído el infractor y desahogadas las pruebas ofrecidas y admitidas, se procederá, dentro de los diez días hábiles siguientes, a dictar por escrito la resolución que proceda, la cual le será notificada en la forma prevista por el artículo 36 de esta ley.
 
-###### Art. 75.
+###### Artículo 75.
 
 Las autoridades competentes harán uso de las medidas legales necesarias, incluyendo el auxilio de la fuerza pública, para lograr la ejecución de las sanciones y medidas de seguridad que procedan.
 
-###### Art. 76.
+###### Artículo 76.
 
 Las sanciones administrativas podrán imponerse en más de una de las modalidades previstas en el artículo 70 de esta ley, salvo el arresto.
 
-###### Art. 77.
+###### Artículo 77.
 
 Cuando en una misma acta se hagan constar diversas infracciones, en la resolución respectiva, las multas se determinarán separadamente así como el monto total de todas ellas.
 
 Cuando en una misma acta se comprenda a dos o más infractores, a cada uno de ellos se le impondrá la sanción que corresponda.
 
-###### Art. 78.
+###### Artículo 78.
 
 Las sanciones por infracciones administrativas se impondrán sin perjuicio de las penas que correspondan a los delitos o responsabilidades civiles en que, en su caso, incurran los infractores.
 
-###### Art. 79.
+###### Artículo 79.
 
 La facultad de la autoridad para imponer sanciones administrativas prescribe en cinco años. Los términos de la prescripción serán continuos y se contarán desde el día en que se cometió la falta o infracción administrativa si fuere consumada o, desde que cesó si fuere continua.
 
-###### Art. 80.
+###### Artículo 80.
 
 Cuando el infractor impugnare los actos de la autoridad administrativa se interrumpirá la prescripción hasta en tanto la resolución definitiva que se dicte no admita ulterior recurso.
 
@@ -613,11 +613,11 @@ Los interesados podrán hacer valer la prescripción por vía de excepción, y l
 
 #### CAPÍTULO ÚNICO
 
-###### Art. 81.
+###### Artículo 81.
 
 Se consideran medidas de seguridad las disposiciones que dicte la autoridad administrativa para proteger la salud y la seguridad públicas. Las medidas de seguridad se establecerán en cada caso por la norma jurídica.
 
-###### Art. 82.
+###### Artículo 82.
 
 La autoridad administrativa con base en los resultados de la visita de verificación o del informe de la misma, podrá dictar medidas de seguridad para corregir las irregularidades que se hubiesen encontrado, notificándolas al interesado y otorgándole un plazo adecuado para su realización. Dichas medidas tendrán la duración estrictamente necesaria para la corrección de las irregularidades respectivas.
 
@@ -625,19 +625,19 @@ La autoridad administrativa con base en los resultados de la visita de verificac
 
 #### CAPÍTULO ÚNICO
 
-###### Art. 83.
+###### Artículo 83.
 
 Los interesados, afectados por los actos y resoluciones de las autoridades administrativas que pongan fin al procedimiento administrativo, a una instancia o resuelvan un expediente, podrán interponer el recurso de revisión o el juicio previsto en el Código de Procedimientos Contencioso-Administrativos del Estado de Campeche.
 
-###### Art. 84.
+###### Artículo 84.
 
 La oposición a los actos de trámite en un procedimiento administrativo deberá alegarse por los interesados durante dicho procedimiento, para su consideración, en la resolución que ponga fin al mismo. La oposición a tales actos de trámite se hará valer en todo caso al impugnar la resolución definitiva.
 
-###### Art. 85.
+###### Artículo 85.
 
 El plazo para interponer el recurso de revisión será de quince días hábiles contados a partir del día siguiente a aquél en que hubiere ocurrido la notificación de la resolución que se recurra.
 
-###### Art. 86.
+###### Artículo 86.
 
 El escrito de interposición del recurso de revisión deberá presentarse ante la autoridad administrativa que emitió el acto impugnado y será resuelto por su superior jerárquico, salvo que el acto impugnado provenga del titular del órgano administrativo, en cuyo caso será resuelto por él mismo. Dicho escrito deberá expresar:
 
@@ -653,7 +653,7 @@ V. En su caso, copia de la resolución o acto que se impugna y de la notificaci�
 
 VI. Las pruebas que ofrezca, que tengan relación inmediata y directa con la resolución o acto impugnado debiendo acompañar las documentales con que cuente, incluidas las que acrediten su personalidad cuando actúen en nombre de otro o de personas morales.
 
-###### Art. 87.
+###### Artículo 87.
 
 La interposición del recurso suspenderá la ejecución del acto administrativo o resolución impugnada, siempre y cuando:
 
@@ -669,7 +669,7 @@ V. Tratándose de multas, el recurrente garantice el crédito fiscal en cualesqu
 
 La autoridad administrativa deberá acordar, en su caso, la suspensión o la denegación de la suspensión dentro de los cinco días hábiles siguientes a su interposición, en cuyo defecto se entenderá otorgada la suspensión.
 
-###### Art. 88.
+###### Artículo 88.
 
 El recurso se tendrá por no interpuesto y se desechará sin más trámite cuando:
 
@@ -679,7 +679,7 @@ II. No se haya acompañado, al escrito de interposición, la documentación que 
 
 III. No aparezca suscrito por quien deba hacerlo.
 
-###### Art. 89.
+###### Artículo 89.
 
 Se desechará por improcedente el recurso:
 
@@ -693,7 +693,7 @@ IV. Contra actos o resoluciones consentidas expresamente; y
 
 V. Cuando se esté tramitando ante los tribunales algún recurso o defensa legal interpuesto por el promovente, que pueda tener por efecto modificar, revocar o nulificar el acto o resolución respectiva.
 
-###### Art. 90.
+###### Artículo 90.
 
 Será sobreseído el recurso cuando:
 
@@ -709,7 +709,7 @@ V. Por falta de objeto o materia del acto o resolución impugnada; y
 
 VI. No se probare la existencia del acto o resolución impugnada.
 
-###### Art. 91.
+###### Artículo 91.
 
 La autoridad administrativa encargada de resolver el recurso podrá:
 
@@ -721,7 +721,7 @@ III. Declarar la inexistencia, nulidad o anulabilidad del acto impugnado o revoc
 
 IV. Modificar u ordenar la modificación del acto o resolución impugnada o dictar u ordenar expedir uno nuevo que lo sustituya, cuando el recurso interpuesto sea total o parcialmente resuelto a favor del recurrente.
 
-###### Art. 92.
+###### Artículo 92.
 
 La resolución del recurso se fundará en derecho y examinará todos y cada uno de los agravios hechos valer por el recurrente teniendo la autoridad la facultad de invocar hechos notorios; pero cuando uno de los agravios sea suficiente para desvirtuar la validez del acto impugnado bastará con el examen de dicho punto.
 
@@ -731,21 +731,21 @@ Igualmente, deberá dejar sin efectos legales el acto o resolución impugnada cu
 
 Si la resolución ordena realizar un determinado acto administrativo o iniciar la reposición del procedimiento, deberá cumplirse en un plazo de cuatro meses.
 
-###### Art. 93.
+###### Artículo 93.
 
 No se podrán revocar o modificar los actos administrativos en la parte no impugnada por el recurrente. La resolución expresará con claridad los actos o resoluciones que se modifiquen y si la modificación es parcial, se precisará ésta.
 
-###### Art. 94.
+###### Artículo 94.
 
 El recurrente podrá esperar la resolución expresa o impugnar en cualquier tiempo la presunta confirmación del acto administrativo impugnado.
 
-###### Art. 95.
+###### Artículo 95.
 
 La autoridad administrativa podrá dejar sin efectos un requerimiento o una sanción, de oficio o a petición de parte interesada, cuando se trate de un error manifiesto o el particular demuestre que ya había dado cumplimiento con anterioridad.
 
 La tramitación de la declaración no constituirá recurso, ni suspenderá el plazo para la interposición de éste, y tampoco suspenderá la ejecución del acto administrativo.
 
-###### Art. 96.
+###### Artículo 96.
 
 Cuando hayan de tenerse en cuenta nuevos hechos o documentos que no obren en el expediente original derivado del acto administrativo impugnado, se pondrá de manifiesto a los interesados para que, en un plazo no inferior a cinco ni superior a diez días hábiles, formulen sus alegatos y presenten los documentos que estime procedentes.
 

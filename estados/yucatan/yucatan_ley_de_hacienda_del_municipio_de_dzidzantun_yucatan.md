@@ -2524,7 +2524,7 @@ Las unidades de transparencia podrán exceptuar el pago de reproducción y enví
 
 #### CAPÍTULO XII · Derechos por los Servicios de Agua Potable
 
-###### Articulo126 Bis.
+###### Artículo 126 Bis.
 
 Por los servicios correspondientes al servicio de estadía en el muelle municipal se causará y pagará la cantidad de:
 

@@ -986,7 +986,7 @@ I.- Hasta 160,000 m² | \$ 40.00 por m²
 
 II.- Más de 160,000 m² excedentes | \$ 45.00 por m²
 
-###### Artículo34.
+###### Artículo 34.
 
 Por la revisión de la documentación de construcciones de régimen de condominio, se causarán derechos de acuerdo con su tipo:
 

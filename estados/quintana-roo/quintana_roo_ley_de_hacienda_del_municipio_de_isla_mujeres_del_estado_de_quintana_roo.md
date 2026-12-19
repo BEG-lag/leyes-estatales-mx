@@ -368,7 +368,7 @@ VIII. Los gobiernos federales, estatales y municipales, en los casos que marca l
 
 Son sujetos por deuda ajena y responsabilidad objetiva del Impuesto los adquirentes por cualquier título de predios urbanos, suburbanos y rústicos.
 
-###### Artículo12.
+###### Artículo 12.
 
 Son sujetos por deuda ajena y responsabilidad solidaria del Impuesto, los propietarios de predios que los hubiesen prometido en venta o los hubieran vendido con reserva de dominio, o en el caso a que se refiere la fracción IV, inciso b) del Artículo 8.
 

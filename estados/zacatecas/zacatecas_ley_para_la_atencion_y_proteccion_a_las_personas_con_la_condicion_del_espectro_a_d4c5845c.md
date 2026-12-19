@@ -342,7 +342,7 @@ XI. Las demás que le confiera la presente Ley y su reglamento.
 
 #### CAPÍTULO IV · Programas y servicios
 
-###### Artículo18.
+###### Artículo 18.
 
 Programas
 

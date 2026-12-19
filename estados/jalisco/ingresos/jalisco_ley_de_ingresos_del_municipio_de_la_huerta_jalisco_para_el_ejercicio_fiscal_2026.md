@@ -312,7 +312,7 @@ c) Registro: La acción derivada de una inscripción o certificación que realiz
 
 d) Giro: Es todo tipo de actividad o grupo de actividades concretas ya sean económicas, comerciales, industriales o de prestación de servicios, según la clasificación de los padrones del Ayuntamiento.
 
-###### ART. 9.
+###### Artículo 9.
 
 En los actos que originen modificaciones al padrón municipal de giros, se actuará conforme a las siguientes bases:
 

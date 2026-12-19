@@ -1668,7 +1668,7 @@ VII. Incumplir con lo establecido en el segundo párrafo del Artículo 85 de la 
 
 VIII. Cualquier otra Infracción a esta Ley o a su Reglamento que no esté expresamente prevista en esta Sección.
 
-###### Artículo149.
+###### Artículo 149.
 
 Las infracciones a que se refiere el Artículo anterior, serán sancionadas por la Junta de Gobierno del Organismo Operador o en su caso la Comisión:
 

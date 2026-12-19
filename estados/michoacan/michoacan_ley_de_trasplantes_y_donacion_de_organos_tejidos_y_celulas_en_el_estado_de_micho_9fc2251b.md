@@ -253,7 +253,7 @@ IX. Vigilar y dar seguimiento a la ejecución de los acuerdos y resoluciones del
 
 X. Las demás que sean necesarias para el cumplimiento de las funciones anteriores.
 
-###### Artículo15.
+###### Artículo 15.
 
 Además de lo establecido en el Acuerdo de Creación, el Reglamento Interno del Consejo, le corresponde al Secretario Técnico:
 

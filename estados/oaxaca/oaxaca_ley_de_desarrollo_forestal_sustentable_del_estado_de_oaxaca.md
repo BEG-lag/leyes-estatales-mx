@@ -642,7 +642,7 @@ La Comisión Estatal Forestal tiene como objeto desarrollar, favorecer e impulsa
 
 ##### SECCIÓN SEGUNDA · LA JUNTA DE GOBIERNO
 
-###### Artículo16.
+###### Artículo 16.
 
 La Junta de Gobierno es el órgano supremo de la Comisión y se integrará de la siguiente forma:
 

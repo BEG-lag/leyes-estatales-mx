@@ -2080,7 +2080,7 @@ IV.- Promoverán y llevarán a cabo campañas permanentes de información y orie
 
 #### CAPITULO IV · PROGRAMAS CONTRA LA VIOLENCIA INTRAFAMILIAR
 
-###### ARTICULO155-BIS.
+###### Artículo 155-BIS.
 
 Los Gobiernos Estatal y Municipales coordinarán la ejecución de un programa contra la violencia intrafamiliar con el fin de:
 

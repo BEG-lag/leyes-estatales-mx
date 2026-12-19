@@ -14,11 +14,11 @@ audit_date: '2026-12-19'
 
 # Ley de Sociedades Mutualistas del Estado de Nuevo León
 
-###### Art. 1o.
+###### Artículo 1o.
 
 Son Sociedades Mutualistas, con personalidad jurídica distinta de los asociados, las agrupaciones de personas de cualquiera profesión, sexo, raza, credo, residencia, de número ilimitado de socios, sin capital fijo ni fines de lucro, que tengan por objeto la mutua protección y ayuda a los mutualizados en caso de enfermedad o de muerte, o en ambos casos, pudiendo practicar, para realizar mejor sus fines sociales, toda clase de actividades que tengan por objeto su mejoramiento moral, intelectual y físico.
 
-###### Art. 2o.
+###### Artículo 2o.
 
 Las Sociedades Mutualistas se constituirán, cuando menos, por 25 personas, quienes, en Asamblea General, aprobarán sus bases constitutivas y estatutos, conteniendo aquéllas por lo menos lo siguiente:
 
@@ -46,11 +46,11 @@ XI.- Prohibición expresa de intervenir o tratar asuntos políticos o religiosos
 
 XII.- Causas de disolución de la Sociedad y manera de practicar la liquidación.
 
-###### Art. 3o.
+###### Artículo 3o.
 
 Aprobada la constitución de la Sociedad, y nombrada su Primera Junta Directiva, se acordará la protocolización del acta constitutiva, como de los Estatutos, en caso de que también se hubieren aprobado, cuya acta constitutiva y Estatutos se registrarán en el Libro de Registro de Sociedades Mutualistas que deberán llevar las Oficinas del Registro Público de la Propiedad del Estado.
 
-###### Art. 4o.
+###### Artículo 4o.
 
 Las Sociedades Mutualistas constituídas en la forma indicada en el artículo anterior, y registrada la escritura constitutiva, adquirirán personalidad jurídica distinta de los asociados, cuya obligación se limitará a la aportación que hubieren hecho de las cuotas que deban pagar conforme a los Estatutos.
 
@@ -58,57 +58,57 @@ Las Sociedades Mutualistas constituídas en la forma indicada en el artículo an
 
 DERECHOS Y OBLIGACIONES.-
 
-###### Art. 5o.
+###### Artículo 5o.
 
 Las. Sociedades Mutualistas podrán admitir como socios, a las personas que llenen los requisitos que establezcan sus Estatutos, en los cuales se determinarán las diversas clases de socios, sus derechos y obligaciones; pero en todo caso, habrá socios activos con voz y voto en las Asambleas, y socios cooperadores o temporales, con voz en las Asambleas, pero sin voto.
 
-###### Art. 6o.
+###### Artículo 6o.
 
 Los socios activos tendrán derecho a ser electos como miembros de la Junta Directiva, del Consejo de Vigilancia o Comisarios, pudiendo separarse de la Sociedad cuando lo deseen y gozarán de los demás derechos y beneficios que se señalen en los Estatutos.
 
-###### Art. 7o.
+###### Artículo 7o.
 
 Cada socio activo gozará de un voto en las Asambleas.
 
-###### Art. 8o.
+###### Artículo 8o.
 
 En los asuntos en que los socios activos estén directamente interesados, sus cónyuges, sus ascendientes, descendientes o parientes colaterales dentro del segundo grado, no podrán votar.
 
-###### Art. 9o.
+###### Artículo 9o.
 
 La calidad de socios activos como de cooperadores es intransferible.
 
-###### Art. 10.
+###### Artículo 10.
 
 Los. socios cooperadores o temporales, tendrán derecho a asistir a las Asambleas con voz pero sin voto, y su asistencia a ellas no contará para formar quórum.
 
-###### Art. 11.
+###### Artículo 11.
 
 Los socios cooperadores o temporales y los de cualesquiera otra clase que se establezcan, gozarán únicamente de los beneficios que fijen los Estatutos, pudiendo separarse cuando lo deseen.
 
-###### Art. 12.
+###### Artículo 12.
 
 Los socios, de cualquier clase que sean, que por cualquier causa se separen de la Sociedad, o sean separados de ella, conforme a los mismos Estatutos, no tendrán derecho a que se les devuelvan las cantidades que hubieren entregado por concepto de cuotas, o por cualquier motivo, ni a reclamar participación alguna de los bienes de la Sociedad.
 
-###### Art. 13.
+###### Artículo 13.
 
 En las bases constitutivas y en los Estatutos, se fijarán los derechos que los socios tengan en caso de disolución sobre los bienes de la Sociedad.
 
-###### Art. 14.
+###### Artículo 14.
 
 Las bases constitutivas y los Estatutos, fijarán las cuotas que corresponda pagar a los socios según su clase, así como los derechos y las obligaciones de los mismos, que por lo que se refiere a las responsabilidades sociales, se limitarán al pago de sus cuotas.
 
 CAPITAL Y SU INVERSON.-
 
-###### Art. 15.
+###### Artículo 15.
 
 El. Capital de las Sociedades Mutualistas se formará con las cantidades de dinero o de los bienes que aportaren al constituirse, si así se acordare, con los donativos que se recibieren, con los sobrantes de las cuotas ordinarias o extraordinarias que paguen los socios, con los bienes que adquiera la Sociedad, y con los productos de las inversiones y festividades, salvo que los Estatutos establezcan el destino que deba darse a esos productos y bienes. El capital se destinará a los fines sociales, conforme lo dispongan los Estatutos.
 
-###### Art. 16.
+###### Artículo 16.
 
 Los estatutos determinarán qué cantidades, de las que se reciban, se destinarán para el sostenimiento de la Sociedad, para los auxilios en caso de enfermedad, o en el caso de muerte, como para los demás servicios sociales, pero en ningún caso los socios tendrán derecho en los bienes ni en las utilidades de la Sociedad, salvo en el caso de disolución, y de acuerdo con lo que determinen los Estatutos.
 
-###### Art. 17.
+###### Artículo 17.
 
 El capital de las Sociedades Mutualistas, así como las reservas que llegaren a constituir de acuerdo con lo que establezcan los Estatutos, con excepción de las cantidades que fuere necesario dejar para las atenciones de la Sociedad, se invertirá en cualquiera de los bienes, créditos o valores siguientes:
 
@@ -128,7 +128,7 @@ VI.- Depósitos a la vista o a plazos en cualesquiera de las sociedades nacional
 
 DIRECCION, ADMINISTRACION Y VIGILANCIA.-
 
-###### Art. 18.
+###### Artículo 18.
 
 La Dirección y Administración de las Sociedades Mutualistas, estará a cargo:
 
@@ -136,19 +136,19 @@ I.- De la Asamblea General y
 
 II.- De la Junta Directiva.
 
-###### Art. 19.
+###### Artículo 19.
 
 El ejercicio de la supervisión de las Sociedades Mutualistas, estará a cargo de un Comisario o de un Consejo de Vigilancia, pudiendo tener aquél su suplente.
 
-###### Art. 20.
+###### Artículo 20.
 
 La Asamblea General será el órgano supremo de la Sociedad y tendrá las más amplias facultades, de acuerdo con las bases constitutivas y los Estatutos, y sus resoluciones obligarán a todos los socios, aún cuando no hayan concurrido a la Asamblea, siempre que se hubieren celebrado conforme a lo ordenado en las bases constitutivas y en los Estatutos de la Sociedad.
 
-###### Art. 21.
+###### Artículo 21.
 
 Tanto las Asambleas ordinarias como las extraordinarias deberán convocarse, cuando menos, con diez días de anticipación a la fecha, en que deban celebrarse, expresando la convocatoria el lugar, día y hora en que deba verificarse y los puntos concretos que deban ser tratados. Las convocatorias se publicarán por una sola vez en el periódico de la Sociedad, o en su defecto en algún periódico local, o bien directamente a los socios por correo, pero en ese caso se entregarán a la Oficina Postal del domicilio de la Sociedad, con una lista, la que será sellada por esta Oficina.
 
-###### Art. 22.
+###### Artículo 22.
 
 Las Asambleas que celebren las Sociedades Mutualistas, serán ordinarias y extraordinarias. Las ordinarias, tendrán por objeto tratar de los asuntos siguientes:
 
@@ -164,7 +164,7 @@ V.- De resolver sobre la conveniencia de formar o no parte de alguna federación
 
 VI.- De resolver sobre el particular otro asunto que no sea de los reservados especialmente para las Asambleas Generales Extraordinarias.
 
-###### Art. 23.
+###### Artículo 23.
 
 Las. Asambleas Generales Extraordinarias, se ocuparán:
 
@@ -174,37 +174,37 @@ II.- De la disolución de la Sociedad y de la forma en que deba practicarse la l
 
 III.- De cualquier otro asunto que pueda considerarse de trascendencia para la vida de la Sociedad.
 
-###### Art. 24.
+###### Artículo 24.
 
 Los Estatutos fijarán cuando deberán celebrarse las Asambleas Generales, el quórum que se requiera, cuando debe convocarse por segunda vez, y en este caso el quórum para tales Asambleas. Las convocatorias para las Asambleas se hará en el orden siguiente: Por el Consejo de Administración o a falta de éste, por el Comisario, Consejo de Vigilancia, o la Autoridad Judicial, en los casos que establezcan los Estatutos.
 
-###### Art. 25.
+###### Artículo 25.
 
 Las Asambleas Ordinarias y Extraordinarias se verificarán con la asistencia que fijan los Estatutos; pero las extraordinarias en que se trate de reformas a las bases constitutivas o a los Estatutos, en lo relativo a las fracciones II y III del artículo 2o. de esta Ley, y Art. 23 fracción II de la misma, será necesaria la asistencia personal o por apoderado, que deberá de ser siempre un socio activo, cuando menos, del 75% de los socios activos en pleno goce de sus derechos. En ningún caso el apoderado representará más de diez socios. Las resoluciones que se tomen serán aprobadas por una mayoría que represente, cuando menos el 50% de los socios asistentes o representados en la Asamblea, salvo que por alguna ley sea necesario adoptar determinada forma legal, o se reforme esta Ley, pues en tales casos la Asamblea se verificará con el quórum que se expresa en el artículo siguiente.
 
-###### Art. 26.
+###### Artículo 26.
 
 También será extraordinaria la Asamblea, cuando se trate de la reforma a las bases constitutivas y los Estatutos en los demás puntos no mencionados en el artículo anterior, y se celebrarán con la asistencia que se fije en los Estatutos, y sus resoluciones serán tomadas a mayoría de votos.
 
-###### Art. 27.
+###### Artículo 27.
 
 La Junta Directiva se compondrá del número de miembros activos que fijen los Estatutos, sin que excedan de once ni bajen de tres y serán electos en la forma que lo establezcan los mismos Estatutos, pudiendo ser reelectos.
 
-###### Art. 28.
+###### Artículo 28.
 
 La Junta Directiva y los funcionarios que la integren, tendrán las facultades y obligaciones que fijen los Estatutos, teniendo aquélla, en todo caso, la dirección y administración de la Sociedad, pudiendo delegar las facultades que se creyeren necesarias, como lo establezcan los Estatutos.
 
-###### Art. 29.
+###### Artículo 29.
 
 La supervisión de los asuntos de la Sociedad, será encomendada a un Comisario o a un Consejo de Vigilancia, compuesto cuando más de tres socios activos y en el caso de que sea un Comisario, éste tendrá su suplente. Los Comisarios o el Consejo de Vigilancia serán nombrados como lo establezcan los Estatutos, y cuando se haga la elección para miembros de la Junta Directiva.
 
-###### Art. 30.
+###### Artículo 30.
 
 Los Funcionarios expresados tendrán las facultades y obligaciones que fijen los Estatutos.
 
 DISOLUCION Y LIQUIDACION.-
 
-###### Art. 31.
+###### Artículo 31.
 
 Las Sociedades Mutualistas se disolverán:
 
@@ -214,13 +214,13 @@ II.- Cuando así lo acuerde el 75% de los socios activos o alguna Ley lo dispong
 
 III.- Cuando no les sea posible cumplir con sus fines.
 
-###### Art. 32.
+###### Artículo 32.
 
 En caso de disolución, se procederá como lo establezcan los Estatutos.
 
 DISPOSICIONES GENERALES.
 
-###### Art. 33.
+###### Artículo 33.
 
 Las Sociedades Mutualistas quedan exceptuadas en toda clase de impuestos al Estado y al Municipio por las Operaciones que lleven a cabo, por las fiestas que celebren, así como de los impuestos prediales correspondientes a los inmuebles que tengan sus Oficinas, en que hagan sus prácticas deportivas o de cualquier otra índole que se establezcan para los fines sociales conforme a los Estatutos.
 

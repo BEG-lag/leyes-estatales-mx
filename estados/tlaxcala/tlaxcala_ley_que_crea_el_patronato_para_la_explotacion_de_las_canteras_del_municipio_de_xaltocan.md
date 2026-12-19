@@ -14,11 +14,11 @@ audit_date: '2026-12-19'
 
 # Ley que Crea el Patronato para la Explotación de las Canteras del Municipio de Xaltocan
 
-###### Art. 1o.
+###### Artículo 1o.
 
 Se crea un Patronato denominado "De las Canteras del Municipio de Xaltocan", con personalidad jurídica encargado de la explotación de las canteras comunales y reglamentar las privadas que existen dentro de esa jurisdicción.
 
-###### Art. 2o.
+###### Artículo 2o.
 
 El Patronato de referencia, a partir del presente año, será manejado por Administración, como sigue:
 
@@ -32,15 +32,15 @@ Tres vocales, nombrados o por elección que realice el Ayuntamiento y,
 
 Un representante de la Contaduría General de Glosa, nombrado por el H. Congreso, que fiscalizará los actos del Patronato, vigilando a nombre del Poder Legislativo los ingresos y egresos a favor del referido Municipio.
 
-###### Art. 3o.
+###### Artículo 3o.
 
 El Patronato tendrá facultades para contratar a las personas que hagan las labores materiales de las canteras; localización de las vetas para explotarse; distribución y venta del material; nombramiento de la persona o personas que vigilen la salida de piedra, grava o desechos de las mismas; y, en todo caco, cuidar de la administración que es de la propiedad de la Cabecera del Municipio de Xaltocan.
 
-###### Art. 4o.
+###### Artículo 4o.
 
 Los Ingresos y Egresos relacionados con las presentes disposiciones, se datarán en libros especiales debidamente autorizados por la Contaduría General de Glosa, debiendo presentar la Tesorería del Patronato a esta Dependencia, un informe detallado y comprobado, de la aplicación que se haga de los ingresos y egresos dentro de los diez días siguientes a la terminación del mes; asimismo, el Patronato rendirá anualmente un informe de sus actividades a este respecto.
 
-###### Art. 5o.
+###### Artículo 5o.
 
 Las aplicaciones de los ingresos que se obtengan de las canteras de Xaltocan, (principalmente) serán para:
 
@@ -52,11 +52,11 @@ c).- Pavimentación de calles, instalación drenajes, arreglo de caminos, introd
 
 d).- Reestructuración del edificio destinado a los Poderes Municipales u otras oficinas, ampliaciones o construcciones afines.
 
-###### Art. 6o.
+###### Artículo 6o.
 
 El Patronato se obliga para cuando así lo solicite el Gobierno del Estado o los Ayuntamientos de los demás municipios de la Entidad a que se les proporcione material condonando el pago que corresponde al Patronato, siempre y cuando las obras que pretendan efectuar, sean para beneficio comunal, cuya comprobación deberá estar aprobada por el Presidente Municipal y los regidores de que habla el Artículo 56 de la Ley Orgánica Municipal.
 
-###### Art. 7o.
+###### Artículo 7o.
 
 Para los efectos de esta Ley, se considera la siguiente tarifa:
 
@@ -68,15 +68,15 @@ c).- Por metro cúbico de grava. \$ 35.00
 
 d).- Por metro cúbico de desperdicio \$ 5.00
 
-###### Art. 8o.
+###### Artículo 8o.
 
 Los precios anteriores, no podrán ser alterados si el Patronato no expone alguna modificación al respecto, y si la hubiere, solamente por decreto del H. Congreso, puede ser autorizado.
 
-###### Art. 9o.
+###### Artículo 9o.
 
 Cuando se trate de extracción de material para monumentos dedicados a los héroes, construcción de edificios públicos u otra labor material que represente a Tlaxcala con su cantería, ya sea dentro del Estado o de la Federación de los Estados Unidos Mexicanos, el material que se saque, se regirá de acuerdo con el Artículo 6o. siendo el arrastre por cuenta del solicitante.
 
-###### Art. 10.
+###### Artículo 10.
 
 Será el Patronato a que se contrae esta Ley el que, a noventa días de la promulgación del presente Decreto, haga reglamentación necesaria que será aprobada por el H. Congreso o su Diputación Permanente.
 

@@ -606,7 +606,7 @@ Se deroga
 
 Se deroga
 
-###### Artículo101.
+###### Artículo 101.
 
 Se deroga.
 

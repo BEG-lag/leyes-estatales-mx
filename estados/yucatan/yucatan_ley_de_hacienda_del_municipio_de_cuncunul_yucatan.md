@@ -288,7 +288,7 @@ Para determinar las contribuciones, los productos y los aprovechamientos se cons
 
 #### CAPÍTULO VII · De las Licencias de Funcionamiento
 
-###### Artículo34.
+###### Artículo 34.
 
 Ninguna licencia de funcionamiento podrá otorgarse por un plazo que exceda el del ejercicio constitucional del Ayuntamiento.
 

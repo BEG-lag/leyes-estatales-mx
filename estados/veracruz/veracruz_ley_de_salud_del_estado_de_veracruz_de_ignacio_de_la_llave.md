@@ -770,13 +770,13 @@ La acción popular podrá ejercitarse por cualquier persona bastando para darle 
 
 *ADICIONADO, G.O. 9 DE FEBRERO DE 2016*
 
-###### Art. 58 Bis.
+###### Artículo 58 Bis.
 
 La salud sexual, la salud reproductiva y la prevención del embarazo en niñas y adolescentes tienen carácter prioritario; los servicios que se presten en esta materia deberán contribuir a su desarrollo y bienestar, procurando el más alto nivel posible de salud, la disminución de embarazos no deseados, así como la prevención de infecciones de transmisión sexual.
 
 *ADICIONADO, G.O. 9 DE FEBRERO DE 2016*
 
-###### Art.58 Ter.
+###### Artículo 58 Ter.
 
 La prevención del embarazo en niñas y adolescentes comprende los siguientes aspectos:
 
@@ -790,7 +790,7 @@ IV. La promoción de talleres para padres y madres de familia, tutores o quienes
 
 *ADICIONADO, G.O. 9 DE FEBRERO DE 2016*
 
-###### Art. 58 Quáter.
+###### Artículo 58 Quáter.
 
 En materia de métodos anticonceptivos, la Secretaría de Salud del Estado, deberá:
 
@@ -800,7 +800,7 @@ II. Proporcionar información al público sobre métodos anticonceptivos, la cua
 
 *ADICIONADO, G.O. 9 DE FEBRERO DE 2016*
 
-###### Art. 58 Quinquies.
+###### Artículo 58 Quinquies.
 
 Los servicios de orientación sexual y reproductiva para niñas, niños y adolescentes, así como de prevención de embarazos que ofrezca la Secretaría de Salud del Estado, deberán suministrarse considerando los siguientes aspectos:
 
@@ -812,13 +812,13 @@ III. Deberá facilitar la identificación de los lugares en donde se brinden est
 
 *ADICIONADO, G.O. 9 DE FEBRERO DE 2016*
 
-###### Art. 58 Sexies.
+###### Artículo 58 Sexies.
 
 La Secretaría de Salud, a través de sus hospitales y clínicas deberán prestar servicios de salud oportunos, especializados y de calidad que atiendan las necesidades físicas y psicológicas de las niñas y adolescentes durante el embarazo, parto y postparto, particularizando el riesgo en cada caso.
 
 *ADICIONADO, G.O. 9 DE FEBRERO DE 2016*
 
-###### Art. 58 Septies.
+###### Artículo 58 Septies.
 
 La Secretaría de Salud, a través de sus hospitales y clínicas, deberá proporcionar atención a las niñas y adolescentes víctimas de violencia sexual, para evitar infecciones de transmisión sexual, así como todas aquellas medidas necesarias, de conformidad con la legislación aplicable.
 

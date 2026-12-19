@@ -1195,7 +1195,7 @@ V. Los ejidatarios, avecindados o posesionarios en términos de la Ley Agraria q
 
 ##### SECCIÓN TERCERA · DEL IMPUESTO SOBRE NEGOCIOS JURÍDICOS
 
-###### Art.38.
+###### Artículo 38.
 
 Este impuesto se causará y pagará respecto de los actos o contratos, cuando su objeto sea la construcción, reconstrucción o ampliación de inmuebles, especificando clasificación de construcción según tablas de valores vigentes y de conformidad con lo previsto en el capítulo correspondiente de la Ley de Hacienda Municipal, aplicando la tasa del: 1%
 

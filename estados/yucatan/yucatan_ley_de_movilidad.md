@@ -12,6 +12,7 @@ publisher: Suprema Corte de Justicia de la Nación
 captured: '2026-12-09'
 audit: coincide
 audit_date: '2026-12-19'
+audit_note: 'Las fuentes se contradicen en 82 artículos (70 a 73, 87 a 129, 131 a 163, 174 y 176): este texto los da por derogados el 28 de diciembre de 2023 y el archivo del congreso los muestra con contenido. Confírmalos en el Diario Oficial del Estado.'
 ---
 
 # Ley de Movilidad y Seguridad Vial del Estado de Yucatán

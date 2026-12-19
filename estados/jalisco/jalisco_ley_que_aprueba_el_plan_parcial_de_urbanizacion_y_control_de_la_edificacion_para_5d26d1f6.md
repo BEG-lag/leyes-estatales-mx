@@ -17,23 +17,23 @@ congress_last_reform: '1984-08-21'
 
 #### CAPITULO I · Objetivos y Ubicación del Plan Parcial
 
-###### Art. 1º.
+###### Artículo 1º.
 
 Se aprueba el Plan Parcial de Urbanización y Control de la Edificación para la protección Ecológica de la Zona de los Colomos.
 
-###### Art. 2º.
+###### Artículo 2º.
 
 Las disposiciones de este Plan son de orden público e interés social y se aplicarán a las personas físicas o morales y a las entidades públicas, privadas, propietarios, poseedores y, en general, a quienes ejerzan derechos reales o personales sobre los inmuebles afectados con la aplicación de este ordenamiento.
 
-###### Art. 3º.
+###### Artículo 3º.
 
 Las normas contenidas en este cuerpo legal son reglamentarias de la Ley de Asentamientos Humanos del Estado y regulan la actividad de los municipios y organismos descentralizados, en la realización de los objetivos del Plan Parcial de Urbanización y Control de la Edificación para la protección Ecológica de la Zona de los Colomos.
 
-###### Art. 4º.
+###### Artículo 4º.
 
 Este Plan Parcial contiene las disposiciones para lograr el desarrollo urbano de la Zona de los Colomos, definida en el Art. 8.° y está sujeta a lo dispuesto en los Arts. 54, 55, 60 y 61 de la Ley de Asentamientos Humanos del Estado.
 
-###### Art. 5º.
+###### Artículo 5º.
 
 Son objetivos de este Plan Parcial:
 
@@ -49,11 +49,11 @@ V. Diseñar e implementar el sistema vial local que estructure la urbanización 
 
 VI. Llevar a cabo acciones tendientes a la conservación y mejoramiento del sistema ecológico de la Zona; a la regeneración del medio ambiente, y a la protección del acuífero para mejor aprovechamiento de los recursos naturales.
 
-###### Art. 6.
+###### Artículo 6.
 
 ° El Plan Parcial de Urbanización y control de la Edificación para la Protección Ecológica de la Zona de los Colomos está inscrito dentro del marco de la planeación nacional y estatal, de acuerdo al Plan Nacional de Desarrollo, se busca el establecimiento de convenios con el sector privado y social para realizar proyectos conjuntos de mejoramiento urbano y promover la conservación y regeneración de los recursos naturales, así como la dotación de espacios verdes a las grandes concentraciones urbanas. Asimismo, en congruencia con el Plan Jalisco, se pretende la reordenación de la urbanización, a partir del control del suelo y el aprovechamiento de las redes de infraestructura, conjuntamente con la integración de un sistema metropolitano de vialidad.
 
-###### Art. 7º.
+###### Artículo 7º.
 
 La zonificación territorial, y las normas complementarias de este Plan Parcial, son congruentes con las propuestas del Plan de Ordenamiento de la Zona Conurbada de Guadalajara, encuentran su fundamento en la relación física, funcional y ecológica que mantiene el lugar con el área urbana actual, con su entorno inmediato, y con sus condiciones naturales.
 
@@ -61,13 +61,13 @@ La zonificación territorial, y las normas complementarias de este Plan Parcial,
 
 que llevaron a su determinación
 
-###### Art. 8º.
+###### Artículo 8º.
 
 En los términos del Art. 60, la Ley de Asentamientos Humanos del Estado, el Plan Parcial de Urbanización y Control de la Edificación para la Preservación Ecológica de la Zona de los Colomos tendrá un Area de Aplicación que se señala en el plano II, del anexo gráfico de esta Ley y se delimita de la siguiente manera:
 
 Se inicia al poniente, en el cruce de la carretera a Tepic con la carretera a la Base Aérea Militar de Zapopan (1), por la se continúa hasta el cruce con la prolongación de la av. Sta. Margarita (2), la cual constituye el límite hasta el cruce con el Anillo Periférico (3) y, de ahí, por la av. Las Torres, al sur hasta la av. Sta. Laura (4), continuando por ésta hasta la calle Martín de Jesús (5), y por dicha calle, hasta el entronque con Toribio de Motolinía (6), continuando por ella hasta la calle Bellavista (7) y, por esta última, hasta encontrar la av. Javier Mina (8), por la que se continúa hasta el cruce con la av. Américas (9), siguiendo por ella hasta el cruce con la av. Pablo Neruda (10), por la cual se continúa hasta entroncar con av. Acueducto (11), por la que se continúa hasta la calle Bosque (12), que forma límite hasta su cruce con la av. Circuito Madrigal (13), por la cual sigue hasta entroncar la av. Patria (14) y, por ésta, hasta llegar a la av. Vallarta (15), para continuar por ella hasta el punto inicial de esta descripción (1).
 
-###### Art. 9º.
+###### Artículo 9º.
 
 Los criterios en los que se fundamenta la determinación del área de aplicación del Plan, descrita en el Art. 8.° son los siguientes:
 
@@ -87,7 +87,7 @@ VI. La urgencia de establecer y aplicar las normas adecuadas, para que la propie
 
 A) Proposiciones de Urbanización; determinación de usos y destinos; compatibilidad con las obras de urbanización.
 
-###### Art. 10º.
+###### Artículo 10º.
 
 Las proposiciones de urbanización de este Plan se fundamentan en los siguientes criterios:
 
@@ -109,7 +109,7 @@ a) La integración de la vialidad metropolitana.
 
 b) La integración de las redes de infraestructura básica en forma eficiente.
 
-###### Art. 11.
+###### Artículo 11.
 
 Para los efectos del ordenamiento del área de aplicación, y de acuerdo a los criterios señalados en el artículo 10, el territorio comprendido se clasifica en la forma siguiente:
 
@@ -121,7 +121,7 @@ Area de Conservación. Son las áreas que se destinarán a mantener el equilibri
 
 Area de Transición. Es la que se establece como separadora entre las áreas urbanas y las no urbanas, permitiendo el cambio paulatino de ellas y aminorando la confrontación directa entre sus particulares condiciones físicas. Dicha área está sujeta a usos restringidos y solo se permitirán aquellas instalaciones con muy baja densidad de uso del suelo, que puedan generar su propia infraestructura y no causen impactos negativos al entorno.
 
-###### Art. 12.
+###### Artículo 12.
 
 Los usos y destinos señalados en este Plan son los siguientes:
 
@@ -131,7 +131,7 @@ Servicios Especiales. Son los usos y destinos para servicios como alcance local 
 
 Destino Institucional. Es el fin público que se establece para el área de propiedad estatal localizada en la zona.
 
-###### Art. 13.
+###### Artículo 13.
 
 La vialidad mínima obligatoria será la siguiente: de: [sic]
 
@@ -139,7 +139,7 @@ I. Avenida Patria, desde el cruce con la Avenida Acueducto hasta la Avenida Amé
 
 II. Prolongación de Avenida Inglaterra, desde los fraccionamientos jardines Vallarta y Jardines de la Patria hasta la carretera a la Base Aérea. La vialidad descrita, y la que fuere necesaria para absorber los movimientos vehiculares y peatonales generados por los diferentes usos del suelo, se apegará a los lineamientos señalados en los Arts. 14 y 15 de esta Ley. Dicha vialidad será congruente con el trazo general propuesto en la lámina II, del anexo gráfico, con los ajustes requeridos en funciones de su adecuación al terreno.
 
-###### Art. 14.
+###### Artículo 14.
 
 Para la protección de la vialida {sic] primaria de la zona, se establecen las siguientes normas:
 
@@ -155,7 +155,7 @@ a) Un circuito de 150 m de radio, con centro en el cruce de sus ejes respectivos
 
 b) Una corona que tendrá como límite interior el círculo de 150 m de radio y como límite exterior un círculo con radio de 150 m con el mismo centro, será de protección, en el cual se permitirán usos e instalaciones que se consideren de servicio, para el nodo vial.
 
-###### Art. 15.
+###### Artículo 15.
 
 Para garantizar la integración ecológica y la calidad de los sistemas hadráulicos, [sic] la construcción de la vialidad seguirá los siguientes lineamientos:
 
@@ -181,7 +181,7 @@ b) En la elaboración del pavimento de éste tramo estará prohibido el uso de a
 
 c) En los márgenes de la Avenida, deberán construirse elementos protectores, que eviten la incursión de personas en las áreas de conservación de los manantiales.
 
-###### Art. 16.
+###### Artículo 16.
 
 Las redes de drenaje, en las áreas de reserva urbana, seguirán los siguientes lineamientos:
 
@@ -199,11 +199,11 @@ V. Para mejorar la captación de las aguas pluviales, se construirán como míni
 
 B) Criterios yo normas relativos a la densidad de edificación.
 
-###### Art. 17.
+###### Artículo 17.
 
 Lasa normas relativas a la densidad tienen como criterios básicos las exigencias ecológicas del sitio, las necesidades de áreas libres de la población, el potencial natural de infiltración de la cuenca y la integración del equipamiento institucional necesario.
 
-###### Art. 18.
+###### Artículo 18.
 
 Las áreas de reserva urbana deberán ajustarse a las siguientes normas de edificación:
 
@@ -239,7 +239,7 @@ B.2. Vivienda Plurifamiliar:
 
 Densidad máxima: 60 viviendas/hectárea (360 habitantes/hectárea). Coeficiente máximo de ocupación 0.2.Iindice máximo de edificación: 0.7. Superficie mínima de lote: 1500 metros cuadrados. Servidumbre mínima 10.00 metros.
 
-###### Art. 19.
+###### Artículo 19.
 
 Adicionalmente, la edificación se sujetará a las siguientes normas:
 
@@ -253,7 +253,7 @@ IV. Las densidades señaladas como permisibles se darán en relación con la sup
 
 V. La utilización del predio en el que se ubique la construcción, y en relación al cual se cumple con lo anotado para densidades e índices de ocupación y edificación será tal, que ninguna de ellas obstaculicen los cauces de los escurrimientos y las servidumbres por ello generadas;
 
-###### Art. 20.
+###### Artículo 20.
 
 Las áreas de conservación se regirán por las siguientes normas:
 
@@ -271,11 +271,11 @@ Asimismo, en las áreas señaladas en el plano II, del anexo gráfico, y que com
 
 En estas áreas, solo se permitirán funciones de recuperación [sic] y esparcimiento al aire libre, tales como campos deportivos, campos de golf, parques y jardines, siempre que garanticen la infiltración de las aguas pluviales y el desalojo adecuado de los desechos hacia fuera de la cuenca. Quedan restringidas, igualmente, las edificaciones e instalaciones permanentes y temporales, a excepción de las de carácter estrictamente sanitario para servicio de los usuarios de estas áreas.
 
-###### Art. 21.
+###### Artículo 21.
 
 En el tiradero de basura clausurado, no se permitirá la edificación. Dicha área, señalada en el plano II, será objeto de un tratamiento sanitario de acuerdo a las normas que, en su momento, dicten las autoridades competentes y de un programa de reforestación que garantice su utilización más adecuada en el mediano plazo. Se le considera, por lo tanto, como área de conservación media, sujetándola a todas las normas previstas en este plan para el caso.
 
-###### Art. 22.
+###### Artículo 22.
 
 El área urbana actual de San Juan de Ocotán, estará sujeta a políticas de consolidación y de estricto control de su crecimiento horizontal.
 
@@ -283,7 +283,7 @@ El área urbana actual de San Juan de Ocotán, estará sujeta a políticas de co
 
 etapas de realización
 
-###### Art. 23.
+###### Artículo 23.
 
 La ejecución de las acciones determinadas por el presente Plan Parcial se orientarán por las siguientes etapas de urbanización:
 
@@ -301,11 +301,11 @@ Las etapas están identificadas geográficamente en el Plano II, del anexo gráf
 
 #### CAPITULO V · Relación de áreas y predios afectados
 
-###### Art. 24.
+###### Artículo 24.
 
 Están sujetos a los lineamientos del presente Plan Parcial todas las áreas y predios comprendidos dentro del área de aplicación definida con precisión en el Art. 8º., así como en los planos I y II, del anexo gráfico, que forman parte de esta ley.
 
-###### Art. 25.
+###### Artículo 25.
 
 Corresponde a los Ayuntamientos involucrados en este Plan Parcial, conjuntamente con el Departamento de Planeación y Urbanización del Estado, investigar y determinar la relación específica de predios y propietarios, que se desprenda de las distintas etapas o partes de ésta, cuando fuere necesaria por naturaleza de las obras a realizar.
 
@@ -313,25 +313,25 @@ Corresponde a los Ayuntamientos involucrados en este Plan Parcial, conjuntamente
 
 sus inconformidades
 
-###### Art. 26.
+###### Artículo 26.
 
 Las resoluciones dictadas por las autoridades encargadas de aplicar este Plan serán recurribles, a través de los medios de impugnación establecidos por los Arts. 63 y 64 de la Ley Estatal de Asentamientos Humanos y la Ley de Expropiación de Bienes Muebles e Inmuebles de Propiedad Privada del Estado, según sea el caso.
 
-###### Art. 27.
+###### Artículo 27.
 
 Los términos para la interposición y tramitación de los recursos serán los mismos que señalan los Arts. 65, 66, 67, 68 y 69 de la Ley Estatal de Asentamientos Humanos.
 
 #### CAPITULO VII · Declaratoria de Reservas, Usos y Destinos de Áreas y Predios
 
-###### Art. 28.
+###### Artículo 28.
 
 En cumplimiento a lo ordenado por el Art. 27 de la Ley de Asentamientos Humanos del Estado de Jalisco, se decreta que forman parte de este Plan los planos I y II y el cuadro I, que constituye su anexo gráfico.
 
-###### Art. 29.
+###### Artículo 29.
 
 Se aprueba el contenido de los planos y del cuadro a que se refiere el artículo anterior, y se les otorga, conjuntamente, con este Decreto afectos [sic] de Declaratoria de Reservas, Usos y Destinos del Plan Parcial de Urbanización y Control de la Edificación para la protección ecológica de los Colomos, en relación a las áreas que en los mismos se especifican; en el concepto de que ambos contienen la expresión de los resultados de los estudios técnicos, socioeconómicos, físicos y geográficos sobre la planeación, ordenamiento y regulación para el desarrollo urbano de la zona mencionada, mismos que se estiman aptos para conseguir los objetivos que se determinan en este Plan.
 
-###### Art. 30.
+###### Artículo 30.
 
 Los planos del anexo gráfico de este plan contienen los siguientes aspectos obligatorios:
 
@@ -343,25 +343,25 @@ III. Las limitaciones de utilización; y
 
 IV. La vialidad mínima señalada;
 
-###### Art. 31.
+###### Artículo 31.
 
 La duración de las limitaciones de utilización que en esta Declaratoria se establecen, será por todo el tiempo de la vigencia de esta ley. Su aplicación no será retroactiva y las obras que se ejecuten, con base en las declaratorias respectivas, quedarán sujetas a las limitaciones y condiciones que se fijen en las mismas.
 
 #### CAPITULO VIII · De la Ejecución del Plan
 
-###### Art. 32.
+###### Artículo 32.
 
 La ejecución del Plan se efectuará conforme a los Arts. 6.° y 7.° fracs. II y VII, y 20 fracs. I, IV y V, de la Ley de Asentamientos Humanos del Estado.
 
-###### Art. 33.
+###### Artículo 33.
 
 Conforme al Art. 20, fracs. IV y VII, de la Ley de Asentamientos Humanos del Estado de Jalisco, cualquier acción que altere la fisonomía a las condiciones naturales del área de aplicación del Plan, deberá contar con la aprobación de los Ayuntamientos involucrados y del Departamento de Planeación y Urbanización del Estado.
 
-###### Art. 34.
+###### Artículo 34.
 
 Los Ayuntamientos involucrados, el Departamento de Planeación y Urbanización del Estado, y el Sistema Intermunicipal de Agua Potable y Alcantarillado, en sus respectivas atribuciones, serán competentes para dictaminar en lo que a la aplicación del Plan se refiere, así como para complementarlo, mediante criterios técnicos y administrativos, pudiéndose apoyar, cuando el caso lo amerite, en estudios específicos que juzgue convenientes.
 
-###### Art. 35.
+###### Artículo 35.
 
 La utilización del suelo, dentro del área de aplicación, se sujetará a las normas del Plan que se aprueba y, además, a lo establecido por:
 
@@ -379,11 +379,11 @@ VI. Los lineamientos que los Ayuntamientos de Guadalajara y Zapopan, en consecue
 
 VII. Las disposiciones del Plan de Ordenamiento de la Zona Conurbada de Guadalajara.
 
-###### Art. 36.
+###### Artículo 36.
 
 En caso de duda, respecto de áreas contenidas dentro del Plan Parcial, corresponderá al Ejecutivo, por conducto del Departamento de Planeación y Urbanización del Estado, y en coordinación con el Ayuntamiento respectivo, su interpretación y definición.
 
-###### Art. 37.
+###### Artículo 37.
 
 El Registro Público de la Propiedad deberá, en cumplimiento del Art. 28 de la Ley de Asentamientos Humanos del Estado:
 
@@ -397,11 +397,11 @@ IV. Proceder, conforme a lo dispuesto en el Art. 20 de la Ley de Asentamientos H
 
 V. Ajustar sus prácticas y disposiciones al Plan Parcial de Urbanización y Control de la Edificación para la protección ecológica de la zona de los Colomos, acorde a la frac. XVIII, del Art. 7.º de la Ley de Asentamientos Humanos del Estado.
 
-###### Art. 38.
+###### Artículo 38.
 
 En los términos y para los efectos del Art. 61 de la Ley de Asentamientos Humanos del Estado de Jalisco, las obras de urbanización desprendidas de este Plan Parcial se realizarán mediante cualquiera de los sistemas establecidos en dicha ley en forma autónoma, conjunta o separadamente.
 
-###### Art. 39.
+###### Artículo 39.
 
 En la revisión de las tablas catastrales, la comisión correspondiente deberá ajustar los valores del suelo a las disposiciones contenidas en este Plan, buscando la correspondencia entre los mismos y las restricciones o posibilidades de utilización señaladas.
 

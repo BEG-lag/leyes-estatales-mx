@@ -1864,7 +1864,7 @@ Para las localidades, las tarifas serán calculadas buscando proporciones con re
 
 A las tomas que den servicio para un uso diferente al Habitacional, se les incrementará un 20% de las tarifas referidas en el párrafo anterior.
 
-###### Artículo60.
+###### Artículo 60.
 
 Cuando los edificios sujetos al régimen de propiedad en condominio, tengan una sola toma de agua y una sola descarga de aguas residuales, cada usuario pagará una cuota fija, o proporcional si se tiene medidor, de acuerdo a las dimensiones del departamento, piso, oficina o local que posean, incluyendo el servicio administrativo y áreas de uso común, de acuerdo a las condiciones que contractualmente se establezcan.
 

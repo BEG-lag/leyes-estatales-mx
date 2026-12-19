@@ -1481,7 +1481,7 @@ Atención Materno-Infantil. Parto Digno.
 
 2\. La unidades médicas públicas o privadas en que se asista a la madre en el momento del alumbramiento, deberá informar a la Dirección General del Registro Civil del Estado, la relación de los nacimientos que se registraron en su unidad en los términos en que la Dirección establezca, mediante el formato electrónico que para tal efecto expida la Dirección General del Registro Civil.
 
-###### Artículo103 Bis.
+###### Artículo 103 Bis.
 
 Atención Materno-Infantil. De la Muerte Gestacional o Perinatal.
 

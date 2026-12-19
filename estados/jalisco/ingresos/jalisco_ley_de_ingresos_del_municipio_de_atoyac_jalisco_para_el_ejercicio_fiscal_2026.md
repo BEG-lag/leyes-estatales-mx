@@ -2300,7 +2300,7 @@ e) Rollo \$ 84.00
 
 V. Autorización para fumigación aérea siempre y cuando cuente con las recomendaciones establecidas en el capítulo sexto. De las fumigaciones aéreas del reglamento de Ecología y Fomento Agropecuario por hectárea \$63.00.
 
-###### Art. 61 Bis.
+###### Artículo 61 Bis.
 
 Las personas físicas o jurídicas que requieran de los servicios de la dirección de ecología y/o fomento agropecuario, cubrirán previamente las siguientes tarifas.
 

@@ -3494,7 +3494,7 @@ e) Cuando los servicios se deriven de actos, contratos de operaciones celebradas
 
 ##### SECCIÓN DECIMOQUINTA · Protección Civil
 
-###### Art. 76 bis.
+###### Artículo 76 bis.
 
 Las personas física o jurídica que requieran los servicios de ambulancia o paramédicos de la Coordinación Municipal de Protección Civil y Bomberos de Tototlán, para la realización de eventos deportivos, culturales de espectáculos o cualquier otro tipo, pagarán previamente las siguientes cantidades:
 

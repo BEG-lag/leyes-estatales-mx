@@ -166,7 +166,7 @@ Es la violencia ejercida por personas que no tienen relación familiar, laboral 
 
 *ADICIONADO, P.O. 30 DE JUNIO DE 2020*
 
-###### Artículo10 Bis.
+###### Artículo 10 Bis.
 
 Violencia en el ámbito digital
 

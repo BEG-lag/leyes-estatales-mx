@@ -242,7 +242,7 @@ X. Las demás que la Junta de Gobierno le asigne en cumplimiento de este decreto
 
 El Director General será nombrado y removido libremente por el Titular del Poder Ejecutivo del Estado y tendrá a su cargo la administración y representación del Instituto.
 
-###### Artículo17.
+###### Artículo 17.
 
 El Director General del Instituto, tendrá entre otras las atribuciones siguientes:
 

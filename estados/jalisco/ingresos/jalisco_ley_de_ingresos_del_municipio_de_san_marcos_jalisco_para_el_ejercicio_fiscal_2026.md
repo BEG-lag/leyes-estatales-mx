@@ -698,7 +698,7 @@ El funcionario encargado de la Hacienda Municipal, cualquiera que sea su denomin
 
 Para los efectos de esta Ley, las responsabilidades pecuniarias que cuantifique la Auditoria Superior del Estado de Jalisco, en contra de servidores públicos municipales, se equipararán a créditos fiscales, previa a la aprobación del Congreso del Estado; en consecuencia, la Hacienda Municipal tendrá la obligación de hacerlos efectivos.
 
-###### Artículo10.
+###### Artículo 10.
 
 Queda estrictamente prohibido modificar las cuotas que en esta Ley se establecen, ya sea para aumentarlas o disminuirlas a excepción de lo que establece el artículo 37, fracción I, numeral 1, de la Ley del Gobierno y la Administración Pública Municipal. Quien incumpla esta obligación, incurrirá en responsabilidades y se hará acreedor a las sanciones que precisa la Ley de la materia
 

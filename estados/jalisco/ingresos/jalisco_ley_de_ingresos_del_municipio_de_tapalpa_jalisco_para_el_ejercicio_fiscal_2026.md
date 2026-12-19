@@ -3854,7 +3854,7 @@ q) Por la dilución o mezcla de residuos sólidos urbanos o de manejo especial c
 
 De 15,001 a 20,000 veces el valor diario de la Unidad de Medida y Actualización.
 
-###### Artículo105.
+###### Artículo 105.
 
 Todas aquellas infracciones por violaciones a esta Ley, demás Leyes y Ordenamientos Municipales, que no se encuentren previstas en los artículos anteriores, serán sancionadas, según la gravedad de la infracción, con una multa, de: \$105.84 a \$1,153.22
 

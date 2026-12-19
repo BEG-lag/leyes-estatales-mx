@@ -168,7 +168,7 @@ IX. El proceso de capacitación o formación que, en su caso, se requiera para e
 
 Para los efectos de esta Ley, tendrán el carácter de beneficiarios del servicio voluntario, las personas físicas y los grupos u organizaciones donde se integren; así como aquellos para los que el desarrollo de una actividad de voluntariado represente una mejora en su calidad de vida.
 
-###### ARTÍCULO16.
+###### Artículo 16.
 
 En la determinación de los beneficiarios del servicio voluntario, no deberá existir discriminación por razones de origen étnico o nacional, género, edad, discapacidad, preferencias sexuales, religión, convicciones ideológicas, estado civil o cualquier otra circunstancia que atente contra la dignidad humana.
 

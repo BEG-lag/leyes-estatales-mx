@@ -22,13 +22,13 @@ audit_date: '2026-12-19'
 
 La Universidad de Guadalajara es un organismo público descentralizado del Gobierno del Estado de Jalisco con autonomía, personalidad jurídica y patrimonio propios, cuyo fin es impartir educación media superior y superior, así como coadyuvar al desarrollo de la cultura en la entidad.
 
-###### Art. 2°.
+###### Artículo 2°.
 
 La Universidad de Guadalajara se rige por lo dispuesto en el artículo 3 y demás relativos de la Constitución Política de los Estados Unidos Mexicanos; la particular del Estado de Jalisco; la legislación federal y estatal aplicables; la presente ley, y las normas que de la misma deriven.
 
 Para los efectos de esta ley, cuando sus disposiciones se refieran a la Universidad, se entenderá que se trata de la Universidad de Guadalajara.
 
-###### Art. 3°.
+###### Artículo 3°.
 
 El Estado debe garantizar:
 
@@ -42,13 +42,13 @@ IV. La administración de su patrimonio.
 
 Asimismo, procurará en todo tiempo, con sujeción a las correspondientes disposiciones de ingresos y gasto público, destinar recursos presupuestarios para el logro de sus fines y el eficaz desempeño de sus funciones.
 
-###### Art. 4°.
+###### Artículo 4°.
 
 La Universidad tendrá su domicilio legal en la Capital del Estado. Sin embargo, podrá establecer dependencias, ofrecer servicios educativos y realizar sus funciones institucionales en las diversas regiones de Jalisco.
 
 #### CAPÍTULO II · De sus fines y atribuciones
 
-###### Art. 5°.
+###### Artículo 5°.
 
 Los fines de la Universidad son:
 
@@ -60,7 +60,7 @@ III. Rescatar, conservar, acrecentar y difundir la cultura; y
 
 IV. Coadyuvar con las autoridades educativas competentes en la orientación y promoción de la educación media superior y superior, así como en el desarrollo de la ciencia y la tecnología.
 
-###### Art. 6°.
+###### Artículo 6°.
 
 Son atribuciones de la Universidad:
 
@@ -96,7 +96,7 @@ XV. Crear organismos de vinculación y expresión social; y
 
 XVI. Las demás que le confiera esta Ley y otras disposiciones legales en materia de educación.
 
-###### Art. 7°.
+###### Artículo 7°.
 
 Para otorgar y retirar el reconocimiento de validez oficial a los estudios que se realicen en planteles particulares o por cooperación, se expedirá un reglamento, que en el marco de las disposiciones contenidas en el artículo 3 de la Constitución Política de los Estados Unidos Mexicanos, establecerá requisitos y procedimientos, así como las causales de retiro y los medios de defensa con que contarán los particulares.
 
@@ -104,11 +104,11 @@ Para tal efecto, en el caso de reconocimiento de validez oficial de estudios, in
 
 #### CAPÍTULO III · De sus funciones
 
-###### Art. 8°.
+###### Artículo 8°.
 
 La educación que imparta la Universidad tenderá a la formación integral de sus alumnos, al desenvolvimiento pleno de sus capacidades y su personalidad; fomentará a la vez en ellos la tolerancia, el amor a la patria y a la humanidad, así como la conciencia de solidaridad en la democracia, en la justicia y en la libertad.
 
-###### Art. 9°.
+###### Artículo 9°.
 
 En la realización de sus funciones y el cumplimiento de sus fines, la Universidad se orientará por un propósito de solidaridad social, anteponiéndolo a cualquier interés individual, de conformidad con los siguientes criterios:
 
@@ -128,7 +128,7 @@ VI. No hará discriminación por razones ideológicas, religiosas, morales, soci
 
 #### CAPÍTULO I · Disposiciones generales
 
-###### Art. 10.
+###### Artículo 10.
 
 La comunidad de la Universidad se integra por:
 
@@ -140,27 +140,27 @@ III. Los jubilados y pensionados; y
 
 IV. Las autoridades.
 
-###### Art. 11.
+###### Artículo 11.
 
 La Universidad otorgará reconocimientos en favor de su personal académico, administrativo y alumnos, con el fin de incrementar la calidad de la enseñanza, la excelencia académica y la productividad en el cumplimiento de sus objetivos.
 
-###### Art. 12.
+###### Artículo 12.
 
 Las relaciones laborales de la Universidad con su personal académico y administrativo se regirán por lo dispuesto en el apartado "A" del artículo 123 de la Constitución Federal, la Ley Federal del Trabajo, la presente Ley y los Estatutos específicos que expida el Consejo General Universitario.
 
 El Estatuto General de la Universidad y demás reglamentos aplicables, regularán los deberes y derechos de los alumnos, egresados, graduados, jubilados y pensionados.
 
-###### Art. 13.
+###### Artículo 13.
 
 El Estatuto General establecerá las disposiciones necesarias para el cumplimiento de esta Ley. Para su aprobación y modificación se requerirá del voto aprobatorio de las dos terceras partes de los miembros del Consejo General Universitario.
 
 #### CAPÍTULO II · Del personal académico y administrativo
 
-###### Art. 14.
+###### Artículo 14.
 
 El personal académico es el conjunto de profesores y técnicos académicos que realizan las funciones de docencia, investigación y difusión previstas por este ordenamiento, el Estatuto General y las normas reglamentarias aplicables.
 
-###### Art. 15.
+###### Artículo 15.
 
 Por su función, el personal académico de la Universidad podrá tener las siguientes categorías:
 
@@ -168,7 +168,7 @@ I. Profesores: son quienes realizan funciones de docencia; promueven y desarroll
 
 II. Técnicos académicos: son quienes realizan funciones de acuerdo con la disciplina, materia o área de su especialidad, para llevar a cabo tareas específicas y sistemáticas de los programas académicos.
 
-###### Art. 16.
+###### Artículo 16.
 
 Por el tiempo que dedica a la Universidad, el personal académico podrá ser de carrera o por asignatura. Los académicos de carrera pueden ser de medio tiempo o de tiempo completo, en los siguientes términos:
 
@@ -178,7 +178,7 @@ II. Personal de tiempo completo: son quienes dedican cuarenta horas semanales al
 
 Los académicos por asignatura son quienes, sin tener categoría de carrera, reciben su remuneración conforme al número de horas impartidas y de acuerdo al tabulador de sueldos establecido por la Universidad. Esta categoría se aplica sólo para el caso de profesores docentes.
 
-###### Art. 17.
+###### Artículo 17.
 
 Los miembros del personal académico de la Universidad serán nombrados por oposición, de acuerdo con las normas reglamentarias que regulen este procedimiento. En todo caso, para ser nombrado miembro de su personal académico se requerirá ser de reconocida capacidad y honorabilidad.
 
@@ -214,7 +214,7 @@ V. Las demás que les otorgue esta Ley y otros ordenamientos.
 
 El procedimiento para regular las licencias, remociones, y demás relaciones propias del personal académico de la Universidad, será normado en los estatutos y reglamentos que autorice el Consejo General Universitario, así como por las disposiciones estatales y federales aplicables.
 
-###### Art. 19.
+###### Artículo 19.
 
 El personal administrativo se conforma por quienes realizan actividades no académicas. La categoría de personal administrativo incluye a los trabajadores de servicio.
 
@@ -232,7 +232,7 @@ El personal directivo que no cuente con un nombramiento de base, y los trabajado
 
 #### CAPÍTULO III · De los alumnos
 
-###### Art. 20.
+###### Artículo 20.
 
 Se considerará alumno a todo aquel que, cumpliendo los requisitos de ingreso establecidos por la normatividad aplicable, haya sido admitido por la autoridad competente y se encuentre inscrito en alguno de los programas académicos de la Universidad.
 
@@ -254,7 +254,7 @@ III. La admisión de alumnos a la Universidad se otorgará mediante dictamen de 
 
 Se conservará esta condición mientras no se pierdan las cualidades requeridas o no sea separado definitivamente por faltas cometidas en los términos de la Ley, del Estatuto General o de sus reglamentos.
 
-###### Art. 21.
+###### Artículo 21.
 
 Son derechos y obligaciones de los alumnos:
 
@@ -322,7 +322,7 @@ IV'). Administración general, el conjunto de órganos administrativos dependien
 
 #### CAPÍTULO I · De la integración y funcionamiento de los órganos del gobierno
 
-###### Art. 24.
+###### Artículo 24.
 
 El Gobierno de la Universidad se ejercerá, en el ámbito de sus respectivas competencias, por las siguientes autoridades:
 
@@ -344,7 +344,7 @@ Por cada Consejero Académico, Administrativo o Alumno propietario habrá un sup
 
 Los Rectores de Centros y el Director de Educación Media Superior, serán suplidos por su respectivo Secretario Académico; los demás consejeros directivos serán suplidos en los términos que establezca el Estatuto General.
 
-###### Art. 25.
+###### Artículo 25.
 
 Los representantes académicos y alumnos serán electos por sus pares o iguales en la unidad académica u órgano de gobierno correspondiente, por voto directo, universal, secreto y libre, conforme a las disposiciones de esta Ley y del Estatuto General. El período de los representantes académicos y alumnos será de un año.
 
@@ -380,7 +380,7 @@ d) No formar parte del personal académico o administrativo de la Universidad; y
 
 e) No tener antecedentes penales por delitos dolosos o por faltas graves a la disciplina universitaria.
 
-###### Art. 26.
+###### Artículo 26.
 
 El Consejo General Universitario elegirá anualmente de entre sus miembros una Comisión Electoral, formada por siete integrantes, en la que estarán representados el personal académico y directivo, así como el alumnado. Esta Comisión será responsable de emitir las convocatorias, organizar, vigilar y calificar los procesos electorales que se realicen para su integración, pudiendo auxiliarse por subcomisiones electorales.
 
@@ -392,7 +392,7 @@ En el caso de los estudiantes, el cuerpo electoral estará constituido por los a
 
 Toda irregularidad en el proceso de elección de representantes académicos, administrativos y alumnos, podrá ser denunciada ante el propio Consejo General Universitario a través de la Comisión Electoral.
 
-###### Art. 27.
+###### Artículo 27.
 
 Los consejos previstos en esta Ley, funcionarán en pleno o por comisiones, pudiendo ser éstas permanentes o especiales. Actuarán válidamente con la asistencia de la mitad más uno de sus miembros.
 
@@ -414,7 +414,7 @@ c) Mayoría especial o calificada: se obtiene cuando dos terceras partes del tot
 
 #### CAPITULO II · Del Consejo General Universitario
 
-###### Art. 28.
+###### Artículo 28.
 
 El Consejo General Universitario es el máximo órgano de gobierno de la Universidad y se integrará por:
 
@@ -460,7 +460,7 @@ Los tres representantes directivos de los Centros Universitarios, serán los Dir
 
 Los nueve representantes directivos del nivel medio superior, serán electos por sus pares o iguales del Consejo Universitario de Educación Media Superior, por voto secreto y libre.
 
-###### Art. 30.
+###### Artículo 30.
 
 El Consejo General universitario deberá integrarse cada año dentro de la segunda quincena del mes de octubre.
 
@@ -484,7 +484,7 @@ La convocatoria de la celebración de las sesiones a distancia, así como la red
 
 En caso de no verificarse quórum, el Presidente podrá convocar por escrito con un mínimo de veinticuatro horas de anticipación a sesión extraordinaria, misma que quedará debidamente integrada con el número de los concurrentes, y los acuerdos que se tomen en ella tendrán plena validez.
 
-###### Art. 31.
+###### Artículo 31.
 
 Son atribuciones del Consejo general Universitario:
 
@@ -526,7 +526,7 @@ XVIII. Las demás que se deriven de esta Ley, el Estatuto General y demás orden
 
 #### CAPÍTULO III · De la Rectoría General
 
-###### Art. 32.
+###### Artículo 32.
 
 El Rector General es la máxima autoridad ejecutiva de la Universidad, representante legal de la misma, Presidente del Consejo General Universitario y del Consejo de Rectores. Para ser electo Rector General se requiere:
 
@@ -540,7 +540,7 @@ IV. Ser miembro del personal académaico (sic) de la Universidad, con antigüeda
 
 V. Contar con reconocida capacidad académica y honorabilidad.
 
-###### Art. 33.
+###### Artículo 33.
 
 El Rector General, previa convocatoria, será electo por el voto de los miembros del Consejo General Universitario en pleno y su elección se sujetará a las siguientes bases:
 
@@ -556,7 +556,7 @@ V. La elección se realizará mediante voto secreto, universal, libre y directo 
 
 VI. Sólo podrá ser declarado Rector General quien obtenga más de la mitad de los votos de los consejeros presentes; se realizará para ello el número de rondas de votación necesarias, eliminándose en cada caso, al candidato que reciba menor votación.
 
-###### Art. 34.
+###### Artículo 34.
 
 El Rector General durará en su cargo seis años, contados a partir del día primero de abril del año en que se renueve el Titular del Poder Ejecutivo del Estado. Sólo podrá ser removido por el Consejo General Universitario por falta grave.
 
@@ -564,7 +564,7 @@ Quien hubiese desempeñado el cargo de Rector General, aun con el carácter de s
 
 El Rector General Interino podrá ser reelecto únicamente dentro del período de quien sustituye.
 
-###### Art. 35.
+###### Artículo 35.
 
 Son atribuciones del Rector General:
 
@@ -598,7 +598,7 @@ XIV. Todas las demás que establezca la normatividad aplicable.
 
 En casos de urgencia en asuntos que sean competencia del Consejo General Universitario, podrá el Rector General resolver provisionalmente, pero debiendo dar cuenta en la sesión inmediata del propio Consejo General para que se acuerde la ratificación, rectificación o revocación correspondiente.
 
-###### Art. 36.
+###### Artículo 36.
 
 El Rector General será sustituido por el Vicerrector Ejecutivo en sus ausencias temporales que no sean mayores de sesenta días naturales. En ausencia de ambos, la suplencia recaerá en el Secretario General de la Universidad.
 
@@ -606,7 +606,7 @@ Si la ausencia del Rector General fuese temporal y excediera de sesenta días na
 
 #### CAPÍTULO IV · De los órganos auxiliares de la Rectoría General
 
-###### Art. 37.
+###### Artículo 37.
 
 Son órganos auxiliares de la Rectoría General de la Universidad:
 
@@ -616,7 +616,7 @@ II. La Secretaría General.
 
 ##### SECCIÓN PRIMERA · De la Vicerrectoría Ejecutiva
 
-###### Art. 38.
+###### Artículo 38.
 
 La Vicerrectoría Ejecutiva es la instancia administrativa auxiliar de la Rectoría General, en la coordinación, ejecución, supervisión, apoyo, seguimiento y evaluación de las políticas generales y aquellas que se desprendan del Plan de Desarrollo Institucional de la Universidad.
 
@@ -624,7 +624,7 @@ El Vicerrector Ejecutivo será nombrado por el Rector General en un plazo no may
 
 La determinación de las entidades administrativas dependientes de la Vicerrectoría Ejecutiva, se regulará a través del Estatuto General. Entre ellas, figurará la Dirección de Finanzas, cuyo titular deberá reunir los mismos requisitos que para ser Contralor General.
 
-###### Art. 39.
+###### Artículo 39.
 
 Son atribuciones del Vicerrector Ejecutivo las siguientes:
 
@@ -658,19 +658,19 @@ XIV. Las demás que le sean conferidas por el Consejo General Universitario o el
 
 ##### SECCIÓN SEGUNDA · Del Secretario General y del Abogado General
 
-###### Art. 40.
+###### Artículo 40.
 
 La Secretaría General es la instancia responsable de certificar actos y hechos, en los términos de esta Ley. Su titular fungirá además como Secretario de Actas y Acuerdos del Consejo General Universitario y del Consejo de Rectores, así como responsable del archivo general de la Institución.
 
 De la Secretaría General dependerá la Oficina del Abogado General, quien será el apoderado legal de la Universidad en asuntos administrativos y judiciales.
 
-###### Art. 41.
+###### Artículo 41.
 
 El Secretario General y el Abogado General de la Universidad serán nombrados por el Rector General en un plazo no mayor de treinta días naturales, a partir de aquel en que éste inicie funciones, o se genere la vacante.
 
 Para ser Secretario General o Abogado General se requiere acreditar los mismos requisitos exigidos para ser Rector General. Para ser Abogado General se requiere además ser Licenciado en Derecho.
 
-###### Art. 42.
+###### Artículo 42.
 
 Son atribuciones del Secretario General, las siguientes:
 
@@ -702,7 +702,7 @@ XII. Las demás que le encomienden el Consejo General Universitario o el Rector 
 
 De la administración general de la Universidad
 
-###### Art. 43.
+###### Artículo 43.
 
 La Universidad contará con los siguientes órganos de consulta, apoyo y vinculación:
 
@@ -714,7 +714,7 @@ III. El Consejo de Rectores.
 
 ##### SECCIÓN PRIMERA · Del Consejo Social
 
-###### Art. 44.
+###### Artículo 44.
 
 El Consejo Social es un órgano de carácter consultivo del Consejo General universitario. Su objetivo será promover la vinculación entre la Universidad y los diversos sectores de la sociedad.
 
@@ -756,7 +756,7 @@ El representante del Gobierno del Estado será designado por el Gobernador de Ja
 
 El Consejo General Universitario invitará al Gobierno Federal, por conducto del Secretario de Educación Pública, para que designe a un representante ante el Consejo Social de la Universidad.
 
-###### Art. 45.
+###### Artículo 45.
 
 El Consejo Social de la Universidad tendrá las siguientes funciones:
 
@@ -784,7 +784,7 @@ El presidente representará al Consejo Social ante el Consejo General Universita
 
 ##### SECCIÓN SEGUNDA · De la Fundación
 
-###### Art. 46.
+###### Artículo 46.
 
 La Fundación es la instancia encargada de promover la obtención de recursos complementarios para el cumplimiento de los fines de la Universidad y de fomentar el patrimonio universitario.
 
@@ -794,7 +794,7 @@ La organización y atribuciones de este organismo se regularán en el Estatuto G
 
 ##### SECCIÓN TERCERA · Del Consejo de Rectores
 
-###### Art. 47.
+###### Artículo 47.
 
 El Consejo de Rectores es el órgano de planeación y coordinación de los Centros Universitarios y Sistemas de la Red.
 
@@ -810,7 +810,7 @@ IV. Los Rectores de los Centros Universitarios; y
 
 V. El Director General de Educación Media Superior.
 
-###### Art. 48.
+###### Artículo 48.
 
 Son atribuciones del Consejo de Rectores, las siguientes:
 
@@ -824,7 +824,7 @@ IV. Las demás que les otorguen esta Ley, el Estatuto General y los Reglamentos 
 
 #### CAPÍTULO VI · Del Contralor General
 
-###### Art. 49.
+###### Artículo 49.
 
 El Contralor General dependerá del Consejo General Universitario, quien lo designará de la terna que proponga el Consejo Social de la Universidad.
 
@@ -868,7 +868,7 @@ de los Centros Universitarios
 
 #### CAPÍTULO I · De su integración
 
-###### Art. 50.
+###### Artículo 50.
 
 Los órganos de gobierno y autoridades de los Centros Universitarios se integrarán por:
 
@@ -898,7 +898,7 @@ XII. Los demás órganos previstos por el Estatuto General o por el Estatuto Org
 
 #### CAPÍTULO II · De los Consejos de Centro Universitario
 
-###### Art. 51.
+###### Artículo 51.
 
 Los Consejos de Centro Universitario son los principales órganos de Gobierno de los Centros. Cada Consejo de Centro se integrarán con:
 
@@ -924,7 +924,7 @@ c) Del alumnado, acreditado por la organización que agrupe al mayor número de 
 
 Los consejos de Centro Universitario se instalarán cada año en la primera quincena del mes de octubre.
 
-###### Art. 52.
+###### Artículo 52.
 
 Son atribuciones de los Consejos de Centros Universitarios:
 
@@ -970,7 +970,7 @@ El Estatuto Orgánico que elabore cada Consejo de Centro, contendrá las normas 
 
 #### CAPÍTULO III · De los Rectores de los Centros Universitarios
 
-###### Art. 53.
+###### Artículo 53.
 
 Los Rectores de Centro Universitario son los representantes y primeras autoridades ejecutivas de los mismos.
 
@@ -982,7 +982,7 @@ Sólo serán removidos por falta grave, mediante acuerdo del Rector General, esc
 
 Los Rectores de Centros Universitarios, podrán ser reelectos por una ocasión, en forma inmediata, y transcurriendo un período de intermedio, podrán ser reelectos en forma indefinida.
 
-###### Art. 54.
+###### Artículo 54.
 
 Los Rectores de Centro Universitario tendrán las siguientes atribuciones:
 
@@ -998,7 +998,7 @@ V. Promover todo lo que tienda al mejoramiento técnico, académico y patrimonia
 
 VI. Las demás que le confiera la normatividad universitaria aplicable.
 
-###### Art. 55.
+###### Artículo 55.
 
 La Rectoría de Centro Universitario, para el auxilio de sus funciones, contará con una Secretaría Académica y una Secretaría Administrativa.
 
@@ -1012,7 +1012,7 @@ En las ausencias de un Rector de Centro mayores de dos meses, el Rector General 
 
 de los Centros Universitarios
 
-###### Art. 56.
+###### Artículo 56.
 
 Son órganos consultivos y de vinculación de cada Centro Universitario:
 
@@ -1024,7 +1024,7 @@ III. La Junta Divisional.
 
 ##### SECCIÓN PRIMERA · Del Consejo Social de Centro Universitario
 
-###### Art. 57.
+###### Artículo 57.
 
 El Consejo Social de Centro es un órgano de carácter consultivo, a fin de promover la vinculación del respectivo Centro Universitario, respecto a las formas de incidencia de las funciones del Centro en el desarrollo socio-económico de su entorno.
 
@@ -1066,7 +1066,7 @@ Las funciones de los Consejos Sociales de Centros Universitarios se establecerá
 
 ##### SECCIÓN SEGUNDA · Del Patronato de Centro Universitario
 
-###### Art. 58.
+###### Artículo 58.
 
 El Patronato de Centro Universitario es el órgano encargado para promover el acervo patrimonial del Centro y la consecución de fuentes complementarias para el financiamiento de sus actividades.
 
@@ -1074,7 +1074,7 @@ Cada Patronato de Centro Universitario, se integrará por egresados distinguidos
 
 ##### SECCIÓN TERCERA · De la Junta Divisional de Centro Universitario
 
-###### Art. 59.
+###### Artículo 59.
 
 La Junta Divisional es el órgano consultivo de planeación y coordinación del Consejo de Centro; constituye un espacio de comunicación entre las diferentes Divisiones del Centro.
 
@@ -1082,7 +1082,7 @@ Cada Junta Divisional se integrará por los Directores de las Divisiones, el Sec
 
 #### CAPÍTULO V · De los Consejos Divisionales
 
-###### Art. 60.
+###### Artículo 60.
 
 El Consejo Divisional es el órgano de gobierno de la División. Cada Consejo Divisional se integrará por:
 
@@ -1096,7 +1096,7 @@ IV. Un número de consejeros alumnos igual al número de Departamentos existente
 
 Los mecanismos y procedimientos para elegir a los consejeros académicos y alumnos, se establecerán en el Estatuto General conforme a las disposiciones de la presente Ley.
 
-###### Art. 61.
+###### Artículo 61.
 
 Los Consejos Divisionales tendrán las siguientes atribuciones:
 
@@ -1122,7 +1122,7 @@ X. Todas las demás que establezca la normatividad universitaria.
 
 #### CAPÍTULO VI · De los Directores de División
 
-###### Art. 62.
+###### Artículo 62.
 
 El Director de División es la autoridad responsable del desempeño de las labores académicas y administrativas de la misma, en los términos del Plan de Desarrollo Institucional y los programas de desarrollo del Centro Universitario y representante de la misma unidad académica.
 
@@ -1138,7 +1138,7 @@ IV. Tener probada capacidad académica y honorabilidad; y
 
 V. No tener antecedentes penales por delitos dolosos o por faltas graves a la disciplina universitaria.
 
-###### Art. 63.
+###### Artículo 63.
 
 Los Directores de División serán designados por el Rector de Centro a propuesta en terna del Consejo de Centro Universitario respectivo. Durarán en su cargo tres años, contados a partir del día quince de mayo del año en que se renueve la Rectoría General, pudiendo ser reelectos.
 
@@ -1156,7 +1156,7 @@ V. Las demás que se establezca en la normatividad aplicable.
 
 #### CAPÍTULO VII · De los Colegios Departamentales
 
-###### Art. 64.
+###### Artículo 64.
 
 Los Colegios Departamentales serán los órganos académicos responsables de coordinar las actividades docentes, de investigación y difusión de los Departamentos, con capacidad para el diseño, ejecución y evaluación de los planes y programas académicos, de conformidad con las políticas institucionales de desarrollo y los programas operativos del Centro Universitario al que pertenezcan.
 
@@ -1166,7 +1166,7 @@ I. El Jefe del Departamento; y
 
 II. Los responsables de las academias, institutos, laboratorios y demás unidades que lo integren.
 
-###### Art. 65.
+###### Artículo 65.
 
 Las atribuciones de los Colegios Departamentales, en relación a las actividades de sus respectivos departamentos, serán las siguientes:
 
@@ -1188,13 +1188,13 @@ VIII. Las demás que establezca la normatividad universitaria aplicable.
 
 #### CAPÍTULO VIII · De los Jefes de Departamento
 
-###### Art. 66.
+###### Artículo 66.
 
 Los Jefes de Departamento serán los responsables del desempeño de las labores académicas en sus respectivas unidades.
 
 Para ser Jefe de Departamento será requisito ser profesor de carrera adscrito con categoría de titular, o de la máxima categoría académica existente en la plantilla del mismo.
 
-###### Art. 67.
+###### Artículo 67.
 
 Los Jefes de Departamento, serán designados por el Director de la División a la cual pertenezcan, de la terna que en cada caso proponga el Consejo Divisional. Durarán en sus cargos tres años, contados a partir del treinta y uno de mayo del año en que inicie funciones el Rector General, y podrán ser reelectos en forma indefinida.
 
@@ -1204,11 +1204,11 @@ Las atribuciones de los Jefes de Departamento se establecerán en el Estatuto Ge
 
 #### CAPÍTULO IX · De las Coordinaciones de Programas Docentes
 
-###### Art. 68.
+###### Artículo 68.
 
 Las Coordinaciones de Carrera, para el nivel de licenciatura, y las Coordinaciones de Posgrado serán las instancias facultadas para diseñar, administrar y evaluar las acciones de planeación, operación y seguimiento de los planes y programas curriculares a su cargo. Su adscripción y forma de designación serán normados en el Estatuto Orgánico correspondiente.
 
-###### Art. 69.
+###### Artículo 69.
 
 Los Coordinadores de Programas Docentes serán designados por el Director de la División o el Rector de Centro, según establezca dicho Estatuto.
 
@@ -1222,11 +1222,11 @@ de Educación Media Superior
 
 de Educación Media Superior
 
-###### Art. 70.
+###### Artículo 70.
 
 El Sistema de Educación Media Superior estará integrado por las Escuelas Preparatorias, Escuelas Politécnicas, Escuelas de Educación Artística y demás planteles de la Universidad que impartan programas académicos de bachillerato, educación técnica, educación bivalente y educación terminal.
 
-###### Art. 71.
+###### Artículo 71.
 
 Los órganos de gobierno del Sistema de Educación Media Superior serán:
 
@@ -1250,7 +1250,7 @@ IX. Los demás órganos que se establezcan en el Estatuto General Estatuto Gener
 
 #### CAPÍTULO II · Del Consejo Universitario de Educación Media Superior
 
-###### Art. 72.
+###### Artículo 72.
 
 El Consejo Universitario de Educación Media Superior será el principal órgano de gobierno del Sistema. Se integrará por:
 
@@ -1310,11 +1310,11 @@ El Consejo Universitario de Educación Media Superior se integrará anualmente d
 
 #### CAPÍTULO III · Del Director General de Educación Media Superior
 
-###### Art. 74.
+###### Artículo 74.
 
 El Director General de Educación Media Superior es el representante y primera autoridad ejecutiva del Sistema. Tendrá bajo su responsabilidad la administración general del Sistema y la supervisión del correcto funcionamiento de las dependencias y Escuelas que lo integren.
 
-###### Art. 75.
+###### Artículo 75.
 
 El Director General será nombrado por el Rector General de una terna propuesta por el Consejo Universitario de Educación Media Superior y deberá satisfacer los mismos requisitos que para Rector General señala esta Ley.
 
@@ -1334,7 +1334,7 @@ IV. Promover todo lo que tienda al mejoramiento técnico, académico, administra
 
 V. Las demás que le sean asignadas por esta Ley, sus Reglamentos, el Rector General y el Consejo General de la Universidad.
 
-###### Art. 77.
+###### Artículo 77.
 
 Para el mejor desempeño de sus funciones, el Director General del Sistema contará con un Secretario Académico y un Secretario Administrativo, cuyas funciones se establecerán en el Estatuto Orgánico respectivo.
 
@@ -1342,11 +1342,11 @@ Para el mejor desempeño de sus funciones, el Director General del Sistema conta
 
 de Educación Media Superior
 
-###### Art. 78.
+###### Artículo 78.
 
 La Junta de Directores del Sistema de Educación Media Superior es una instancia de carácter consultivo, de planeación y coordinación del Sistema de Educación Media Superior.
 
-###### Art. 79.
+###### Artículo 79.
 
 La Junta de Directores se integrará con:
 
@@ -1362,7 +1362,7 @@ V. Un representante de cada Centro Universitario Temático, designado por el Con
 
 #### CAPÍTULO V · De los Consejos de Escuela
 
-###### Art. 80.
+###### Artículo 80.
 
 Los Consejos de Escuela serán los órganos principales de gobierno de estas dependencias.
 
@@ -1392,7 +1392,7 @@ V. Las demás que establezcan los ordenamientos aplicables.
 
 #### CAPÍTULO VI · De los Directores de Escuela
 
-###### Art. 82.
+###### Artículo 82.
 
 Los Directores de Escuela en el nivel medio superior serán los representantes de los planteles y autoridades responsables del desempeño de las labores académicas y administrativas, de conformidad con lo establecido en el Plan de Desarrollo Institucional y los programas de desarrollo correspondientes. Serán auxiliados por un Secretario, quien lo sustituirá en sus faltas no mayores de dos meses.
 
@@ -1400,7 +1400,7 @@ Los directores de las dependencias y escuelas adscritas al Sistema de Educación
 
 El procedimiento de integración de ternas para la designación de los directores a que se refiere el párrafo anterior, así como sus atribuciones, se regularán en los Estatutos General y Orgánico del Sistema.
 
-###### Art. 83.
+###### Artículo 83.
 
 Los Colegios Departamentales de Escuela serán los órganos académicos responsables de coordinar las actividades docentes, de investigación y difusión de los Departamentos. Estarán facultados para el diseño, ejecución y evaluación de los planes y programas académicos, de conformidad con las políticas institucionales de desarrollo y los programas operativos correspondientes.
 
@@ -1430,7 +1430,7 @@ VII. Los logotipos, el lema, el escudo y el nombre, para lo cual deberán regist
 
 del patrimonio universitario
 
-###### Art. 85.
+###### Artículo 85.
 
 El régimen jurídico aplicable a los bienes que constituyen el patrimonio de la Universidad, se rige por los siguientes criterios:
 
@@ -1440,7 +1440,7 @@ II. El Consejo General Universitario con la aprobación de las dos terceras part
 
 III. La desincorporación de los bienes muebles de la Universidad, será acordada por el Rector General y la Comisión respectiva del Consejo General Universitario, con audiencia del funcionario que legalmente sea responsable de la custodia de esos bienes y con la correspondiente intervención de la Contraloría General de la Universidad.
 
-###### Art. 86.
+###### Artículo 86.
 
 El Consejo General Universitario podrá autorizar la venta de bienes inmuebles del dominio privado de la Universidad, siempre que concurran los siguientes requisitos:
 
@@ -1454,13 +1454,13 @@ IV. Que la enajenación sea aprobada por las dos terceras partes del Consejo Gen
 
 V. La venta se efectuará en subasta pública, en los términos que se establezcan en el Estatuto General.
 
-###### Art. 87.
+###### Artículo 87.
 
 Los ingresos que la Universidad obtenga por cualquier concepto y los bienes de su propiedad, no estarán sujetos a impuestos, ni a derechos estatales y municipales de conformidad con la legislación aplicable.
 
 Asimismo, estarán exentos de gravámenes estatales y municipales los actos o contratos en que intervenga la Universidad, si los impuestos conforme a la Ley respectiva, estuviesen a cargo de esta institución.
 
-###### Art. 88.
+###### Artículo 88.
 
 El Comité General de Compras y Adjudicaciones, dependerá de la Rectoría General y en su integración se incluirán a miembros de organizaciones representativas del sector empresarial. Su estructura y funciones se definirán reglamentariamente y tendrá las siguientes atribuciones:
 
@@ -1476,7 +1476,7 @@ IV. Elaborar programas indicativos y formular recomendaciones a los Comités de 
 
 #### CAPÍTULO I · De las causas y responsabilidad y las sanciones aplicables
 
-###### Art. 89.
+###### Artículo 89.
 
 Las sanciones aplicables con motivo de la comisión de las infracciones establecidas en la normatividad universitaria, son las siguientes:
 
@@ -1496,7 +1496,7 @@ Las sanciones que se impongan al personal al servicio de la Universidad que cons
 
 Las sanciones administrativas previstas en este artículo, se aplicarán en forma independiente, de la responsabilidad penal en que pueda incurrir el infractor.
 
-###### Art. 90.
+###### Artículo 90.
 
 Incurrirán en responsabilidad y ameritarán sanciones administrativas los miembros de la Comunidad Universitaria que infrinjan el orden jurídico interno de la Universidad.
 
@@ -1518,7 +1518,7 @@ VII. Sustraer o falsificar documentos o informes, así como a la información gr
 
 VIII. La comisión de conductas ilícitas graves dirigidas contra la existencia, la unidad, el decoro y los fines esenciales de la Universidad.
 
-###### Art. 91.
+###### Artículo 91.
 
 Las infracciones previstas en el artículo anterior, se sancionarán conforme las siguientes reglas:
 
@@ -1544,7 +1544,7 @@ III. Si se presentan las causas de responsabilidad previstas en las fracciones V
 
 IV. Las sanciones a que se refiere esta Ley y los demás ordenamientos que se desprenden de ella, deberán aplicarse tomando en consideración la gravedad de la infracción, la naturaleza de la acción u omisión, las circunstancias de ejecución, el daño causado y la reincidencia de la conducta.
 
-###### Art. 92.
+###### Artículo 92.
 
 Los alumnos que sin causa justificada comprobada, se nieguen y resistan a prestar el servicio social, se sancionarán con amonestación y apercibimiento, y en caso de reincidencia, se les aplicará la expulsión definitiva.
 
@@ -1552,13 +1552,13 @@ Los alumnos que sin causa justificada comprobada, se nieguen y resistan a presta
 
 responsabilidades y aplicar sanciones
 
-###### Art. 93.
+###### Artículo 93.
 
 La autoridad competente, para determinar que existe responsabilidad a cargo de un miembro de la comunidad universitaria y aplicar una sanción, formará un expediente en el que consten los hechos que se atribuyen, la declaración del presunto infractor, las pruebas y la resolución fundada y motivada correspondiente.
 
 Los procedimientos para determinar responsabilidad e imponer una sanción, serán substanciados conforme la normatividad que disponga el Estatuto General ante los Consejos respectivos.
 
-###### Art. 94.
+###### Artículo 94.
 
 Los integrantes del personal al servicio de la Universidad, que incurran en responsabilidad, conforme a las disposiciones de esta Ley, serán sancionados por:
 
@@ -1572,7 +1572,7 @@ IV. Por el Rector General, los Rectores de Centros, Director del Sistema de Ense
 
 V. La inhabilitación para desempeñar otro empleo en la Universidad, únicamente podrá ser impuesta por el Consejo General Universitario.
 
-###### Art. 95.
+###### Artículo 95.
 
 Los alumnos que incurran en responsabilidad, conforme a las disposiciones de esta Ley, serán sancionados por:
 
@@ -1584,7 +1584,7 @@ III. El Consejo de División o de Escuela según corresponda, cuando se trate de
 
 #### CAPÍTULO III · De los recursos
 
-###### Art. 96.
+###### Artículo 96.
 
 Las resoluciones que determinen alguna sanción pueden ser impugnadas a través del recurso de revisión del que conocerá el órgano superior del que la dictó, a excepción de los casos de suspensión por un año, expulsión definitiva o inhabilitación, que son de la competencia del Consejo General Universitario.
 
@@ -1618,7 +1618,7 @@ En el mismo escrito se acompañarán los documentos fundatorios y probatorios, s
 
 La autoridad competente para tramitar el recurso, examinará si el escrito en que se promueva, reúne los elementos previstos en el artículo anterior. En caso de alguna deficiencia, prevendrá al recurrente para que lo aclare, corrija o subsane, dentro de un término de tres días hábiles, apercibido que de no hacerlo, se tendrá por no interpuesto.
 
-###### Art. 98.
+###### Artículo 98.
 
 Al admitirse el recurso, se solicitará a la autoridad señalada como responsable, un informe que deberá rendir en un plazo de ocho días hábiles. La admisión del recurso, suspenderá la ejecución de las sanciones, así como la cancelación de derechos.
 
